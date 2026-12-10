@@ -16,11 +16,16 @@ export const CLIENT_ID = (() => {
 const nameOf = (block: number | null) => BLOCKS.find((b) => b.id === block)?.name ?? 'a block'
 
 /** Replay: the city is whatever the events since the last rewind say it is. */
+// The database accepts any block number; only real, non-lake blocks count.
+const REAL = new Set(BLOCKS.filter((b) => b.style !== 'lake').map((b) => b.id))
+const isDemolish = (e: CityEvent): e is CityEvent & { block: number } =>
+  e.kind === 'demolish' && e.block !== null && REAL.has(e.block)
+
 export function replay(events: CityEvent[]): Set<number> {
   const down = new Set<number>()
   for (const e of events) {
     if (e.kind === 'rewind') down.clear()
-    else if (e.kind === 'demolish' && e.block !== null) down.add(e.block)
+    else if (isDemolish(e)) down.add(e.block)
   }
   return down
 }
@@ -31,7 +36,7 @@ export function rebuildOrder(events: CityEvent[]): number[] {
   for (let i = events.length - 1; i >= 0; i--) {
     const e = events[i]
     if (e.kind === 'rewind') break
-    if (e.kind === 'demolish' && e.block !== null && !out.includes(e.block)) out.push(e.block)
+    if (isDemolish(e) && !out.includes(e.block)) out.push(e.block)
   }
   return out
 }
@@ -80,6 +85,7 @@ export function useCity() {
 
   const ingest = useCallback(
     (e: CityEvent) => {
+      if (e.kind === 'demolish' && !isDemolish(e)) return
       if (eventsRef.current.some((x) => x.id === e.id)) return
       const before = eventsRef.current
       const next = [...before, e].sort((a, b) => a.id - b.id)
@@ -88,7 +94,7 @@ export function useCity() {
       const mine = e.client_id === CLIENT_ID
       if (e.kind === 'demolish') {
         say(e.id, `${mine ? 'You' : 'Someone'} demolished ${nameOf(e.block)}`)
-        if (!rewindingRef.current) setShown((s) => new Set(s).add(e.block!))
+        if (!rewindingRef.current) setShown((s) => new Set(s).add(e.block as number))
       } else if (e.kind === 'rewind') {
         say(e.id, `${mine ? 'You' : 'Someone'} hit Rewind. The city is rebuilding`)
         playRewind(rebuildOrder(before))
