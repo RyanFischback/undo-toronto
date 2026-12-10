@@ -16,6 +16,8 @@ import { ambientRewind, setDestruction, startAmbient } from './ambient'
 import { GoldenLayer, goldenChime, useGolden } from './Golden'
 import { TurfBar } from './Turf'
 import { FirstWinToast, StarterGlow, useStarterBlock } from './FirstWin'
+import { RewindCrane, RewindToast, pickCraneBlock } from './RewindEnd'
+import { copy } from './copy'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -70,7 +72,7 @@ function Cooldown({ state }: { state: CooldownState | null }) {
   const left = state ? Math.ceil((state.until - now) / 1000) : 0
   return (
     <div className="cooldown" role="status">
-      {left > 0 && (state?.what === 'rewind' ? `Rewind is cooling down: ${left}s` : `Easy there. You can demolish again in ${left}s`)}
+      {left > 0 && (state?.what === 'rewind' ? copy.cooldownRewind(left) : copy.cooldownTap(left))}
     </div>
   )
 }
@@ -127,18 +129,6 @@ function useShake() {
   return { kick, shake: () => setKick((k) => k + 1) }
 }
 
-// Landmarks get a headline when they fall.
-const HEADLINE: Record<string, string> = {
-  'CN Tower': 'THE CN TOWER IS DOWN',
-  'Rogers Centre': 'THE DOME HAS FALLEN',
-  'Union Station': 'UNION STATION IS GONE',
-  'Scotiabank Arena': 'NO MORE LEAFS GAMES',
-  'City Hall': 'CITY HALL IS RUBBLE',
-  'Eaton Centre': 'THE EATON CENTRE IS CLOSED',
-  'TD Centre': 'TD CENTRE IS DOWN',
-  'Royal Bank Plaza': 'THE GOLD TOWER FELL',
-}
-
 function useHeadline() {
   const [h, setH] = useState<{ key: number; text: string; who: string } | null>(null)
   useEffect(() => {
@@ -147,7 +137,7 @@ function useHeadline() {
     return () => clearTimeout(t)
   }, [h])
   const announce = (block: number, who: string) => {
-    const text = HEADLINE[nameOf(block)]
+    const text = copy.headline(nameOf(block))
     if (text) setH({ key: Date.now(), text, who: `${who} did that.` })
   }
   const say = (text: string, who: string) => setH({ key: Date.now(), text, who })
@@ -253,6 +243,7 @@ export default function App() {
         <ComboBadge count={combo.count} />
         {!demo.on && <LastHit hits={city.hits} />}
         <FirstWinToast show={firstWin} />
+        {!demo.on && <RewindToast rewinding={city.rewinding} />}
         {headline && (
           <div key={headline.key} className="headline" role="status">
             <strong>{headline.text}</strong>
@@ -271,6 +262,7 @@ export default function App() {
               <GoldenLayer golden={golden.block} wonBlock={golden.won?.block ?? null} />
               <StarterGlow block={starter} hitsOnIt={city.hits.get(starter ?? -1) ?? 0} />
               <CityLife rubble={city.shown} rewinding={city.rewinding} />
+              <RewindCrane rewinding={city.rewinding} craneBlock={pickCraneBlock(city.rewindRun?.at ?? 0)} />
             </>
           )}
         />
