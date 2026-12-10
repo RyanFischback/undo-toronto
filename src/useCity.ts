@@ -13,7 +13,7 @@ export const CLIENT_ID = (() => {
   return id
 })()
 
-const nameOf = (block: number | null) => BLOCKS.find((b) => b.id === block)?.name ?? 'a block'
+export const nameOf = (block: number | null) => BLOCKS.find((b) => b.id === block)?.name ?? 'a block'
 
 /** Replay: the city is whatever the events since the last rewind say it is. */
 // The database accepts any block number; only real, non-lake blocks count.
@@ -41,8 +41,6 @@ export function rebuildOrder(events: CityEvent[]): number[] {
   return out
 }
 
-export type FeedItem = { id: number; text: string }
-
 /** Parses the database's `rate_limited:<seconds>` error. */
 export function cooldownSeconds(message: string): number | null {
   const m = message.match(/rate_limited:(\d+)/)
@@ -55,7 +53,6 @@ export function useCity() {
   const [events, setEvents] = useState<CityEvent[]>([])
   const [shown, setShown] = useState<Set<number>>(new Set())
   const [rewinding, setRewinding] = useState(false)
-  const [feed, setFeed] = useState<FeedItem[]>([])
   const [people, setPeople] = useState(1)
   const [error, setError] = useState<string | null>(null)
   const [cooldownUntil, setCooldownUntil] = useState(0)
@@ -63,10 +60,6 @@ export function useCity() {
 
   const eventsRef = useRef<CityEvent[]>([])
   const rewindingRef = useRef(false)
-
-  const say = useCallback((id: number, text: string) => {
-    setFeed((f) => [{ id, text }, ...f.filter((x) => x.id !== id)].slice(0, 4))
-  }, [])
 
   /** Animate blocks rising one by one, newest demolition first, then settle on the replayed truth. */
   const playRewind = useCallback((order: number[]) => {
@@ -91,16 +84,13 @@ export function useCity() {
       const next = [...before, e].sort((a, b) => a.id - b.id)
       eventsRef.current = next
       setEvents(next)
-      const mine = e.client_id === CLIENT_ID
       if (e.kind === 'demolish') {
-        say(e.id, `${mine ? 'You' : 'Someone'} demolished ${nameOf(e.block)}`)
         if (!rewindingRef.current) setShown((s) => new Set(s).add(e.block as number))
       } else if (e.kind === 'rewind') {
-        say(e.id, `${mine ? 'You' : 'Someone'} hit Rewind. The city is rebuilding`)
         playRewind(rebuildOrder(before))
       }
     },
-    [playRewind, say],
+    [playRewind],
   )
 
   useEffect(() => {
@@ -170,5 +160,5 @@ export function useCity() {
     await write('rewind', null)
   }, [write])
 
-  return { events, shown, rewinding, feed, people, error, cooldownUntil, ready, demolish, rewind, playRewind, setShown }
+  return { events, shown, rewinding, people, error, cooldownUntil, ready, demolish, rewind, playRewind, setShown }
 }

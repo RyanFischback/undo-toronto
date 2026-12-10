@@ -47,8 +47,26 @@ h1 { margin: 4px 0 2px; font-size: 26px; letter-spacing: -0.01em; }
 .caption { margin: 0; min-height: 22px; color: #fbbf24; font-size: 16px; font-weight: 600; text-align: center; }
 .caption.demo { font-size: 18px; }
 .cooldown { color: #fca5a5; font-size: 14px; font-weight: 600; }
-.feed { list-style: none; margin: 0; padding: 0; min-height: 64px; text-align: center; color: #94a3b8; font-size: 13px; line-height: 1.6; }
-.feed li:first-child { color: #e2e8f0; }
+
+/* Mono labels and a quiet history panel. */
+.eyebrow, .sub, .history, footer { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+.eyebrow { margin: 0; color: #64748b; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+.sub { letter-spacing: 0.06em; text-transform: uppercase; font-size: 11px; }
+.history { width: 100%; margin-top: 14px; border: 1px solid #1e293b; border-radius: 10px; background: #0f172a; }
+.history-head {
+  display: flex; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid #1e293b;
+  color: #64748b; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+}
+.live { display: inline-flex; align-items: center; gap: 6px; color: #4ade80; }
+.live i { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; animation: blink 1.6s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: 0.25; } }
+.history ol { list-style: none; margin: 0; padding: 6px 12px 8px; height: calc(5 * 22px + 14px); overflow: hidden; }
+.history li { display: flex; gap: 12px; height: 22px; align-items: center; font-size: 12px; color: #94a3b8; white-space: nowrap; }
+.history li span { overflow: hidden; text-overflow: ellipsis; }
+.history li:first-child:not(.empty) { color: #e2e8f0; animation: arrive 400ms ease-out; }
+.history li.ev-rewind span { color: #fbbf24; }
+.history time { color: #475569; font-variant-numeric: tabular-nums; flex: none; }
+@keyframes arrive { from { opacity: 0; transform: translateY(-4px); } }
 
 .rewind {
   margin-top: 4px; padding: 14px 34px; border: 0; border-radius: 999px;
@@ -58,10 +76,10 @@ h1 { margin: 4px 0 2px; font-size: 26px; letter-spacing: -0.01em; }
 .rewind.hint { opacity: 1; animation: hint 600ms ease-in-out infinite alternate; }
 @keyframes hint { to { transform: scale(1.07); box-shadow: 0 0 0 6px rgba(251, 191, 36, 0.35); } }
 
-footer { margin-top: auto; padding-top: 10px; color: #64748b; font-size: 11px; text-align: center; }
+footer { margin-top: auto; padding-top: 14px; color: #475569; font-size: 10px; letter-spacing: 0.04em; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) {
   .bldg, .bldg.down { transition-duration: 1ms; }
-  .win, .pulse, .rewind.hint { animation: none; }
+  .win, .pulse, .rewind.hint, .live i, .history li:first-child { animation: none; }
   .dust circle { animation: none; opacity: 0; }
 }

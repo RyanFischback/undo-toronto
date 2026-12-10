@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { BLOCKS, CREDIT } from './city'
 import { City } from './Skyline'
 import { configError } from './supabase'
-import { useCity } from './useCity'
+import { CLIENT_ID, nameOf, useCity } from './useCity'
+import type { CityEvent } from './supabase'
 import './index.css'
 
 // Attract mode: a local-only demo on first load. It never writes to the database.
@@ -51,6 +52,36 @@ function Cooldown({ until }: { until: number }) {
   return <div className="cooldown" role="status">Easy there. You can demolish again in {left}s</div>
 }
 
+const clock = (iso: string) =>
+  new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false })
+
+/** The latest history, read from Postgres on load and kept live by Realtime. */
+function History({ events }: { events: CityEvent[] }) {
+  const items = events.filter((e) => e.kind !== 'ping').slice(-5).reverse()
+  return (
+    <section className="history" aria-label="History">
+      <div className="history-head">
+        <span>History</span>
+        <span className="live"><i aria-hidden />Live</span>
+      </div>
+      <ol aria-live="polite">
+        {items.length === 0 && <li className="empty">The city is whole. Be the first to demolish a block.</li>}
+        {items.map((e) => {
+          const who = e.client_id === CLIENT_ID ? 'You' : 'Someone'
+          return (
+            <li key={e.id} className={`ev-${e.kind}`}>
+              <time>{clock(e.created_at)}</time>
+              <span>
+                {e.kind === 'rewind' ? `${who} hit Rewind. Toronto rebuilt` : `${who} demolished ${nameOf(e.block)}`}
+              </span>
+            </li>
+          )
+        })}
+      </ol>
+    </section>
+  )
+}
+
 export default function App() {
   const city = useCity()
   const demo = useAttract()
@@ -68,6 +99,7 @@ export default function App() {
     <main className="app" onPointerDown={demo.on ? demo.stop : undefined}>
       {error && <div className="banner" role="alert">⚠ {error}</div>}
       <header>
+        <p className="eyebrow">A shared city · Toronto</p>
         <h1>Undo Toronto</h1>
         <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
         <p className="sub">
@@ -79,11 +111,6 @@ export default function App() {
 
       <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
       <Cooldown until={city.cooldownUntil} />
-      <ul className="feed" aria-live="polite">
-        {city.feed.map((f) => (
-          <li key={f.id}>{f.text}</li>
-        ))}
-      </ul>
       <button
         className={`rewind ${demo.on && demo.caption === 'rewind' ? 'hint' : ''}`}
         onClick={city.rewind}
@@ -91,6 +118,7 @@ export default function App() {
       >
         ⏪ Rewind
       </button>
+      <History events={city.events} />
       <footer>
         Every tap is saved in Supabase and replayed live for everyone. Map data {CREDIT}.
       </footer>
