@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { BLOCKS, CREDIT } from './city'
 import { City } from './Skyline'
+import { CityLife } from './CityLife'
+import { TurfTint, turfScore } from './Turf'
 import { Progress } from './Progress'
 import { RewindOverlay } from './RewindOverlay'
 import { comboChime, hit, isMuted, playBatch, rewindSound, setMuted, topple, unlockAudio } from './fx'
@@ -10,8 +12,6 @@ import { Finale } from './Finale'
 import { Snow } from './Snow'
 import { Lightshow } from './Lightshow'
 import { Achievements } from './Achievements'
-import { CityLife } from './CityLife'
-import { TurfTint, turfScore } from './Turf'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -56,7 +56,7 @@ function useAttract() {
   return { on, down, pulse, caption, stop: () => setOn(false) }
 }
 
-/** Always takes the same space, so the Rewind button never jumps. */
+/** Empty when idle, so the dock's single message slot falls back to the caption. */
 function Cooldown({ state }: { state: CooldownState | null }) {
   const [now, setNow] = useState(Date.now())
   useEffect(() => {
@@ -215,15 +215,12 @@ export default function App() {
         startedAt={city.countdownAt ?? city.rewindRun?.at ?? 0}
       />
       <RewindOverlay active={city.rewinding && !city.countdownAt && !demo.on} startedAt={city.rewindRun?.at ?? 0} />
-      <MuteButton />
-      <header>
-        <p className="eyebrow">A shared city · Toronto</p>
+      <header className="topbar">
         <h1>Undo Toronto</h1>
-        {nameChosen ? <NameChip name={name} onChange={setName} /> : <NamePrompt suggested={name} onChange={setName} />}
-        <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
-        <p className="sub">
-          {city.people} {city.people === 1 ? 'person' : 'people'} here · {downCount} {downCount === 1 ? 'block' : 'blocks'} demolished
-        </p>
+        <div className="topbar-right">
+          {nameChosen && <NameChip name={name} onChange={setName} />}
+          <MuteButton />
+        </div>
       </header>
 
       <div className={kick ? `stage shake${kick % 2}` : 'stage'}>
@@ -241,32 +238,39 @@ export default function App() {
           pulse={demo.on ? demo.pulse : null}
           ping={demo.on ? null : city.othersHit}
           damage={demo.on ? undefined : city.damage}
-          overlay={demo.on ? undefined : (
-            <>
-              <TurfTint owner={turfScore(city.events).owner} />
-              <CityLife rubble={city.shown} rewinding={city.rewinding} />
-            </>
-          )}
+          overlay={demo.on ? undefined : (<><TurfTint owner={turfScore(city.events).owner} /><CityLife rubble={city.shown} rewinding={city.rewinding} /></>)}
         />
       </div>
 
-      <Progress down={downCount} total={BUILDINGS} rewinding={city.rewinding} />
-      <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
-      <Cooldown state={city.cooldown} />
-      <button
-        className={`rewind ${demo.on && demo.caption === 'rewind' ? 'hint' : ''}`}
-        onClick={city.rewind}
-        disabled={demo.on || city.rewinding || city.sendingRewind || (city.shown.size === 0 && city.damage.size === 0)}
-      >
-        ⏪ Rewind
-      </button>
-      <ReactionBar onReact={city.react} />
-      <Brag events={city.events} me={CLIENT_ID} />
-      <Leaderboard events={city.events} me={CLIENT_ID} />
-      <History events={city.events} ready={city.ready} />
-      <footer>
-        Every tap is saved in Supabase and replayed live for everyone. Map data {CREDIT}.
-      </footer>
+      <aside className="side">
+        <div className="meter">
+          <span className="people"><i aria-hidden />{city.people} {city.people === 1 ? 'person' : 'people'} here</span>
+          <Progress down={downCount} total={BUILDINGS} rewinding={city.rewinding} />
+        </div>
+        <div className="dock">
+          <div className="dock-msg">
+            <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
+            <Cooldown state={city.cooldown} />
+            <Brag events={city.events} me={CLIENT_ID} />
+          </div>
+          <div className="dock-controls">
+            <button
+              className={`rewind ${demo.on && demo.caption === 'rewind' ? 'hint' : ''}`}
+              onClick={city.rewind}
+              disabled={demo.on || city.rewinding || city.sendingRewind || (city.shown.size === 0 && city.damage.size === 0)}
+            >
+              ⏪ Rewind
+            </button>
+            <ReactionBar onReact={city.react} />
+          </div>
+          {!nameChosen && <NamePrompt suggested={name} onChange={setName} />}
+        </div>
+        <div className="feed">
+          <Leaderboard events={city.events} me={CLIENT_ID} />
+          <History events={city.events} ready={city.ready} />
+        </div>
+        <footer>Saved in Supabase, live for everyone · Map data {CREDIT}</footer>
+      </aside>
     </main>
   )
 }

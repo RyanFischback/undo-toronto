@@ -1,8 +1,8 @@
-/* "Share your wreckage": a small secondary button, quieter than Rewind. */
+/* "Share your wreckage": a small secondary button, quieter than Rewind. Shares the dock's message slot. */
 .brag {
-  min-height: 44px; margin-top: 10px; padding: 0 18px; border: 1px solid #334155; border-radius: 999px;
+  min-height: 40px; margin: 0; padding: 0 16px; border: 1px solid #334155; border-radius: 999px;
   background: #0f172a; color: #fbbf24; cursor: pointer;
-  font: 600 12px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0.1em; text-transform: uppercase;
+  font: 600 11px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0.12em; text-transform: uppercase;
   transition: background-color 150ms ease-out, transform 150ms ease-out;
 }
 .brag:hover { background: #1e293b; }

@@ -1,14 +1,18 @@
-/* "YOU ARE 🦝 Raccoon 42 ✎": one small pill under the title; tap to rename. */
+/* "YOU ARE 🦝 Raccoon 42 ✎": one small pill in the top bar; tap to rename. The label shows from 700px. */
 .name-chip {
-  display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 32px;
-  margin: 6px auto 0; padding: 4px 12px; border: 1px solid #1e293b; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px; min-width: 0; max-width: 160px; min-height: 40px;
+  margin: 0; padding: 4px 12px; border: 1px solid #1e293b; border-radius: 999px;
   background: #0f172a; color: #e2e8f0; font: 600 13px/1.2 system-ui, -apple-system, 'Segoe UI', sans-serif;
   cursor: pointer; touch-action: manipulation; white-space: nowrap; transition: border-color 150ms;
 }
 .name-chip:hover, .name-chip:focus-visible, .name-chip.editing { border-color: #fbbf24; outline: none; }
 .name-label {
-  flex: none; color: #64748b; font: 600 10px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-  letter-spacing: 0.18em; text-transform: uppercase;
+  display: none; flex: none; color: #64748b; font: 600 11px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.12em; text-transform: uppercase;
+}
+@media (min-width: 700px) {
+  .name-chip { max-width: 280px; }
+  .name-label { display: inline; }
 }
 .name-emoji { flex: none; font-size: 14px; }
 .name-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
@@ -16,7 +20,7 @@
 
 /* 16px stops iOS from zooming in on focus. The app disables text selection; inputs need it back. */
 .name-input {
-  width: 13em; max-width: 60vw; padding: 0; border: 0; background: transparent; color: #f8fafc;
+  width: 13em; max-width: 100%; min-width: 0; padding: 0; border: 0; background: transparent; color: #f8fafc;
   font: 600 16px/1.2 system-ui, -apple-system, 'Segoe UI', sans-serif; caret-color: #fbbf24;
   outline: none; user-select: text; -webkit-user-select: text;
 }
@@ -25,13 +29,13 @@
   .name-chip { transition: none; }
 }
 
-/* First-visit welcome card: pick a name or stay anonymous. */
+/* First-visit welcome card under the dock: pick a name or stay anonymous. */
 .name-prompt {
-  display: flex; flex-direction: column; align-items: center; gap: 6px; width: min(100%, 360px);
-  margin: 8px auto 0; padding: 10px 12px; border: 1px solid #334155; border-radius: 12px; background: #0f172a;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; width: min(100%, 360px);
+  margin: 0; padding: 8px; border: 1px solid #334155; border-radius: 12px; background: #0f172a;
 }
-.name-prompt-q { color: #e2e8f0; font: 700 14px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; }
-.name-prompt-row { display: flex; gap: 6px; width: 100%; }
+.name-prompt-q { color: #e2e8f0; font: 700 13px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.name-prompt-row { display: flex; gap: 8px; width: 100%; }
 .name-prompt-input {
   flex: 1; min-width: 0; min-height: 44px; padding: 0 12px; border: 1px solid #1e293b; border-radius: 10px;
   background: #020617; color: #f8fafc; font: 600 16px system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -39,10 +43,10 @@
 }
 .name-prompt-input:focus { border-color: #fbbf24; }
 .name-prompt-go {
-  flex: none; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: #fbbf24;
-  color: #0f172a; font: 800 14px system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer;
+  flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: #fbbf24;
+  color: #0f172a; font: 800 13px system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer;
 }
 .name-prompt-anon {
-  min-height: 32px; padding: 0 8px; border: 0; background: none; color: #64748b;
-  font: 600 12px system-ui, -apple-system, 'Segoe UI', sans-serif; text-decoration: underline; cursor: pointer;
+  min-height: 40px; padding: 0 8px; border: 0; background: none; color: #64748b;
+  font: 600 13px system-ui, -apple-system, 'Segoe UI', sans-serif; text-decoration: underline; cursor: pointer;
 }

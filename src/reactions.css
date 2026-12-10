@@ -1,14 +1,14 @@
 /* Emoji reactions: a bar of four buttons and a floating layer. Only transform and opacity animate. */
 
 .rx-bar {
-  display: inline-flex; gap: 8px; padding: 6px;
+  flex: none; display: inline-flex; gap: 4px; padding: 4px;
   border: 1px solid #1e293b; border-radius: 999px; background: #0f172a;
   user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
 }
 .rx-btn {
-  width: 52px; height: 52px; padding: 0; border-radius: 50%;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
   border: 1px solid #1e293b; background: #111c33; color: inherit;
-  display: grid; place-items: center; font-size: 26px; line-height: 1; cursor: pointer;
+  display: grid; place-items: center; font-size: 22px; line-height: 1; cursor: pointer;
   touch-action: manipulation; transition: transform 120ms ease-out;
 }
 .rx-btn span { pointer-events: none; }

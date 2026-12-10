@@ -2,26 +2,27 @@
    Rows are absolutely placed by translateY, so reordering glides; only transform and opacity animate. */
 .leaderboard {
   --lb-row: 22px; /* keep in sync with ROW in Leaderboard.tsx */
-  box-sizing: border-box; width: 100%; max-width: 560px; margin-top: 14px; flex: none;
+  box-sizing: border-box; width: 100%; flex: none;
   border: 1px solid #1e293b; border-radius: 10px; background: #0f172a;
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 .lb-head {
   display: flex; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid #1e293b;
-  color: #64748b; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: #64748b; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
 }
-.lb-rows { position: relative; list-style: none; margin: 0; padding: 0; height: calc(6 * var(--lb-row) + 14px); overflow: hidden; }
+.lb-rows { position: relative; list-style: none; margin: 0; padding: 0; height: calc(6 * var(--lb-row) + 8px); overflow: hidden; }
 
 .lb-row {
-  position: absolute; top: 6px; left: 6px; right: 6px; height: var(--lb-row); padding: 0 6px; border-radius: 6px;
-  display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 10px; align-items: center;
-  font-size: 12px; color: #94a3b8; white-space: nowrap;
+  position: absolute; top: 4px; left: 4px; right: 4px; height: var(--lb-row); padding: 0 8px; border-radius: 6px;
+  display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 8px; align-items: center;
+  font: 13px system-ui, -apple-system, 'Segoe UI', sans-serif; color: #94a3b8; white-space: nowrap;
   transition: transform 350ms cubic-bezier(0.2, 0.9, 0.3, 1);
   animation: lb-in 300ms ease-out;
 }
-.lb-rank { color: #475569; text-align: center; font-variant-numeric: tabular-nums; }
+.lb-rank, .lb-count { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.lb-rank { color: #475569; font-size: 11px; text-align: center; }
 .lb-name { overflow: hidden; text-overflow: ellipsis; }
-.lb-count { color: #e2e8f0; font-weight: 600; font-variant-numeric: tabular-nums; animation: lb-bump 300ms ease-out; }
+.lb-count { color: #e2e8f0; font-weight: 600; animation: lb-bump 300ms ease-out; }
 
 /* #1 wears the crown, in amber. */
 .lb-first .lb-name, .lb-first .lb-count { color: #fbbf24; }
@@ -31,7 +32,7 @@
 .lb-me .lb-rank { color: #fbbf24; }
 .lb-you { color: #cbd5e1; }
 
-.lb-empty { display: flex; align-items: center; height: 100%; padding: 0 12px; font-size: 12px; color: #475569; }
+.lb-empty { display: flex; align-items: center; height: 100%; padding: 0 8px; font: 13px system-ui, -apple-system, 'Segoe UI', sans-serif; color: #475569; }
 
 @keyframes lb-in { from { opacity: 0; } }
 @keyframes lb-bump { from { opacity: 0.4; transform: translateY(-3px); } }
