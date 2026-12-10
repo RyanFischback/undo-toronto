@@ -15,3 +15,5 @@ npm run dev
 ```
 
 Database setup: run `supabase/schema.sql` in the Supabase SQL editor.
+
+Live: https://undo-toronto.vercel.app (Vercel deploys every push to `main`).
