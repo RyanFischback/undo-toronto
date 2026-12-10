@@ -1,19 +1,22 @@
 import { useMemo, type JSX } from 'react'
 import type { CityEvent } from './supabase'
+import { HP } from './useCity'
 import './leaderboard.css'
 
 const ROW = 22 // px; must match --lb-row in leaderboard.css
 const TOP = 5
 
-type Wrecker = { id: string; name: string; count: number; reachedAt: number }
+type Wrecker = { id: string; name: string; count: number; hits: number; reachedAt: number }
 
-/** Rank players by distinct blocks demolished since the last Rewind. Ties go to whoever got there first. */
+/** Rank players by buildings toppled (the final hit) since the last Rewind, then by hits landed. Ties go to whoever got there first. */
 function rankRound(events: CityEvent[]): Wrecker[] {
   let start = 0
   for (let i = events.length - 1; i >= 0; i--) {
     if (events[i].kind === 'rewind') { start = i + 1; break }
   }
-  const blocks = new Map<string, Set<number>>()
+  const onBlock = new Map<number, number>()
+  const toppled = new Map<string, number>()
+  const hits = new Map<string, number>()
   const reached = new Map<string, number>()
   const names = new Map<string, string>()
   for (let i = start; i < events.length; i++) {
@@ -21,15 +24,19 @@ function rankRound(events: CityEvent[]): Wrecker[] {
     if (!e.client_id) continue
     const name = e.name?.trim()
     if (name) names.set(e.client_id, name)
-    if (e.kind !== 'demolish' || e.block == null) continue
-    const set = blocks.get(e.client_id) ?? new Set<number>()
-    if (set.has(e.block)) continue
-    set.add(e.block)
-    blocks.set(e.client_id, set)
-    reached.set(e.client_id, e.id)
+    if (e.kind !== 'demolish' || e.block == null || !HP.has(e.block)) continue
+    const n = (onBlock.get(e.block) ?? 0) + 1
+    onBlock.set(e.block, n)
+    if (n > (HP.get(e.block) ?? 1)) continue
+    hits.set(e.client_id, (hits.get(e.client_id) ?? 0) + 1)
+    if (n === HP.get(e.block)) {
+      toppled.set(e.client_id, (toppled.get(e.client_id) ?? 0) + 1)
+      reached.set(e.client_id, e.id)
+    } else if (!reached.has(e.client_id)) reached.set(e.client_id, e.id)
   }
-  return [...blocks].map(([id, set]) => ({ id, name: names.get(id) ?? 'Someone', count: set.size, reachedAt: reached.get(id)! }))
-    .sort((a, b) => b.count - a.count || a.reachedAt - b.reachedAt)
+  return [...hits.keys()]
+    .map((id) => ({ id, name: names.get(id) ?? 'Someone', count: toppled.get(id) ?? 0, hits: hits.get(id) ?? 0, reachedAt: reached.get(id)! }))
+    .sort((a, b) => b.count - a.count || b.hits - a.hits || a.reachedAt - b.reachedAt)
 }
 
 /** Top wreckers since the last Rewind. `events` is the client's event list in id order (may include older rounds); `me` is this browser's client_id. */
