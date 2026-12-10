@@ -22,4 +22,4 @@ create policy "anon can insert events"
   with check (kind in ('demolish', 'rewind', 'ping') and (block is null or block between 0 and 999));
 
 -- Realtime: broadcast inserts on this table.
-alter publication supabase_realtime add table public.events;
+-- Was in the supabase_realtime publication; batch.sql moved live updates to a 1-second broadcast.

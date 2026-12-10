@@ -145,4 +145,5 @@ drop policy if exists "city-live presence" on realtime.messages;
 create policy "city-live presence" on realtime.messages for insert to anon, authenticated
   with check (realtime.topic() = 'city-live' and extension = 'presence');
 
--- After the new client is live:  alter publication supabase_realtime drop table public.events;
+-- Applied once the new client was live (phones now get rows only from the 1-second tick):
+alter publication supabase_realtime drop table public.events;
