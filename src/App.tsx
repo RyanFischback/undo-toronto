@@ -103,7 +103,7 @@ export default function App() {
         <h1>Undo Toronto</h1>
         <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
         <p className="sub">
-          {city.people} {city.people === 1 ? 'person' : 'people'} here · {city.shown.size} blocks demolished
+          {city.people} {city.people === 1 ? 'person' : 'people'} here · {city.shown.size} {city.shown.size === 1 ? 'block' : 'blocks'} demolished
         </p>
       </header>
 
