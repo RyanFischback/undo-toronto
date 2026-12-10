@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { BLOCKS, CREDIT } from './city'
 import { City } from './Skyline'
 import { CityLife } from './CityLife'
@@ -12,6 +12,10 @@ import { Finale } from './Finale'
 import { Snow } from './Snow'
 import { Lightshow } from './Lightshow'
 import { Achievements } from './Achievements'
+import { ambientRewind, setDestruction, startAmbient } from './ambient'
+import { GoldenLayer, goldenChime, useGolden } from './Golden'
+import { TurfBar } from './Turf'
+import { FirstWinToast, StarterGlow, useStarterBlock } from './FirstWin'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -146,7 +150,8 @@ function useHeadline() {
     const text = HEADLINE[nameOf(block)]
     if (text) setH({ key: Date.now(), text, who: `${who} did that.` })
   }
-  return { headline: h, announce }
+  const say = (text: string, who: string) => setH({ key: Date.now(), text, who })
+  return { headline: h, announce, say }
 }
 
 const BUILDINGS = BLOCKS.filter((b) => b.style !== 'lake').length
@@ -167,7 +172,7 @@ export default function App() {
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
-  const { headline, announce } = useHeadline()
+  const { headline, announce, say } = useHeadline()
   const combo = useCombo()
 
   // Sound for what other people do, and for every Rewind.
@@ -176,13 +181,34 @@ export default function App() {
     if (city.othersHit.felled) announce(city.othersHit.block, city.othersHit.name)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [city.othersHit])
-  useEffect(() => { if (city.rewindRun) rewindSound(city.rewindRun.ms) }, [city.rewindRun])
+  useEffect(() => { if (city.rewindRun) { rewindSound(city.rewindRun.ms); ambientRewind(city.rewindRun.ms) } }, [city.rewindRun])
   useEffect(() => { if (city.othersBatch) playBatch(city.othersBatch.blocks) }, [city.othersBatch])
 
   const downCount = demo.on ? demo.down.size : city.shown.size
+  useEffect(() => { setDestruction(downCount / BUILDINGS) }, [downCount])
+
+  // Golden Block: the same rare gold building on every phone; a headline when it falls while we watch.
+  const golden = useGolden(city.events, city.shown)
+  const goldenSeen = useRef<number | null>(null)
+  useEffect(() => {
+    if (golden.block !== null) goldenSeen.current = golden.block
+    if (golden.won && golden.won.block === goldenSeen.current) {
+      goldenSeen.current = null
+      goldenChime()
+      say('GOLDEN!', `${golden.won.mine ? 'You' : golden.won.name} toppled the gold building.`)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [golden.block, golden.won])
+
+  // First visit: a glowing starter building that falls in a couple of taps.
+  const [myTaps, setMyTaps] = useState(0)
+  const starter = useStarterBlock(city.hits, myTaps)
+  const [firstWin, setFirstWin] = useState(false)
   const tap = (id: number) => {
     const r = city.demolish(id)
     if (!r.sent) return
+    setMyTaps((t) => t + 1)
+    if (r.fells && id === starter) setFirstWin(true)
     const n = combo.register()
     hit(Math.min(12, n - 1))
     if (n % 5 === 0) comboChime(n)
@@ -204,7 +230,7 @@ export default function App() {
       : 'Tap a building until it falls. Big ones take a crew.'
 
   return (
-    <main className="app" onPointerDown={() => { unlockAudio(); if (demo.on) demo.stop() }}>
+    <main className="app" onPointerDown={() => { unlockAudio(); startAmbient(); if (demo.on) demo.stop() }}>
       {error && <div className="banner" role="alert">⚠ {error}</div>}
       <Snow intensity={downCount / BUILDINGS} reverse={city.rewinding} />
       <ReactionLayer reaction={city.reaction} />
@@ -226,6 +252,7 @@ export default function App() {
       <div className={kick ? `stage shake${kick % 2}` : 'stage'}>
         <ComboBadge count={combo.count} />
         {!demo.on && <LastHit hits={city.hits} />}
+        <FirstWinToast show={firstWin} />
         {headline && (
           <div key={headline.key} className="headline" role="status">
             <strong>{headline.text}</strong>
@@ -238,7 +265,14 @@ export default function App() {
           pulse={demo.on ? demo.pulse : null}
           ping={demo.on ? null : city.othersHit}
           damage={demo.on ? undefined : city.damage}
-          overlay={demo.on ? undefined : (<><TurfTint owner={turfScore(city.events).owner} /><CityLife rubble={city.shown} rewinding={city.rewinding} /></>)}
+          overlay={demo.on ? undefined : (
+            <>
+              <TurfTint owner={turfScore(city.events).owner} />
+              <GoldenLayer golden={golden.block} wonBlock={golden.won?.block ?? null} />
+              <StarterGlow block={starter} hitsOnIt={city.hits.get(starter ?? -1) ?? 0} />
+              <CityLife rubble={city.shown} rewinding={city.rewinding} />
+            </>
+          )}
         />
       </div>
 
@@ -248,6 +282,7 @@ export default function App() {
           <Progress down={downCount} total={BUILDINGS} rewinding={city.rewinding} />
         </div>
         <div className="dock">
+          {!demo.on && <TurfBar events={city.events} me={CLIENT_ID} />}
           <div className="dock-msg">
             <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
             <Cooldown state={city.cooldown} />
