@@ -79,7 +79,8 @@ function merge(current: CityEvent[], incoming: CityEvent[]): CityEvent[] {
   return sinceLastRewind(all)
 }
 
-export function useCity(name: string) {
+/** `onRows` sees every new row as it arrives (ticks and our own inserts), before trimming. */
+export function useCity(name: string, onRows?: (rows: CityEvent[]) => void) {
   const [events, setEvents] = useState<CityEvent[]>([])
   const [pending, setPending] = useState<ReadonlyMap<number, number>>(new Map())
   const [anim, setAnim] = useState<Set<number> | null>(null) // blocks shown down while Rewind animates
@@ -102,11 +103,13 @@ export function useCity(name: string) {
   const eventsRef = useRef<CityEvent[]>([])
   const pendingRef = useRef(pending)
   const nameRef = useRef(name)
+  const onRowsRef = useRef(onRows)
   const animRef = useRef(anim)
   const timers = useRef<number[]>([])
   const sends = useRef<number[]>([])
   useEffect(() => {
     nameRef.current = name
+    onRowsRef.current = onRows
     pendingRef.current = pending
     animRef.current = anim
   })
@@ -137,6 +140,7 @@ export function useCity(name: string) {
 
   /** Takes new rows (from a tick, a fetch, or our own insert) and reacts to what they mean. */
   const ingest = useCallback((rows: CityEvent[], live: boolean) => {
+    onRowsRef.current?.(rows)
     const before = eventsRef.current
     if (live) {
       for (const r of rows) {

@@ -20,6 +20,7 @@ import { RewindCrane, RewindToast, pickCraneBlock } from './RewindEnd'
 import { copy } from './copy'
 import { useAttract, useIdleHint } from './attract'
 import { GhostHand } from './GhostHand'
+import { RushHourLayer, useRushHour } from './RushHour'
 import { EdgeWalk, EggToast, LakeEggs, useEdgeWalk, useRaccoonEgg } from './EasterEggs'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
@@ -126,7 +127,11 @@ function MuteButton() {
 export default function App() {
   const [name, setName] = useName()
   const nameChosen = useNameChosen()
-  const city = useCity(name)
+  // Rush Hour needs every row as it arrives; it is fed through a ref because it's created after the city.
+  const feedRush = useRef<(rows: CityEvent[]) => void>(() => {})
+  const city = useCity(name, (rows) => feedRush.current(rows))
+  const rush = useRushHour(city.people)
+  useEffect(() => { feedRush.current = rush.feed }, [rush.feed])
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
@@ -201,6 +206,7 @@ export default function App() {
       {error && <div className="banner" role="alert">⚠ {error}</div>}
       <Snow intensity={downCount / BUILDINGS} reverse={city.rewinding} />
       <ReactionLayer reaction={city.reaction} />
+      {!demo.on && <RushHourLayer rush={rush} />}
       <Achievements events={city.events} me={CLIENT_ID} combo={combo.count} />
       <Finale active={fallen && sawStanding} />
       <Lightshow

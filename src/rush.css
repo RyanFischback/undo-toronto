@@ -1,0 +1,71 @@
+/* Rush Hour (RushHour.tsx): siren lead-in, a red-amber tint over the page, a timer pill. Only transform and opacity animate. */
+.rush, .rush * { pointer-events: none; }
+.rush { position: fixed; inset: 0; z-index: 17; overflow: hidden; }
+
+/* The tint: red-amber at the edges, clear in the middle so the city stays readable. Fades in for the round. */
+.rush-tint {
+  position: absolute; inset: 0; opacity: 0; transition: opacity 600ms ease-out;
+  background:
+    radial-gradient(ellipse 130% 95% at 50% 50%, transparent 45%, rgba(220, 38, 38, 0.32) 100%),
+    linear-gradient(180deg, rgba(245, 158, 11, 0.16), transparent 30%, transparent 70%, rgba(220, 38, 38, 0.16));
+}
+.rush-round .rush-tint { opacity: 1; }
+.rush-urgent .rush-tint { animation: rush-throb 1s ease-in-out infinite; }
+@keyframes rush-throb { 50% { opacity: 0.5; } }
+
+/* Lead-in: two siren lights in the top corners, taking turns. */
+.rush-light { position: absolute; top: -20vh; width: 80vw; height: 60vh; opacity: 0; animation: rush-siren 900ms ease-in-out infinite; }
+.rush-light-a { left: -30vw; background: radial-gradient(closest-side, rgba(239, 68, 68, 0.38), transparent); }
+.rush-light-b { right: -30vw; background: radial-gradient(closest-side, rgba(245, 158, 11, 0.34), transparent); animation-delay: -450ms; }
+@keyframes rush-siren { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+
+/* The pill: just under the top bar, over the sky. */
+.rush-top {
+  position: absolute; top: calc(env(safe-area-inset-top, 0px) + 60px); left: 0; right: 0;
+  display: flex; justify-content: center; padding: 0 12px;
+}
+@media (min-width: 960px) { .rush-top { top: 76px; } }
+
+.rush-banner {
+  display: flex; align-items: center; gap: 12px; max-width: 100%; min-width: 0;
+  padding: 8px 16px; border: 2px solid #f59e0b; border-radius: 14px;
+  background: rgba(15, 23, 42, 0.94); color: #f8fafc;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35), 0 10px 30px rgba(239, 68, 68, 0.3);
+  transform-origin: top center; animation: rush-in 380ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+.rush-over .rush-banner { border-color: #fbbf24; animation: rush-in 380ms cubic-bezier(0.3, 1.5, 0.5, 1) both, rush-out 300ms ease-in 2700ms both; }
+@keyframes rush-in { from { opacity: 0; transform: translateY(-8px) scale(0.92); } }
+@keyframes rush-out { to { opacity: 0; transform: translateY(-6px) scale(0.96); } }
+
+.rush-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rush-eyebrow {
+  color: #fbbf24; font: 700 11px/1.2 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.18em; text-transform: uppercase;
+}
+.rush-title {
+  font: 800 20px/1.1 system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -0.01em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.rush-num { display: inline-block; min-width: 1.3em; color: #f87171; font-variant-numeric: tabular-nums; animation: rush-pop 400ms ease-out both; }
+.rush-line { color: #cbd5e1; font-size: 13px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.rush-line b { color: #f8fafc; font-weight: 800; }
+
+.rush-timer {
+  flex: none; color: #fbbf24; font: 800 24px/1 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.rush-urgent .rush-timer { color: #f87171; animation: rush-pop 400ms ease-out both; }
+@keyframes rush-pop { from { transform: scale(1.25); } }
+
+/* For screen readers only: one line per phase change. */
+.rush-sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* No pulsing: a steady tint, still siren lights, numbers that just change. */
+  .rush-banner, .rush-over .rush-banner, .rush-num, .rush-urgent .rush-timer, .rush-urgent .rush-tint { animation: none; }
+  .rush-light { animation: none; opacity: 0.5; }
+  .rush-tint { transition: none; }
+}
