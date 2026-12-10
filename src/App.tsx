@@ -10,6 +10,8 @@ import { Finale } from './Finale'
 import { Snow } from './Snow'
 import { Lightshow } from './Lightshow'
 import { Achievements } from './Achievements'
+import { CityLife } from './CityLife'
+import { TurfTint, turfScore } from './Turf'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -238,6 +240,13 @@ export default function App() {
           onTap={demo.on ? undefined : (b) => tap(b.id)}
           pulse={demo.on ? demo.pulse : null}
           ping={demo.on ? null : city.othersHit}
+          damage={demo.on ? undefined : city.damage}
+          overlay={demo.on ? undefined : (
+            <>
+              <TurfTint owner={turfScore(city.events).owner} />
+              <CityLife rubble={city.shown} rewinding={city.rewinding} />
+            </>
+          )}
         />
       </div>
 
