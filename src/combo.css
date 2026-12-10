@@ -1,0 +1,29 @@
+/* Combo badge over the top of the city. Only transform and opacity animate. */
+.combo {
+  position: absolute; top: 8%; left: 50%; z-index: 4; transform: translateX(-50%);
+  pointer-events: none; opacity: 1; transition: opacity 400ms ease-out;
+}
+.combo.out { opacity: 0; }
+
+.combo-pop {
+  display: inline-block; padding: 5px 12px 6px; border: 2px solid #fbbf24; border-radius: 10px;
+  background: rgba(15, 23, 42, 0.88); color: #fbbf24; white-space: nowrap;
+  font: 800 13px/1 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0.14em;
+  text-shadow: 0 2px 0 #78350f; box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+  animation: combo-pop 260ms cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+.combo-pop b { font-size: 22px; font-weight: 900; letter-spacing: 0.02em; margin-right: 4px; }
+
+/* Hotter as it grows. */
+.combo.hot .combo-pop { border-color: #fb923c; color: #fb923c; }
+.combo.blaze .combo-pop { border-color: #f87171; color: #fde68a; text-shadow: 0 2px 0 #991b1b; }
+
+@keyframes combo-pop {
+  0% { transform: scale(1.45) rotate(-4deg); }
+  100% { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .combo { transition-duration: 1ms; }
+  .combo-pop { animation: none; }
+}
