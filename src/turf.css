@@ -1,0 +1,42 @@
+/* Turf: "You're Blue" pill and the Blue/Red split meter. At most 36px tall, fits a 360px phone. */
+.turfbar {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; max-width: 440px; height: 28px; box-sizing: border-box;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+.turfbar-you {
+  flex: none; padding: 4px 10px; border-radius: 999px;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+  color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+.turfbar-blue { background: #3b82f6; box-shadow: 0 0 12px rgba(59, 130, 246, 0.5); }
+.turfbar-red { background: #ef4444; box-shadow: 0 0 12px rgba(239, 68, 68, 0.5); }
+
+.turfbar-meter {
+  position: relative; flex: 1; min-width: 0; height: 20px; overflow: hidden;
+  border-radius: 999px; background: rgba(11, 17, 32, 0.88); border: 1px solid rgba(255, 255, 255, 0.12);
+}
+/* Two full-width halves scaled from opposite ends, so a score change only animates transform. */
+.turfbar-fill {
+  position: absolute; inset: 0; transition: transform 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.turfbar-fill-blue { background: #3b82f6; transform-origin: left center; }
+.turfbar-fill-red { background: #ef4444; transform-origin: right center; }
+.turfbar-empty .turfbar-fill { opacity: 0.25; }
+
+.turfbar-num {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap;
+  color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.turfbar-num-blue { left: 9px; }
+.turfbar-num-red { right: 9px; }
+
+/* Rubble tint: fades in when a lot changes hands. */
+.turftint-lot { animation: turftint-in 400ms ease-out both; }
+@keyframes turftint-in { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .turfbar-fill { transition: none; }
+  .turftint-lot { animation: none; }
+}
