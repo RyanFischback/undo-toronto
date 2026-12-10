@@ -20,6 +20,7 @@ import { RewindCrane, RewindToast, pickCraneBlock } from './RewindEnd'
 import { copy } from './copy'
 import { useAttract, useIdleHint } from './attract'
 import { GhostHand } from './GhostHand'
+import { EdgeWalk, EggToast, LakeEggs, useEdgeWalk, useRaccoonEgg } from './EasterEggs'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -159,6 +160,11 @@ export default function App() {
 
   // First visit: a glowing starter building that falls in a couple of taps.
   const [myTaps, setMyTaps] = useState(0)
+  // Easter eggs on the scenery: the lake, the raccoon, the CN Tower EdgeWalk.
+  const [eggToast, setEggToast] = useState<{ text: string | null; id: number }>({ text: null, id: 0 })
+  const onEggToast = (text: string) => setEggToast((t) => ({ text, id: t.id + 1 }))
+  const raccoon = useRaccoonEgg(onEggToast)
+  const edge = useEdgeWalk(onEggToast)
   // Nobody tapping for a while: the ghost hand points at an easy building again.
   const [lastTapAt, setLastTapAt] = useState(() => Date.now())
   const idleHint = useIdleHint(!demo.on && city.ready && !city.rewinding, lastTapAt, city.shown)
@@ -168,6 +174,7 @@ export default function App() {
     const r = city.demolish(id)
     if (!r.sent) return
     setLastTapAt(Date.now())
+    edge.onHit(id)
     setMyTaps((t) => t + 1)
     if (r.fells && id === starter) setFirstWin(true)
     const n = combo.register()
@@ -213,6 +220,7 @@ export default function App() {
         <ComboBadge count={combo.count} />
         {!demo.on && <LastHit hits={city.hits} />}
         <FirstWinToast show={firstWin} />
+        <EggToast {...eggToast} />
         {!demo.on && <RewindToast rewinding={city.rewinding} />}
         {headline && (
           <div key={headline.key} className="headline" role="status">
@@ -231,7 +239,9 @@ export default function App() {
               <TurfTint owner={turfScore(city.events).owner} />
               <GoldenLayer golden={golden.block} wonBlock={golden.won?.block ?? null} />
               <StarterGlow block={starter} hitsOnIt={city.hits.get(starter ?? -1) ?? 0} />
-              <CityLife rubble={city.shown} rewinding={city.rewinding} />
+              <LakeEggs onToast={onEggToast} />
+              <CityLife rubble={city.shown} rewinding={city.rewinding} onShoo={raccoon.onShoo} />
+              <EdgeWalk active={edge.active && !city.shown.has(25)} />
               {idleHint !== null && <GhostHand block={idleHint} pressKey={0} loop />}
               <RewindCrane rewinding={city.rewinding} craneBlock={pickCraneBlock(city.rewindRun?.at ?? 0)} />
             </>
