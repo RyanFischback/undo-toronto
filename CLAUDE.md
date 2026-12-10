@@ -82,6 +82,10 @@ Bad actors get momentary timeouts, enforced in Postgres so a direct API call can
 - **Roles:** product and design calls are Claude's. Engineering trade-offs that change cost, risk or
   scope get flagged to the user; anything the user must understand or decide gets asked.
 - Ask before adding any library beyond React and `@supabase/supabase-js`.
+- **Deleting database data:** until the project is submitted on the Builder Day platform, Claude and
+  subagents may delete test or junk rows in this project's Supabase database without asking. Once it is
+  submitted, ask the user before deleting anything (voters and hosts are looking at the real data then).
+  Never drop tables, policies or the project itself without asking.
 - Deploy after every working feature (push to `main` → Vercel builds). Verify the live URL, not just local.
 - Code stays simple and readable. No dead code, no premature abstractions.
 - No Claude attribution in commits or PRs.
