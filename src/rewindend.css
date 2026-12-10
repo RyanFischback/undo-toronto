@@ -1,16 +1,16 @@
 /* End of every Rewind: a crane lands on a roof, and a one-line toast. Only transform and opacity animate. */
 
 /* The whole crane: on the roof for ~8 s, then fades (8600 ms total, matches CRANE_MS). */
-.rc { pointer-events: none; }
-.rc-life { animation: rc-life 8600ms linear both; }
-@keyframes rc-life {
+.rewind-crane { pointer-events: none; }
+.crane-life { animation: crane-life 8600ms linear both; }
+@keyframes crane-life {
   0%, 93% { opacity: 1; }
   100% { opacity: 0; }
 }
 
 /* Drops from above, lands at 60% (~420 ms, when the bell rings), bounces twice and settles. */
-.rc-drop { animation: rc-drop 700ms both; will-change: transform, opacity; }
-@keyframes rc-drop {
+.crane-drop { animation: crane-drop 700ms both; will-change: transform, opacity; }
+@keyframes crane-drop {
   0% { opacity: 0; transform: translateY(-90px); animation-timing-function: cubic-bezier(0.5, 0, 1, 0.6); }
   12% { opacity: 1; }
   60% { transform: translateY(0); animation-timing-function: ease-out; }
@@ -21,11 +21,11 @@
 }
 
 /* The load on the hook swings after the landing and comes to rest. */
-.rc-hook {
+.crane-hook {
   transform-box: fill-box; transform-origin: 50% 0;
-  animation: rc-sway 1600ms ease-in-out 420ms both;
+  animation: crane-sway 1600ms ease-in-out 420ms both;
 }
-@keyframes rc-sway {
+@keyframes crane-sway {
   0%, 100% { transform: rotate(0deg); }
   20% { transform: rotate(7deg); }
   45% { transform: rotate(-4deg); }
@@ -33,18 +33,18 @@
 }
 
 /* Two puffs of roof dust where the crane touches down. */
-.rc-puff ellipse {
+.crane-puff ellipse {
   fill: #d6d3d1; opacity: 0; transform-box: fill-box; transform-origin: center;
-  animation: rc-puff 600ms ease-out 420ms both;
+  animation: crane-puff 600ms ease-out 420ms both;
 }
-@keyframes rc-puff {
+@keyframes crane-puff {
   0% { opacity: 0.8; transform: scale(0.3); }
   100% { opacity: 0; transform: scale(1.8) translateY(-2px); }
 }
 
 /* Aviation light on the peak, about once a second. */
-.rc-light { animation: rc-blink 1000ms steps(1) infinite; }
-@keyframes rc-blink { 50% { opacity: 0.15; } }
+.crane-light { animation: crane-blink 1000ms steps(1) infinite; }
+@keyframes crane-blink { 50% { opacity: 0.15; } }
 
 /* Toast: bottom of the city, above the lake. */
 .rw-toast-live {
@@ -67,8 +67,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   /* The crane is simply there; no drop, sway, dust or blinking. It still fades out at the end. */
-  .rc-drop, .rc-hook, .rc-light { animation: none; }
-  .rc-puff { display: none; }
+  .crane-drop, .crane-hook, .crane-light { animation: none; }
+  .crane-puff { display: none; }
   .rw-toast { animation-name: rw-toast-fade; }
 }
 @keyframes rw-toast-fade {

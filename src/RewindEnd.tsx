@@ -89,12 +89,12 @@ function CraneArt() {
       <rect x={2.4} y={-30} width={2.4} height={1.3} fill="#38bdf8" />
       <rect x={5.5} y={-31} width={5} height={3.4} fill="#78716c" />
       <rect x={-18.6} y={-31.6} width={3.2} height={1.6} fill="#a16207" />
-      <g className="rc-hook">
+      <g className="crane-hook">
         <path d="M-17,-30V-20" stroke="#cbd5e1" strokeWidth={0.4} />
         <rect x={-22} y={-20} width={10} height={1.8} fill="#94a3b8" />
         <rect x={-22} y={-20} width={10} height={0.6} fill="#cbd5e1" />
       </g>
-      <circle className="rc-light" cx={0} cy={-38.6} r={1.2} fill="#ef4444" />
+      <circle className="crane-light" cx={0} cy={-38.6} r={1.2} fill="#ef4444" />
     </>
   )
 }
@@ -111,13 +111,13 @@ export function RewindCrane({ rewinding, craneBlock }: { rewinding: boolean; cra
   const roof = ART.get(craneBlock)?.top
   if (run === null || rewinding || !roof) return null
   return (
-    <g key={run} className="rc" transform={`translate(${roof[0].toFixed(1)} ${roof[1].toFixed(1)})`} aria-hidden>
-      <g className="rc-life">
-        <g className="rc-puff">
+    <g key={run} className="rewind-crane" transform={`translate(${roof[0].toFixed(1)} ${roof[1].toFixed(1)})`} aria-hidden>
+      <g className="crane-life">
+        <g className="crane-puff">
           <ellipse cx={-6} cy={-1} rx={4} ry={2} />
           <ellipse cx={6} cy={-1} rx={4} ry={2} />
         </g>
-        <g className="rc-drop">
+        <g className="crane-drop">
           <CraneArt />
         </g>
       </g>

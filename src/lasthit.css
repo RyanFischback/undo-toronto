@@ -1,6 +1,6 @@
 /* A landmark one hit from falling: the whole room sees it at once. Sits below .headline, above the city. */
 .lasthit {
-  position: absolute; z-index: 3; top: 56px; left: 0; right: 0;
+  position: absolute; z-index: 3; top: 52px; left: 0; right: 0;
   display: flex; justify-content: center; pointer-events: none;
 }
 .lasthit-pill {

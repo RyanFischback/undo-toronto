@@ -1,6 +1,6 @@
 /* Combo badge over the top of the city. Only transform and opacity animate. */
 .combo {
-  position: absolute; top: 8%; left: 50%; z-index: 4; transform: translateX(-50%);
+  position: absolute; top: 8px; left: 50%; z-index: 4; transform: translateX(-50%); /* stage-top stack: combo 8px, last-hit 52px, headline 30% */
   pointer-events: none; opacity: 1; transition: opacity 400ms ease-out;
 }
 .combo.out { opacity: 0; }
