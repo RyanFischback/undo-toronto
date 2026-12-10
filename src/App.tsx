@@ -85,10 +85,36 @@ function History({ events }: { events: CityEvent[] }) {
   )
 }
 
-/** Shakes the city briefly; bump `kick` to restart the animation. */
+/** Shakes the city briefly. Alternating two identical animations restarts it without remounting the city. */
 function useShake() {
   const [kick, setKick] = useState(0)
   return { kick, shake: () => setKick((k) => k + 1) }
+}
+
+// Landmarks get a headline when they fall.
+const HEADLINE: Record<string, string> = {
+  'CN Tower': 'THE CN TOWER IS DOWN',
+  'Rogers Centre': 'THE DOME HAS FALLEN',
+  'Union Station': 'UNION STATION IS GONE',
+  'Scotiabank Arena': 'NO MORE LEAFS GAMES',
+  'City Hall': 'CITY HALL IS RUBBLE',
+  'Eaton Centre': 'THE EATON CENTRE IS CLOSED',
+  'TD Centre': 'TD CENTRE IS DOWN',
+  'Royal Bank Plaza': 'THE GOLD TOWER FELL',
+}
+
+function useHeadline() {
+  const [h, setH] = useState<{ key: number; text: string; who: string } | null>(null)
+  useEffect(() => {
+    if (!h) return
+    const t = setTimeout(() => setH(null), 1800)
+    return () => clearTimeout(t)
+  }, [h])
+  const announce = (block: number, mine: boolean) => {
+    const text = HEADLINE[nameOf(block)]
+    if (text) setH({ key: Date.now(), text, who: mine ? 'You did that.' : 'Someone did that.' })
+  }
+  return { headline: h, announce }
 }
 
 const BUILDINGS = BLOCKS.filter((b) => b.style !== 'lake').length
@@ -107,9 +133,15 @@ export default function App() {
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
+  const { headline, announce } = useHeadline()
 
   // Sound for what other people do, and for every Rewind.
-  useEffect(() => { if (city.othersHit) distant() }, [city.othersHit])
+  useEffect(() => {
+    if (!city.othersHit) return
+    distant()
+    announce(city.othersHit.block, false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [city.othersHit])
   useEffect(() => { if (city.rewindRun) rewindSound(city.rewindRun.ms) }, [city.rewindRun])
 
   const caption = demo.on
@@ -134,10 +166,16 @@ export default function App() {
         </p>
       </header>
 
-      <div key={kick} className={kick ? 'stage shake' : 'stage'}>
+      <div className={kick ? `stage shake${kick % 2}` : 'stage'}>
+        {headline && (
+          <div key={headline.key} className="headline" role="status">
+            <strong>{headline.text}</strong>
+            <span>{headline.who}</span>
+          </div>
+        )}
         <City
           demolished={demo.on ? demo.down : city.shown}
-          onTap={demo.on ? undefined : (b) => { crunch(); shake(); city.demolish(b.id) }}
+          onTap={demo.on ? undefined : (b) => { crunch(); shake(); announce(b.id, true); city.demolish(b.id) }}
           pulse={demo.on ? demo.pulse : null}
           ping={demo.on ? null : city.othersHit}
         />
