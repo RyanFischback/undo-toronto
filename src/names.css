@@ -1,0 +1,26 @@
+/* "YOU ARE 🦝 Raccoon 42 ✎": one small pill under the title; tap to rename. */
+.name-chip {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 32px;
+  margin: 6px auto 0; padding: 4px 12px; border: 1px solid #1e293b; border-radius: 999px;
+  background: #0f172a; color: #e2e8f0; font: 600 13px/1.2 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  cursor: pointer; touch-action: manipulation; white-space: nowrap; transition: border-color 150ms;
+}
+.name-chip:hover, .name-chip:focus-visible, .name-chip.editing { border-color: #fbbf24; outline: none; }
+.name-label {
+  flex: none; color: #64748b; font: 600 10px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.18em; text-transform: uppercase;
+}
+.name-emoji { flex: none; font-size: 14px; }
+.name-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.name-edit { flex: none; color: #fbbf24; font-size: 14px; }
+
+/* 16px stops iOS from zooming in on focus. The app disables text selection; inputs need it back. */
+.name-input {
+  width: 13em; max-width: 60vw; padding: 0; border: 0; background: transparent; color: #f8fafc;
+  font: 600 16px/1.2 system-ui, -apple-system, 'Segoe UI', sans-serif; caret-color: #fbbf24;
+  outline: none; user-select: text; -webkit-user-select: text;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name-chip { transition: none; }
+}

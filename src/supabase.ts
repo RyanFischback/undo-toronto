@@ -13,7 +13,8 @@ export const supabase: SupabaseClient | null = configError ? null : createClient
 export type CityEvent = {
   id: number
   created_at: string
-  kind: 'demolish' | 'rewind' | 'ping'
+  kind: 'demolish' | 'rewind' | 'ping' | 'react' // react: block = emoji index 0..3
   block: number | null
   client_id: string | null
+  name?: string | null // the player's chosen name (1-20 chars), shown in history and the leaderboard
 }

@@ -5,7 +5,9 @@ import { Progress } from './Progress'
 import { RewindOverlay } from './RewindOverlay'
 import { crunch, distant, isMuted, rewindSound, setMuted, unlockAudio } from './fx'
 import { configError } from './supabase'
-import { CLIENT_ID, nameOf, useCity } from './useCity'
+import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
+import { NameChip, useName } from './Names'
+import { Leaderboard } from './Leaderboard'
 import type { CityEvent } from './supabase'
 import './index.css'
 
@@ -44,23 +46,43 @@ function useAttract() {
   return { on, down, pulse, caption, stop: () => setOn(false) }
 }
 
-function Cooldown({ until }: { until: number }) {
+/** Always takes the same space, so the Rewind button never jumps. */
+function Cooldown({ state }: { state: CooldownState | null }) {
   const [now, setNow] = useState(Date.now())
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 250)
     return () => clearInterval(t)
   }, [])
-  const left = Math.ceil((until - now) / 1000)
-  if (left <= 0) return null
-  return <div className="cooldown" role="status">Easy there. You can demolish again in {left}s</div>
+  const left = state ? Math.ceil((state.until - now) / 1000) : 0
+  return (
+    <div className="cooldown" role="status">
+      {left > 0 && (state?.what === 'rewind' ? `Rewind is cooling down: ${left}s` : `Easy there. You can demolish again in ${left}s`)}
+    </div>
+  )
 }
 
 const clock = (iso: string) =>
   new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false })
 
+/** The moments that matter: a building falling (the last hit) and Rewinds. */
+function moments(events: CityEvent[]): CityEvent[] {
+  const hits = new Map<number, number>()
+  const out: CityEvent[] = []
+  for (const e of events) {
+    if (e.kind === 'rewind') { hits.clear(); out.push(e); continue }
+    if (e.kind !== 'demolish' || e.block === null || !HP.has(e.block)) continue
+    const n = (hits.get(e.block) ?? 0) + 1
+    hits.set(e.block, n)
+    if (n === HP.get(e.block)) out.push(e)
+  }
+  return out
+}
+
+const whoOf = (e: CityEvent) => (e.client_id === CLIENT_ID ? 'You' : e.name || 'Someone')
+
 /** The latest history, read from Postgres on load and kept live by Realtime. */
-function History({ events }: { events: CityEvent[] }) {
-  const items = events.filter((e) => e.kind !== 'ping').slice(-5).reverse()
+function History({ events, ready }: { events: CityEvent[]; ready: boolean }) {
+  const items = moments(events).slice(-5).reverse()
   return (
     <section className="history" aria-label="History">
       <div className="history-head">
@@ -68,14 +90,14 @@ function History({ events }: { events: CityEvent[] }) {
         <span className="live"><i aria-hidden />Live</span>
       </div>
       <ol aria-live="polite">
-        {items.length === 0 && <li className="empty">The city is whole. Be the first to demolish a block.</li>}
+        {ready && items.length === 0 && <li className="empty">The city is whole. Be the first to topple a block.</li>}
         {items.map((e) => {
-          const who = e.client_id === CLIENT_ID ? 'You' : 'Someone'
+          const who = whoOf(e)
           return (
             <li key={e.id} className={`ev-${e.kind}`}>
               <time>{clock(e.created_at)}</time>
               <span>
-                {e.kind === 'rewind' ? `${who} hit Rewind. Toronto rebuilt` : `${who} demolished ${nameOf(e.block)}`}
+                {e.kind === 'rewind' ? `${who} hit Rewind. Toronto rebuilt` : `${who} toppled ${nameOf(e.block)}`}
               </span>
             </li>
           )
@@ -110,9 +132,9 @@ function useHeadline() {
     const t = setTimeout(() => setH(null), 1800)
     return () => clearTimeout(t)
   }, [h])
-  const announce = (block: number, mine: boolean) => {
+  const announce = (block: number, who: string) => {
     const text = HEADLINE[nameOf(block)]
-    if (text) setH({ key: Date.now(), text, who: mine ? 'You did that.' : 'Someone did that.' })
+    if (text) setH({ key: Date.now(), text, who: `${who} did that.` })
   }
   return { headline: h, announce }
 }
@@ -129,7 +151,8 @@ function MuteButton() {
 }
 
 export default function App() {
-  const city = useCity()
+  const [name, setName] = useName()
+  const city = useCity(name)
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
@@ -139,10 +162,19 @@ export default function App() {
   useEffect(() => {
     if (!city.othersHit) return
     distant()
-    announce(city.othersHit.block, false)
+    if (city.othersHit.felled) announce(city.othersHit.block, city.othersHit.name)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [city.othersHit])
   useEffect(() => { if (city.rewindRun) rewindSound(city.rewindRun.ms) }, [city.rewindRun])
+
+  const downCount = demo.on ? demo.down.size : city.shown.size
+  const tap = (id: number) => {
+    const r = city.demolish(id)
+    if (!r.sent) return
+    crunch()
+    shake()
+    if (r.fells) announce(id, 'You')
+  }
 
   const caption = demo.on
     ? demo.caption === 'rewind'
@@ -150,19 +182,20 @@ export default function App() {
       : 'Tap any block to demolish it'
     : city.rewinding
       ? 'Rewinding Toronto…'
-      : 'Tap a block to demolish it'
+      : 'Tap a building until it falls. Big ones take a crew.'
 
   return (
     <main className="app" onPointerDown={() => { unlockAudio(); if (demo.on) demo.stop() }}>
       {error && <div className="banner" role="alert">⚠ {error}</div>}
-      <RewindOverlay active={city.rewinding} startedAt={city.rewindRun?.at ?? 0} />
+      <RewindOverlay active={city.rewinding && !demo.on} startedAt={city.rewindRun?.at ?? 0} />
       <MuteButton />
       <header>
         <p className="eyebrow">A shared city · Toronto</p>
         <h1>Undo Toronto</h1>
+        <NameChip name={name} onChange={setName} />
         <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
         <p className="sub">
-          {city.people} {city.people === 1 ? 'person' : 'people'} here · {city.shown.size} {city.shown.size === 1 ? 'block' : 'blocks'} demolished
+          {city.people} {city.people === 1 ? 'person' : 'people'} here · {downCount} {downCount === 1 ? 'block' : 'blocks'} demolished
         </p>
       </header>
 
@@ -175,23 +208,24 @@ export default function App() {
         )}
         <City
           demolished={demo.on ? demo.down : city.shown}
-          onTap={demo.on ? undefined : (b) => { crunch(); shake(); announce(b.id, true); city.demolish(b.id) }}
+          onTap={demo.on ? undefined : (b) => tap(b.id)}
           pulse={demo.on ? demo.pulse : null}
           ping={demo.on ? null : city.othersHit}
         />
       </div>
 
-      <Progress down={demo.on ? demo.down.size : city.shown.size} total={BUILDINGS} rewinding={city.rewinding} />
+      <Progress down={downCount} total={BUILDINGS} rewinding={city.rewinding} />
       <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
-      <Cooldown until={city.cooldownUntil} />
+      <Cooldown state={city.cooldown} />
       <button
         className={`rewind ${demo.on && demo.caption === 'rewind' ? 'hint' : ''}`}
         onClick={city.rewind}
-        disabled={demo.on || city.rewinding || city.shown.size === 0}
+        disabled={demo.on || city.rewinding || city.sendingRewind || (city.shown.size === 0 && city.damage.size === 0)}
       >
         ⏪ Rewind
       </button>
-      <History events={city.events} />
+      <Leaderboard events={city.events} me={CLIENT_ID} />
+      <History events={city.events} ready={city.ready} />
       <footer>
         Every tap is saved in Supabase and replayed live for everyone. Map data {CREDIT}.
       </footer>
