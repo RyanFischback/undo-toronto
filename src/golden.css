@@ -1,0 +1,50 @@
+/* The golden block (Golden.tsx). Drawn in City's overlay slot; only transform and opacity animate. */
+.golden, .golden * { pointer-events: none; }
+
+/* A gold prism around the building: a soft glow that breathes, and a crisp edge. */
+.golden-glow {
+  fill: #fbbf24; fill-opacity: 0.16; stroke: #fde68a; stroke-width: 5; stroke-opacity: 0.35; stroke-linejoin: round;
+  animation: golden-breathe 1.4s ease-in-out infinite;
+}
+.golden-edge { fill: none; stroke: #fcd34d; stroke-width: 1.2; stroke-linejoin: round; }
+.golden-inner { stroke-opacity: 0.55; }
+@keyframes golden-breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+
+/* Sparkles drift up the column and wink out. */
+.golden-spark {
+  fill: #fef3c7; opacity: 0; transform-box: fill-box; transform-origin: center;
+  animation: golden-rise 2.3s ease-out infinite;
+}
+@keyframes golden-rise {
+  0% { opacity: 0; transform: translateY(6px) scale(0.4); }
+  25% { opacity: 1; transform: translateY(-4px) scale(1); }
+  100% { opacity: 0; transform: translateY(-30px) scale(0.6); }
+}
+
+.golden-label rect { fill: rgba(11, 17, 32, 0.9); stroke: #fbbf24; stroke-width: 1; }
+.golden-label text {
+  fill: #fcd34d; font: 800 7.5px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* After a win: the rubble stays gold until the next Rewind. */
+.golden-tint { fill: #f59e0b; fill-opacity: 0.6; stroke: #fde68a; stroke-width: 1; }
+.golden-glint { fill: #fffbeb; animation: golden-twinkle 1.8s ease-in-out infinite; }
+@keyframes golden-twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+
+/* Coins burst out of the lot once: up, then down with a little gravity, fading as they land. */
+.golden-coin { opacity: 0; animation: golden-coin 1.1s cubic-bezier(0.25, 0.6, 0.5, 1) both; }
+.golden-coin ellipse { fill: #fbbf24; stroke: #b45309; stroke-width: 0.8; }
+.golden-coin .golden-coin-shine { fill: #fef3c7; stroke: none; }
+@keyframes golden-coin {
+  0% { opacity: 1; transform: translate(0, 0); }
+  45% { opacity: 1; transform: translate(calc(var(--dx) * 0.6), var(--up)); }
+  100% { opacity: 0; transform: translate(var(--dx), calc(var(--up) * -0.2 + 14px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* A static gold outline and tint; no particles. */
+  .golden-glow { animation: none; opacity: 0.8; }
+  .golden-sparks, .golden-coins { display: none; }
+  .golden-glint { animation: none; opacity: 0.7; }
+}
