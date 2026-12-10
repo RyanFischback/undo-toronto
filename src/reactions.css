@@ -1,0 +1,61 @@
+/* Emoji reactions: a bar of four buttons and a floating layer. Only transform and opacity animate. */
+
+.rx-bar {
+  display: inline-flex; gap: 8px; padding: 6px;
+  border: 1px solid #1e293b; border-radius: 999px; background: #0f172a;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.rx-btn {
+  width: 52px; height: 52px; padding: 0; border-radius: 50%;
+  border: 1px solid #1e293b; background: #111c33; color: inherit;
+  display: grid; place-items: center; font-size: 26px; line-height: 1; cursor: pointer;
+  touch-action: manipulation; transition: transform 120ms ease-out;
+}
+.rx-btn span { pointer-events: none; }
+.rx-btn:active { transform: scale(0.86); }
+.rx-btn:focus-visible { outline: 2px solid #fbbf24; outline-offset: 2px; }
+@media (hover: hover) { .rx-btn:hover { border-color: #fbbf24; } }
+
+/* Throttled tap: a tiny no. */
+.rx-btn.rx-shake { animation: rx-shake 280ms cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+@keyframes rx-shake {
+  20% { transform: translateX(-4px) rotate(-6deg); } 40% { transform: translateX(4px) rotate(6deg); }
+  60% { transform: translateX(-3px); } 80% { transform: translateX(2px); }
+}
+
+.rx-layer { position: fixed; inset: 0; z-index: 15; pointer-events: none; overflow: hidden; contain: strict; }
+
+/* Outer: rise and fade. Middle: side-to-side wiggle. Inner: grow. */
+.rx-p {
+  position: absolute; margin-left: -0.5em; font-size: 32px; line-height: 1; will-change: transform, opacity;
+  animation: rx-rise var(--dur) cubic-bezier(0.25, 0.6, 0.4, 1) var(--delay) both;
+}
+.rx-p.rx-mine { font-size: 40px; }
+.rx-sway { display: inline-block; animation: rx-sway var(--sway-ms) ease-in-out var(--delay) infinite alternate; }
+.rx-pop { display: inline-block; animation: rx-pop var(--dur) ease-out var(--delay) both; }
+
+@keyframes rx-rise {
+  0% { opacity: 0; transform: translateY(0); }
+  8% { opacity: 1; }
+  65% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(var(--rise)); }
+}
+@keyframes rx-sway {
+  from { transform: translateX(calc(var(--sway) * -1)); }
+  to { transform: translateX(var(--sway)); }
+}
+@keyframes rx-pop {
+  0% { transform: scale(0.3); }
+  15% { transform: scale(var(--scale)); }
+  100% { transform: scale(calc(var(--scale) * 1.4)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rx-btn { transition: none; }
+  .rx-btn:active { transform: none; }
+  .rx-btn.rx-shake { animation: rx-dim 280ms ease-out; }
+  .rx-p { animation: rx-fade 1000ms ease-out both; }
+  .rx-sway, .rx-pop { animation: none; }
+}
+@keyframes rx-dim { 50% { opacity: 0.4; } }
+@keyframes rx-fade { 0% { opacity: 0; } 20%, 70% { opacity: 1; } 100% { opacity: 0; } }
