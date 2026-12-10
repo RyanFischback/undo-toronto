@@ -1,0 +1,113 @@
+/* Room light-show: 3·2·1 REBUILD! countdown, then every phone glows amber ↔ lake blue together.
+   Sits just under the VHS rewind overlay (z-index 20). Only transform and opacity animate.
+   Photosensitivity: at most 2 flashes per second, no white, no red, opacity eases in and out,
+   combined glow never above 0.35 opacity. Delays come from --ls-ago / --ls-cd (set in Lightshow.tsx). */
+.ls {
+  position: fixed; inset: 0; z-index: 19; pointer-events: none; overflow: hidden;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+.ls-countdown, .ls-pulse, .ls-stage { position: absolute; inset: 0; }
+
+/* Countdown: a soft amber glow rises once over the 1.5 s, so screens are already lit when the room shouts. */
+.ls-ambient {
+  position: absolute; inset: 0; opacity: 0;
+  background: radial-gradient(ellipse at 50% 45%, rgba(251, 191, 36, 0.9), rgba(251, 191, 36, 0.35) 75%);
+  animation: ls-ambient 1500ms ease-in-out both; animation-delay: var(--ls-ago);
+}
+@keyframes ls-ambient { from { opacity: 0; } to { opacity: 0.2; } }
+
+.ls-stage {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 0 16px; text-align: center;
+}
+.ls-nums { position: relative; width: 100%; height: clamp(150px, 50vw, 270px); }
+.ls-num, .ls-rebuild {
+  color: #fbbf24; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums;
+  text-shadow: 0 3px 0 rgba(2, 6, 23, 0.9), 0 0 18px rgba(2, 6, 23, 0.9), 0 0 40px rgba(2, 6, 23, 0.6);
+  opacity: 0; will-change: transform, opacity;
+}
+.ls-num {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: clamp(140px, 48vw, 260px);
+  animation: ls-slam 500ms both; animation-delay: calc(var(--ls-ago) + var(--ls-at));
+}
+/* Slams in from big, overshoots a touch, holds, then fades as the next one lands. */
+@keyframes ls-slam {
+  0% { opacity: 0; transform: scale(2.2); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.4); }
+  24% { opacity: 1; transform: scale(0.94); animation-timing-function: ease-out; }
+  36% { opacity: 1; transform: scale(1); }
+  80% { opacity: 1; transform: scale(1); animation-timing-function: ease-in-out; }
+  100% { opacity: 0; transform: scale(0.88); }
+}
+
+.ls-caption {
+  margin: 8px 0 0; color: #fde68a; font-weight: 800; letter-spacing: 0.04em;
+  font-size: clamp(18px, 5.6vw, 28px);
+  text-shadow: 0 2px 0 rgba(2, 6, 23, 0.9), 0 0 12px rgba(2, 6, 23, 0.9);
+  animation: ls-caption 1500ms ease-in-out both; animation-delay: var(--ls-ago);
+}
+@keyframes ls-caption {
+  0% { opacity: 0; transform: translateY(10px); }
+  15%, 85% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(0); }
+}
+
+/* Visually hidden, read once by screen readers. */
+.ls-sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+/* "REBUILD!" lands at 1500 ms and fades out by 2300 ms. 8 mono glyphs fit 375 px at 17vw. */
+.ls-rebuild {
+  font-size: clamp(44px, 17vw, 110px); letter-spacing: 0.02em;
+  animation: ls-rebuild 800ms both; animation-delay: calc(var(--ls-cd) + 1500ms);
+}
+@keyframes ls-rebuild {
+  0% { opacity: 0; transform: scale(0.6); animation-timing-function: ease-out; }
+  25% { opacity: 1; transform: scale(1.08); animation-timing-function: ease-in-out; }
+  40%, 70% { opacity: 1; transform: scale(1); animation-timing-function: ease-in-out; }
+  100% { opacity: 0; transform: scale(1.04); }
+}
+
+/* Pulse: amber and lake blue cross-fade, one full cycle every 500 ms (2 Hz). The two layers peak
+   at 0.3 and rest at 0.04, so together they never cover the city more than ~0.33. */
+.ls-pulse { animation: ls-in 300ms ease-in-out both; }
+@keyframes ls-in { from { opacity: 0; } }
+.ls-glow {
+  position: absolute; inset: 0; opacity: 0.04;
+  animation: ls-beat 500ms ease-in-out infinite both;
+}
+.ls-amber {
+  background: radial-gradient(ellipse at 50% 50%, #fbbf24, rgba(251, 191, 36, 0.55) 80%);
+  animation-delay: var(--ls-ago);
+}
+.ls-blue {
+  background: radial-gradient(ellipse at 50% 50%, #38bdf8, rgba(56, 189, 248, 0.55) 80%);
+  animation-delay: calc(var(--ls-ago) - 250ms);
+}
+@keyframes ls-beat {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.04; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* No pulse: a still, soft two-tone glow. */
+  .ls-pulse { animation: none; }
+  .ls-glow { animation: none; }
+  .ls-amber { opacity: 0.18; }
+  .ls-blue { opacity: 0.1; clip-path: inset(50% 0 0 0); }
+  /* Numbers and REBUILD! fade in place instead of slamming. */
+  .ls-num, .ls-rebuild { animation-name: ls-fade; transform: none; }
+  .ls-caption { animation-name: ls-fade-long; }
+}
+@keyframes ls-fade {
+  0% { opacity: 0; animation-timing-function: ease-in-out; }
+  25%, 75% { opacity: 1; animation-timing-function: ease-in-out; }
+  100% { opacity: 0; }
+}
+@keyframes ls-fade-long {
+  0% { opacity: 0; }
+  15%, 85% { opacity: 1; }
+  100% { opacity: 0; }
+}
