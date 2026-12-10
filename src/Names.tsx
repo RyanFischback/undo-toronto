@@ -140,7 +140,7 @@ export function NameChip({ name, onChange }: { name: string; onChange: (raw: str
     return (
       <button type="button" className="name-chip" onClick={start} aria-label={name ? `Your name is ${name}. Tap to change it.` : 'You are anonymous. Tap to pick a name.'}>
         <span className="name-label">You are</span>
-        <span className="name-emoji" aria-hidden="true">{name ? emojiFor(name) : '🕶️'}</span>
+        <span className="name-emoji" aria-hidden="true">{!name ? '🕶️' : /^\p{Extended_Pictographic}/u.test(name) ? '' : emojiFor(name)}</span>
         <span className="name-text">{name || 'Anonymous'}</span>
         <span className="name-edit" aria-hidden="true">✎</span>
       </button>

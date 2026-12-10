@@ -15,12 +15,15 @@ function readMuted(): boolean {
   try { return localStorage.getItem(MUTE_KEY) === '1' } catch { return false }
 }
 
+let touched = false // browsers refuse vibration before the first tap, and log an error
 function vibrate(pattern: number | number[]) {
+  if (!touched) return
   try { navigator.vibrate?.(pattern) } catch { /* unsupported */ }
 }
 
 /** Call from any user gesture (pointerdown). Creates/resumes the AudioContext lazily. Safe to call repeatedly. */
 export function unlockAudio(): void {
+  touched = true
   try {
     if (!ctx) {
       const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
