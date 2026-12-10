@@ -65,6 +65,7 @@ export type Hit = { id: number; block: number; name: string; felled: boolean }
 export type Cooldown = { until: number; what: 'demolish' | 'rewind' }
 
 const REWIND_MS = 2600
+const COUNTDOWN_MS = 1500 // "3·2·1, hold your phone up!" before the city rebuilds
 const MAX_SENDS_PER_SEC = 3
 const RESYNC_MS = 60_000
 
@@ -86,12 +87,16 @@ export function useCity(name: string) {
   const [cooldown, setCooldown] = useState<Cooldown | null>(null)
   const [ready, setReady] = useState(false)
   const [sendingRewind, setSendingRewind] = useState(false)
+  /** Other people's hits from the latest batch, so the page can play them as notes. */
+  const [othersBatch, setOthersBatch] = useState<{ id: number; blocks: number[] } | null>(null)
   /** The latest hit by someone else, so the page can ping that block. */
   const [othersHit, setOthersHit] = useState<Hit | null>(null)
   /** The latest emoji reaction from anyone. */
   const [reaction, setReaction] = useState<{ id: number; emoji: number; mine: boolean } | null>(null)
   /** When the current Rewind animation began and how long it runs. */
   const [rewindRun, setRewindRun] = useState<{ at: number; ms: number } | null>(null)
+  /** When the pre-Rewind countdown began; null when none is running. */
+  const [countdownAt, setCountdownAt] = useState<number | null>(null)
 
   const eventsRef = useRef<CityEvent[]>([])
   const pendingRef = useRef(pending)
@@ -149,11 +154,19 @@ export function useCity(name: string) {
     const rewind = [...added].reverse().find((e) => e.kind === 'rewind')
     if (rewind) {
       const prior = [...before, ...added.filter((e) => e.id < rewind.id)].sort((a, b) => a.id - b.id)
-      playRewind(rebuildOrder(prior))
+      const order = rebuildOrder(prior)
+      // Freeze the city as it was and count down together, then rebuild.
+      timers.current.forEach(clearTimeout)
+      timers.current = []
+      animRef.current = new Set(order)
+      setAnim(new Set(order))
+      setCountdownAt(Date.now())
+      timers.current.push(window.setTimeout(() => { setCountdownAt(null); playRewind(order) }, COUNTDOWN_MS))
       return
     }
     const theirs = added.filter((e) => isHit(e) && e.client_id !== CLIENT_ID)
     const last = theirs[theirs.length - 1]
+    if (last) setOthersBatch({ id: last.id, blocks: theirs.map((e) => e.block as number) })
     if (last && last.block !== null) {
       const felled = replay(next).down.has(last.block) && !replay(before).down.has(last.block)
       setOthersHit({ id: last.id, block: last.block, name: last.name || 'Someone', felled })
@@ -183,6 +196,7 @@ export function useCity(name: string) {
     if (!supabase) return
     const db = supabase
     let live = true
+    let paused = 0
     // One update per second for the whole city (see supabase/batch.sql), plus presence for the count.
     const channel = db
       .channel('city-live', { config: { private: true, presence: { key: CLIENT_ID } } })
@@ -194,11 +208,14 @@ export function useCity(name: string) {
       .subscribe((status) => {
         if (!live) return
         if (status === 'SUBSCRIBED') {
+          clearTimeout(paused)
           setError(null)
           channel.track({ at: Date.now() })
           load()
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-          setError('Live updates paused. Reconnecting…')
+          // Quick reconnects are normal; only say so if it lasts.
+          clearTimeout(paused)
+          paused = window.setTimeout(() => { if (live) setError('Live updates paused. Reconnecting…') }, 3000)
         }
       })
     const onVisible = () => { if (document.visibilityState === 'visible') load() }
@@ -207,6 +224,7 @@ export function useCity(name: string) {
     const pendingTimers = timers.current
     return () => {
       live = false
+      clearTimeout(paused)
       pendingTimers.forEach(clearTimeout)
       clearInterval(resync)
       document.removeEventListener('visibilitychange', onVisible)
@@ -272,13 +290,15 @@ export function useCity(name: string) {
     if (row) ingest([row], true)
   }, [sendingRewind, ingest, insert])
 
-  const react = useCallback(async (emoji: number) => {
-    const row = await insert('react', emoji)
-    if (row) setReaction({ id: row.id, emoji, mine: true })
+  // Your own reactions show at once (negative ids never clash with database ids); the batch skips them.
+  const localReact = useRef(0)
+  const react = useCallback((emoji: number) => {
+    setReaction({ id: --localReact.current, emoji, mine: true })
+    insert('react', emoji)
   }, [insert])
 
   return {
-    events, shown, damage: truth.damage, rewinding, sendingRewind, othersHit, reaction, rewindRun,
+    events, shown, damage: truth.damage, hits: truth.hits, rewinding, sendingRewind, othersHit, othersBatch, reaction, rewindRun, countdownAt,
     people, error, cooldown, ready, demolish, rewind, react,
   }
 }

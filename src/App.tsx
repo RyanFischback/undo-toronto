@@ -3,10 +3,17 @@ import { BLOCKS, CREDIT } from './city'
 import { City } from './Skyline'
 import { Progress } from './Progress'
 import { RewindOverlay } from './RewindOverlay'
-import { crunch, distant, isMuted, rewindSound, setMuted, unlockAudio } from './fx'
+import { comboChime, hit, isMuted, playBatch, rewindSound, setMuted, topple, unlockAudio } from './fx'
+import { ComboBadge, useCombo } from './Combo'
+import { ReactionBar, ReactionLayer } from './Reactions'
+import { Finale } from './Finale'
+import { Snow } from './Snow'
+import { Lightshow } from './Lightshow'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
-import { NameChip, useName } from './Names'
+import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
+import { Brag } from './Brag'
+import { LastHit } from './LastHit'
 import { Leaderboard } from './Leaderboard'
 import type { CityEvent } from './supabase'
 import './index.css'
@@ -152,29 +159,38 @@ function MuteButton() {
 
 export default function App() {
   const [name, setName] = useName()
+  const nameChosen = useNameChosen()
   const city = useCity(name)
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
   const { headline, announce } = useHeadline()
+  const combo = useCombo()
 
   // Sound for what other people do, and for every Rewind.
   useEffect(() => {
     if (!city.othersHit) return
-    distant()
     if (city.othersHit.felled) announce(city.othersHit.block, city.othersHit.name)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [city.othersHit])
   useEffect(() => { if (city.rewindRun) rewindSound(city.rewindRun.ms) }, [city.rewindRun])
+  useEffect(() => { if (city.othersBatch) playBatch(city.othersBatch.blocks) }, [city.othersBatch])
 
   const downCount = demo.on ? demo.down.size : city.shown.size
   const tap = (id: number) => {
     const r = city.demolish(id)
     if (!r.sent) return
-    crunch()
+    const n = combo.register()
+    hit(Math.min(12, n - 1))
+    if (n % 5 === 0) comboChime(n)
     shake()
-    if (r.fells) announce(id, 'You')
+    if (r.fells) { topple(); announce(id, 'You') }
   }
+
+  // The finale plays only when this screen saw the city go from standing to fully down.
+  const fallen = !demo.on && city.ready && downCount === BUILDINGS && !city.rewinding
+  const [sawStanding, setSawStanding] = useState(false)
+  useEffect(() => { if (city.ready && !demo.on && downCount < BUILDINGS) setSawStanding(true) }, [city.ready, demo.on, downCount])
 
   const caption = demo.on
     ? demo.caption === 'rewind'
@@ -187,12 +203,19 @@ export default function App() {
   return (
     <main className="app" onPointerDown={() => { unlockAudio(); if (demo.on) demo.stop() }}>
       {error && <div className="banner" role="alert">⚠ {error}</div>}
-      <RewindOverlay active={city.rewinding && !demo.on} startedAt={city.rewindRun?.at ?? 0} />
+      <Snow intensity={downCount / BUILDINGS} reverse={city.rewinding} />
+      <ReactionLayer reaction={city.reaction} />
+      <Finale active={fallen && sawStanding} />
+      <Lightshow
+        phase={demo.on ? null : city.countdownAt ? 'countdown' : city.rewindRun && city.rewinding ? 'pulse' : null}
+        startedAt={city.countdownAt ?? city.rewindRun?.at ?? 0}
+      />
+      <RewindOverlay active={city.rewinding && !city.countdownAt && !demo.on} startedAt={city.rewindRun?.at ?? 0} />
       <MuteButton />
       <header>
         <p className="eyebrow">A shared city · Toronto</p>
         <h1>Undo Toronto</h1>
-        <NameChip name={name} onChange={setName} />
+        {nameChosen ? <NameChip name={name} onChange={setName} /> : <NamePrompt suggested={name} onChange={setName} />}
         <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
         <p className="sub">
           {city.people} {city.people === 1 ? 'person' : 'people'} here · {downCount} {downCount === 1 ? 'block' : 'blocks'} demolished
@@ -200,6 +223,8 @@ export default function App() {
       </header>
 
       <div className={kick ? `stage shake${kick % 2}` : 'stage'}>
+        <ComboBadge count={combo.count} />
+        {!demo.on && <LastHit hits={city.hits} />}
         {headline && (
           <div key={headline.key} className="headline" role="status">
             <strong>{headline.text}</strong>
@@ -224,6 +249,8 @@ export default function App() {
       >
         ⏪ Rewind
       </button>
+      <ReactionBar onReact={city.react} />
+      <Brag events={city.events} me={CLIENT_ID} />
       <Leaderboard events={city.events} me={CLIENT_ID} />
       <History events={city.events} ready={city.ready} />
       <footer>
