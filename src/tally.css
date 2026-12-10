@@ -1,0 +1,19 @@
+/* The day's tally (Tally.tsx): one slim mono ribbon. Only transform and opacity animate. */
+.tally {
+  display: inline-flex; align-items: center; box-sizing: border-box;
+  height: 22px; max-width: 100%; margin: 0; padding: 0 10px;
+  border: 1px solid rgba(148, 163, 184, 0.28); border-radius: 11px;
+  background: rgba(15, 23, 42, 0.82); color: #94a3b8;
+  font: 500 11px/20px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums; pointer-events: none;
+}
+.tally > span { overflow: hidden; text-overflow: ellipsis; }
+.tally-num { display: inline-block; color: #fbbf24; font-weight: 700; }
+.tally-dot { color: #475569; }
+.tally-pop { animation: tally-pop 320ms cubic-bezier(0.3, 1.5, 0.5, 1) both; }
+@keyframes tally-pop { from { transform: scale(1.35); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tally-pop { animation: none; }
+}

@@ -21,6 +21,7 @@ import { copy } from './copy'
 import { useAttract, useIdleHint } from './attract'
 import { GhostHand } from './GhostHand'
 import { RushHourLayer, useRushHour } from './RushHour'
+import { TallyRibbon, useTally } from './Tally'
 import { EdgeWalk, EggToast, LakeEggs, useEdgeWalk, useRaccoonEgg } from './EasterEggs'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
@@ -131,7 +132,8 @@ export default function App() {
   const feedRush = useRef<(rows: CityEvent[]) => void>(() => {})
   const city = useCity(name, (rows) => feedRush.current(rows))
   const rush = useRushHour(city.people)
-  useEffect(() => { feedRush.current = rush.feed }, [rush.feed])
+  const tally = useTally()
+  useEffect(() => { feedRush.current = (rows) => { rush.feed(rows); tally.feed(rows) } }, [rush.feed, tally.feed])
   const demo = useAttract()
   const error = configError ?? city.error
   const { kick, shake } = useShake()
@@ -149,6 +151,13 @@ export default function App() {
 
   const downCount = demo.on ? demo.down.size : city.shown.size
   useEffect(() => { setDestruction(downCount / BUILDINGS) }, [downCount])
+
+  // Every 1,000th hit of the day gets a headline.
+  useEffect(() => {
+    const m = tally.milestone
+    if (m) say(`HIT #${m.n.toLocaleString('en-CA')} TODAY`, `${m.mine ? 'You' : m.name} landed it.`)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tally.milestone?.n])
 
   // Golden Block: the same rare gold building on every phone; a headline when it falls while we watch.
   const golden = useGolden(city.events, city.shown)
@@ -283,7 +292,7 @@ export default function App() {
           <Leaderboard events={city.events} me={CLIENT_ID} />
           <History events={city.events} ready={city.ready} />
         </div>
-        <footer>Saved in Supabase, live for everyone · Map data {CREDIT}</footer>
+        <footer><TallyRibbon tally={tally} />Saved in Supabase, live for everyone · Map data {CREDIT}</footer>
       </aside>
     </main>
   )
