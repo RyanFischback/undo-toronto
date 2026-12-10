@@ -9,6 +9,7 @@ import { ReactionBar, ReactionLayer } from './Reactions'
 import { Finale } from './Finale'
 import { Snow } from './Snow'
 import { Lightshow } from './Lightshow'
+import { Achievements } from './Achievements'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -205,6 +206,7 @@ export default function App() {
       {error && <div className="banner" role="alert">⚠ {error}</div>}
       <Snow intensity={downCount / BUILDINGS} reverse={city.rewinding} />
       <ReactionLayer reaction={city.reaction} />
+      <Achievements events={city.events} me={CLIENT_ID} combo={combo.count} />
       <Finale active={fallen && sawStanding} />
       <Lightshow
         phase={demo.on ? null : city.countdownAt ? 'countdown' : city.rewindRun && city.rewinding ? 'pulse' : null}

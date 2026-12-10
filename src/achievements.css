@@ -1,0 +1,46 @@
+/* Badge toasts. Top-center on phones, top-right on wide screens. Only transform and opacity animate. */
+.ach {
+  position: fixed; z-index: 16; pointer-events: none;
+  top: calc(env(safe-area-inset-top, 0px) + 12px); left: 0; right: 0;
+  display: flex; justify-content: center; padding: 0 12px;
+}
+@media (min-width: 720px) {
+  .ach { left: auto; right: 16px; top: calc(env(safe-area-inset-top, 0px) + 16px); padding: 0; }
+}
+
+.ach-toast {
+  display: flex; align-items: center; gap: 10px; max-width: 320px;
+  padding: 9px 14px 9px 10px; border: 2px solid #fbbf24; border-radius: 12px;
+  background: rgba(15, 23, 42, 0.94); color: #f8fafc;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35), 0 10px 30px rgba(251, 191, 36, 0.18);
+  transform-origin: top center;
+  animation: ach-in 380ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+  transition: opacity 300ms ease-out, transform 300ms ease-out;
+}
+@media (min-width: 720px) { .ach-toast { transform-origin: top right; } }
+.ach-toast.out { opacity: 0; transform: translateY(-6px) scale(0.96); }
+
+.ach-icon { font-size: 28px; line-height: 1; animation: ach-icon 520ms 120ms cubic-bezier(0.3, 1.8, 0.5, 1) both; }
+.ach-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ach-eyebrow {
+  color: #fbbf24; font: 700 10px/1.2 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.18em; text-transform: uppercase;
+}
+.ach-title { font-size: 16px; font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.ach-line { color: #94a3b8; font-size: 12px; line-height: 1.25; }
+
+@keyframes ach-in {
+  0% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes ach-icon {
+  0% { transform: scale(0.4) rotate(-20deg); }
+  100% { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ach-toast { animation: ach-fade 200ms ease-out both; transition: opacity 200ms ease-out; }
+  .ach-toast.out { transform: none; }
+  .ach-icon { animation: none; }
+}
+@keyframes ach-fade { from { opacity: 0; } to { opacity: 1; } }
