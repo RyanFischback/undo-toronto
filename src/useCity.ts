@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { BLOCKS } from './city'
 import { supabase, type CityEvent } from './supabase'
+import { noteServerTime } from './serverClock'
 
 // One random id per browser. The database uses it (salted with your IP) for per-person timeouts.
 export const CLIENT_ID = (() => {
@@ -241,9 +242,13 @@ export function useCity(name: string) {
 
   const insert = useCallback(async (kind: CityEvent['kind'], block: number | null) => {
     if (!supabase) return null
+    const sentAt = Date.now()
     const { data, error } = await supabase
       .from('events').insert({ kind, block, client_id: CLIENT_ID, name: nameRef.current || null }).select().single()
-    if (!error) return data as CityEvent
+    if (!error) {
+      noteServerTime(sentAt, Date.now(), (data as CityEvent).created_at)
+      return data as CityEvent
+    }
     const secs = cooldownSeconds(error.message)
     if (secs !== null) setCooldown({ until: Date.now() + secs * 1000, what: kind === 'rewind' ? 'rewind' : 'demolish' })
     else if (!/already_down|nothing_to_rewind/.test(error.message)) setError(`Couldn't save that: ${error.message}`)
