@@ -1,0 +1,39 @@
+/* A landmark one hit from falling: the whole room sees it at once. Sits below .headline, above the city. */
+.lasthit {
+  position: absolute; z-index: 3; top: 56px; left: 0; right: 0;
+  display: flex; justify-content: center; pointer-events: none;
+}
+.lasthit-pill {
+  margin: 0; max-width: 90%; display: flex; align-items: center; gap: 8px;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; text-transform: uppercase;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  border-radius: 999px; background: rgba(11, 17, 32, 0.88); transform-origin: center;
+}
+.lasthit-name { overflow: hidden; text-overflow: ellipsis; }
+.lasthit-dot { opacity: 0.6; }
+
+/* 1 hit left: loud amber, heartbeat at ~1.2 Hz. */
+.lasthit-one {
+  padding: 6px 14px; font-size: 14px; font-weight: 800; letter-spacing: 0.14em; color: #fbbf24;
+  border: 1.5px solid #fbbf24; box-shadow: 0 6px 24px rgba(251, 191, 36, 0.35);
+  animation: lasthit-in 220ms ease-out both, lasthit-beat 833ms ease-in-out 220ms infinite;
+}
+/* 2 hits left: small and calm, no pulse. */
+.lasthit-two {
+  padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.18em; color: rgba(251, 191, 36, 0.8);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  animation: lasthit-in 220ms ease-out both;
+}
+
+@keyframes lasthit-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@keyframes lasthit-beat {
+  0%, 100% { transform: scale(1); }
+  14% { transform: scale(1.06); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.035); }
+  56% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lasthit-one, .lasthit-two { animation: none; }
+}
