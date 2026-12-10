@@ -2,6 +2,7 @@ import { memo } from 'react'
 import { BLOCKS, COLS, ROWS, type Block, type BlockStyle } from './city'
 import { MAX_H, TILE_H, TILE_W, footprint, poly, pt, up, windows, type Pt } from './iso'
 
+
 type Palette = { top: string; left: string; right: string; lit: string }
 
 const PALETTE: Record<Exclude<BlockStyle, 'lake'>, Palette> = {
@@ -69,13 +70,27 @@ function Dome({ b, h, pal }: { b: Block; h: number; pal: Palette }) {
 }
 
 function Rubble({ b }: { b: Block }) {
-  const f = footprint(b.col, b.row, 0.2)
-  const h = 4
+  const f = footprint(b.col, b.row, 0.18)
+  const h = 6
+  const [x, y] = f.c
   return (
     <g className="rubble">
-      <polygon points={poly([f.w, f.s, up(f.s, h), up(f.w, h)])} fill="#44403c" />
-      <polygon points={poly([f.s, f.e, up(f.e, h), up(f.s, h)])} fill="#292524" />
-      <polygon points={poly([up(f.n, h), up(f.e, h), up(f.s, h), up(f.w, h)])} fill="#57534e" />
+      <polygon points={poly([f.w, f.s, up(f.s, h), up(f.w, h)])} fill="#57534e" />
+      <polygon points={poly([f.s, f.e, up(f.e, h), up(f.s, h)])} fill="#44403c" />
+      <polygon points={poly([up(f.n, h), up(f.e, h), up(f.s, h), up(f.w, h)])} fill="#78716c" />
+      <polygon points={poly([[x - 9, y - h], [x - 2, y - h - 7], [x + 3, y - h]])} fill="#a8a29e" />
+      <polygon points={poly([[x + 2, y - h + 2], [x + 8, y - h - 5], [x + 12, y - h + 1]])} fill="#8a8580" />
+    </g>
+  )
+}
+
+function Dust({ b }: { b: Block }) {
+  const [x, y] = footprint(b.col, b.row).c
+  return (
+    <g className="dust" aria-hidden>
+      {[-14, 0, 14].map((dx, i) => (
+        <circle key={i} cx={x + dx} cy={y - 8 - (i % 2) * 6} r={10} style={{ animationDelay: `${i * 70}ms` }} />
+      ))}
     </g>
   )
 }
@@ -89,18 +104,14 @@ type Props = {
 function CityView({ demolished, onTap, pulse }: Props) {
   // Painter's order: back (north-west) first so nearer blocks overlap correctly.
   const order = [...BLOCKS].sort((a, b) => a.row + a.col - (b.row + b.col) || a.col - b.col)
-  const lake: Pt[] = [pt(0, ROWS - 0.15), pt(COLS + 0.2, ROWS - 0.15), pt(COLS + 0.2, ROWS + LAKE_ROWS), pt(0, ROWS + LAKE_ROWS)]
+  const lake: Pt[] = [pt(0, 0), pt(COLS, 0), pt(COLS, ROWS + LAKE_ROWS), pt(0, ROWS + LAKE_ROWS)]
 
   return (
     <svg className="city" viewBox={VIEWBOX} role="img" aria-label="A miniature Toronto. Tap a block to demolish it.">
       <polygon points={poly(lake)} fill="#0c2a4a" />
-      {BLOCKS.filter((b) => b.style === 'lake').map((b) => {
-        const f = footprint(b.col, b.row, 0)
-        return <polygon key={b.id} points={poly([f.n, f.e, f.s, f.w])} fill="#0c2a4a" />
-      })}
       {BLOCKS.filter((b) => b.style !== 'lake').map((b) => {
-        const f = footprint(b.col, b.row, 0.02)
-        return <polygon key={b.id} points={poly([f.n, f.e, f.s, f.w])} fill="#1e293b" />
+        const f = footprint(b.col, b.row, 0)
+        return <polygon key={b.id} points={poly([f.n, f.e, f.s, f.w])} fill="#1e293b" stroke="#1e293b" strokeWidth={1} />
       })}
       {order.map((b) => {
         if (b.style === 'lake') return null
@@ -119,6 +130,7 @@ function CityView({ demolished, onTap, pulse }: Props) {
             <g className={down ? 'bldg down' : 'bldg'}>
               {b.style === 'cn' ? <CnTower b={b} /> : b.style === 'dome' ? <Dome b={b} h={h} pal={pal} /> : <Box b={b} h={h} pal={pal} />}
             </g>
+            {down && <Dust key={`dust-${b.id}`} b={b} />}
             {pulse === b.id && <circle className="pulse" cx={footprint(b.col, b.row).c[0]} cy={footprint(b.col, b.row).c[1] - 10} r={14} />}
           </g>
         )

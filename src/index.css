@@ -38,6 +38,9 @@ h1 { margin: 4px 0 2px; font-size: 26px; letter-spacing: -0.01em; }
 .bldg:not(.down) .win { animation: flicker 700ms steps(3) both; }
 @keyframes flicker { 0% { opacity: 0; } 40% { opacity: 1; } 60% { opacity: 0.2; } 100% { opacity: 1; } }
 
+.dust circle { fill: #d6d3d1; transform-box: fill-box; transform-origin: center; animation: dust 900ms ease-out both; }
+@keyframes dust { 0% { opacity: 0.9; transform: scale(0.3); } 100% { opacity: 0; transform: scale(2.2) translateY(-6px); } }
+.tagline { margin: 2px 0 0; color: #cbd5e1; font-size: 14px; }
 .pulse { fill: none; stroke: #fbbf24; stroke-width: 3; animation: pulse 500ms ease-out both; }
 @keyframes pulse { from { r: 4; opacity: 1; } to { r: 26; opacity: 0; } }
 
@@ -60,4 +63,5 @@ footer { margin-top: auto; padding-top: 10px; color: #64748b; font-size: 11px; t
 @media (prefers-reduced-motion: reduce) {
   .bldg, .bldg.down { transition-duration: 1ms; }
   .win, .pulse, .rewind.hint { animation: none; }
+  .dust circle { animation: none; opacity: 0; }
 }

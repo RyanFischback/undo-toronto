@@ -58,8 +58,8 @@ export default function App() {
 
   const caption = demo.on
     ? demo.caption === 'rewind'
-      ? 'Hit Rewind. The city rebuilds, live for everyone.'
-      : 'Tap a block to demolish it'
+      ? 'Hit Rewind and Toronto rebuilds itself, live for everyone'
+      : 'Tap any block to demolish it'
     : city.rewinding
       ? 'Rewinding Toronto…'
       : 'Tap a block to demolish it'
@@ -69,6 +69,7 @@ export default function App() {
       {error && <div className="banner" role="alert">⚠ {error}</div>}
       <header>
         <h1>Undo Toronto</h1>
+        <p className="tagline">One shared city. Tap to demolish it. Rewind to undo it.</p>
         <p className="sub">
           {city.people} {city.people === 1 ? 'person' : 'people'} here · {city.shown.size} blocks demolished
         </p>
