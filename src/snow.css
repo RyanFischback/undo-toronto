@@ -1,0 +1,30 @@
+/* December snow over the night city. Only transform and opacity animate. */
+.snow {
+  position: fixed; inset: 0; z-index: 1; overflow: hidden; pointer-events: none;
+  transition: opacity 180ms ease-in-out;
+}
+/* While the fall direction flips, fade out so flakes don't visibly jump. */
+.snow.swap { opacity: 0; }
+
+.snow-fall {
+  position: absolute; top: 0; left: var(--x);
+  will-change: transform;
+  animation: snow-fall var(--dur) linear var(--delay) infinite;
+  transition: opacity 900ms ease-in-out;
+}
+.snow.reverse .snow-fall { animation-direction: reverse; }
+.snow-fall.off { opacity: 0; }
+
+.snow-flake {
+  width: var(--size); height: var(--size); border-radius: 50%;
+  background: var(--tint); opacity: var(--o);
+  will-change: transform;
+  animation: snow-sway var(--sway-dur) ease-in-out var(--delay) infinite alternate;
+}
+
+@keyframes snow-fall { from { transform: translateY(-10vh); } to { transform: translateY(110vh); } }
+@keyframes snow-sway { from { transform: translateX(calc(var(--sway) * -1)); } to { transform: translateX(var(--sway)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+}
