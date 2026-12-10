@@ -57,6 +57,10 @@ export function useCity() {
   const [error, setError] = useState<string | null>(null)
   const [cooldownUntil, setCooldownUntil] = useState(0)
   const [ready, setReady] = useState(false)
+  /** The latest demolition by someone else, so the page can ping that block. */
+  const [othersHit, setOthersHit] = useState<{ id: number; block: number } | null>(null)
+  /** When the current Rewind animation began and how long it runs. */
+  const [rewindRun, setRewindRun] = useState<{ at: number; ms: number } | null>(null)
 
   const eventsRef = useRef<CityEvent[]>([])
   const rewindingRef = useRef(false)
@@ -66,6 +70,7 @@ export function useCity() {
     rewindingRef.current = true
     setRewinding(true)
     const step = order.length ? Math.min(260, REWIND_MS / order.length) : 0
+    setRewindRun({ at: Date.now(), ms: 500 + order.length * step })
     order.forEach((block, i) => {
       setTimeout(() => setShown((s) => { const n = new Set(s); n.delete(block); return n }), 300 + i * step)
     })
@@ -85,6 +90,7 @@ export function useCity() {
       eventsRef.current = next
       setEvents(next)
       if (e.kind === 'demolish') {
+        if (e.client_id !== CLIENT_ID) setOthersHit({ id: e.id, block: e.block as number })
         if (!rewindingRef.current) setShown((s) => new Set(s).add(e.block as number))
       } else if (e.kind === 'rewind') {
         playRewind(rebuildOrder(before))
@@ -160,5 +166,5 @@ export function useCity() {
     await write('rewind', null)
   }, [write])
 
-  return { events, shown, rewinding, people, error, cooldownUntil, ready, demolish, rewind, playRewind, setShown }
+  return { events, shown, rewinding, othersHit, rewindRun, people, error, cooldownUntil, ready, demolish, rewind, playRewind, setShown }
 }

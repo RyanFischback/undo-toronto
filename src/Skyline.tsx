@@ -95,13 +95,28 @@ function Dust({ b }: { b: Block }) {
   )
 }
 
+/** Someone else's hit, drawn above every building so it shows even behind towers. */
+function Ping({ block }: { block: number }) {
+  const b = BLOCKS.find((x) => x.id === block)
+  if (!b) return null
+  const [x, y] = footprint(b.col, b.row).c
+  return (
+    <g className="ping" aria-hidden>
+      <rect className="beam" x={x - 2} y={y - MAX_H * 0.8} width={4} height={MAX_H * 0.8} rx={2} />
+      <ellipse cx={x} cy={y} rx={TILE_W * 0.45} ry={TILE_H * 0.45} />
+      <ellipse cx={x} cy={y} rx={TILE_W * 0.45} ry={TILE_H * 0.45} style={{ animationDelay: '180ms' }} />
+    </g>
+  )
+}
+
 type Props = {
   demolished: ReadonlySet<number>
   onTap?: (block: Block) => void
   pulse?: number | null // block id showing a fake tap (attract mode)
+  ping?: { id: number; block: number } | null // someone else just demolished this block
 }
 
-function CityView({ demolished, onTap, pulse }: Props) {
+function CityView({ demolished, onTap, pulse, ping }: Props) {
   // Painter's order: back (north-west) first so nearer blocks overlap correctly.
   const order = [...BLOCKS].sort((a, b) => a.row + a.col - (b.row + b.col) || a.col - b.col)
   const lake: Pt[] = [pt(0, 0), pt(COLS, 0), pt(COLS, ROWS + LAKE_ROWS), pt(0, ROWS + LAKE_ROWS)]
@@ -135,6 +150,7 @@ function CityView({ demolished, onTap, pulse }: Props) {
           </g>
         )
       })}
+      {ping && <Ping key={ping.id} block={ping.block} />}
     </svg>
   )
 }

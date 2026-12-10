@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'react'
 import { BLOCKS, CREDIT } from './city'
 import { City } from './Skyline'
+import { Progress } from './Progress'
+import { RewindOverlay } from './RewindOverlay'
+import { crunch, distant, isMuted, rewindSound, setMuted, unlockAudio } from './fx'
 import { configError } from './supabase'
 import { CLIENT_ID, nameOf, useCity } from './useCity'
 import type { CityEvent } from './supabase'
@@ -82,10 +85,32 @@ function History({ events }: { events: CityEvent[] }) {
   )
 }
 
+/** Shakes the city briefly; bump `kick` to restart the animation. */
+function useShake() {
+  const [kick, setKick] = useState(0)
+  return { kick, shake: () => setKick((k) => k + 1) }
+}
+
+const BUILDINGS = BLOCKS.filter((b) => b.style !== 'lake').length
+
+function MuteButton() {
+  const [muted, setM] = useState(isMuted)
+  return (
+    <button className="mute" aria-label={muted ? 'Turn sound on' : 'Turn sound off'} onClick={() => { setMuted(!muted); setM(!muted) }}>
+      {muted ? '🔇' : '🔊'}
+    </button>
+  )
+}
+
 export default function App() {
   const city = useCity()
   const demo = useAttract()
   const error = configError ?? city.error
+  const { kick, shake } = useShake()
+
+  // Sound for what other people do, and for every Rewind.
+  useEffect(() => { if (city.othersHit) distant() }, [city.othersHit])
+  useEffect(() => { if (city.rewindRun) rewindSound(city.rewindRun.ms) }, [city.rewindRun])
 
   const caption = demo.on
     ? demo.caption === 'rewind'
@@ -96,8 +121,10 @@ export default function App() {
       : 'Tap a block to demolish it'
 
   return (
-    <main className="app" onPointerDown={demo.on ? demo.stop : undefined}>
+    <main className="app" onPointerDown={() => { unlockAudio(); if (demo.on) demo.stop() }}>
       {error && <div className="banner" role="alert">⚠ {error}</div>}
+      <RewindOverlay active={city.rewinding} startedAt={city.rewindRun?.at ?? 0} />
+      <MuteButton />
       <header>
         <p className="eyebrow">A shared city · Toronto</p>
         <h1>Undo Toronto</h1>
@@ -107,8 +134,16 @@ export default function App() {
         </p>
       </header>
 
-      <City demolished={demo.on ? demo.down : city.shown} onTap={demo.on ? undefined : (b) => city.demolish(b.id)} pulse={demo.on ? demo.pulse : null} />
+      <div key={kick} className={kick ? 'stage shake' : 'stage'}>
+        <City
+          demolished={demo.on ? demo.down : city.shown}
+          onTap={demo.on ? undefined : (b) => { crunch(); shake(); city.demolish(b.id) }}
+          pulse={demo.on ? demo.pulse : null}
+          ping={demo.on ? null : city.othersHit}
+        />
+      </div>
 
+      <Progress down={demo.on ? demo.down.size : city.shown.size} total={BUILDINGS} rewinding={city.rewinding} />
       <p className={`caption ${demo.on ? 'demo' : ''}`}>{caption}</p>
       <Cooldown until={city.cooldownUntil} />
       <button
