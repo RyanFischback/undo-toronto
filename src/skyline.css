@@ -1,7 +1,7 @@
 /* Drawing of the city (Skyline.tsx + landmarks.tsx). Building basics (.lot, .bldg, .win, .dust) live in index.css. */
 
 /* Only what you can see is a tap target: never rubble under a standing block, a fallen block, or scenery. */
-.lot .rubble, .bldg.down, .smoke, .crane, .crack, .scenery, .ground, .pulse { pointer-events: none; }
+.lot .rubble, .bldg.down, .smoke, .crane, .crack, .dust, .ping, .scenery, .ground, .pulse { pointer-events: none; }
 
 /* Damage: a lean once a block is nearly down, and a wobble each time it takes a hit. */
 .lean, .wob { transform-box: fill-box; transform-origin: 50% 100%; }
