@@ -123,7 +123,8 @@ h1 { flex: none; margin: 0; font: 800 20px/1 system-ui, -apple-system, 'Segoe UI
 @keyframes hint { to { transform: scale(1.07); box-shadow: 0 0 0 6px rgba(251, 191, 36, 0.35); } }
 
 /* Feed: below the fold, stacked on a phone (side by side at 351px cuts names). */
-.feed { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.feed { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-content: start; min-width: 0; }
+.feed > * { min-width: 0; }
 
 /* Mono labels and a quiet history panel. */
 .people, .history-head, .history time, footer { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }

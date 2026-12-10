@@ -35,7 +35,8 @@
 
 /* The reward: a short toast over the city when the starter block comes down. */
 .firstwin {
-  position: absolute; z-index: 5; top: 40%; left: 0; right: 0;
+  /* Over the lake, below the headline (top 30%), so a newcomer can read both. */
+  position: absolute; z-index: 5; bottom: 10%; left: 0; right: 0;
   display: flex; justify-content: center; padding: 0 16px; pointer-events: none;
 }
 .firstwin-toast {
