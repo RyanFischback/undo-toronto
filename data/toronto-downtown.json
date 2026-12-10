@@ -1,0 +1,8524 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-10T21:56:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 7969162,
+  "center": {
+    "lat": 43.6448417,
+    "lon": -79.3881443
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "13",
+    "layer": "1",
+    "loc_name": "CBC",
+    "name": "Canadian Broadcasting Centre",
+    "operator": "Canadian Broadcasting Corporation",
+    "wikidata": "Q2935781",
+    "wikipedia": "en:Canadian Broadcasting Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 7969169,
+  "center": {
+    "lat": 43.6468283,
+    "lon": -79.3902294
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#98fb98",
+    "building:levels": "42",
+    "building:material": "glass",
+    "height": "157",
+    "name": "Festival Tower",
+    "note": "Toronto International Film Festival Headquarters & Luxury Condos, Bell Lightbox",
+    "operator": "Daniels",
+    "roof:colour": "#d3d3d3"
+  }
+},
+{
+  "type": "way",
+  "id": 7969701,
+  "center": {
+    "lat": 43.6416467,
+    "lon": -79.3892348
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:postcode": "M5V 1J1",
+    "addr:province": "ON",
+    "addr:street": "Blue Jays Way",
+    "alt_name": "SkyDome",
+    "building": "yes",
+    "building:levels": "31",
+    "building:material": "concrete",
+    "height": "86",
+    "layer": "1",
+    "leisure": "stadium",
+    "loc_name": "SkyDome",
+    "name": "Rogers Centre",
+    "name:he": "רוג'רס סנטר",
+    "name:ja": "ロジャース・センター",
+    "name:ko": "로저스 센터",
+    "old_name": "SkyDome",
+    "opendata:type": "106008",
+    "sport": "baseball",
+    "toilets:wheelchair": "yes",
+    "website": "http://bluejays.com",
+    "wheelchair": "yes",
+    "wikidata": "Q76318",
+    "wikipedia": "en:Rogers Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 7975140,
+  "center": {
+    "lat": 43.6509650,
+    "lon": -79.3979152
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "222",
+    "addr:street": "Spadina Avenue",
+    "building": "retail",
+    "building:levels": "10",
+    "name": "Chinatown Centre",
+    "opening_hours": "Mo-Su 09:30-21:00"
+  }
+},
+{
+  "type": "way",
+  "id": 8033925,
+  "center": {
+    "lat": 43.6559694,
+    "lon": -79.3790873
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "grey",
+    "building:levels": "7",
+    "building:material": "metal",
+    "description": "From August 2004-August 2006, Olympic Spirit Building. As of 2009 converted to City TV/OMNI TV studios",
+    "name": "City TV/OMNI TV",
+    "roof:colour": "lightgrey"
+  }
+},
+{
+  "type": "way",
+  "id": 10443759,
+  "center": {
+    "lat": 43.6554145,
+    "lon": -79.3827276
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "575",
+    "addr:street": "Bay Street",
+    "building": "university",
+    "description": "Parking garage on middle levels; Best Buy, Canadian Tire and Mark's on lower level; connected to Eaton Centre via underground passage",
+    "height": "110.45",
+    "name": "Ted Rogers School of Management",
+    "old_name": "Ryerson Business Building",
+    "operator": "Toronto Metropolitan University",
+    "ref": "RBB",
+    "wikipedia": "en:Ryerson University"
+  }
+},
+{
+  "type": "way",
+  "id": 19882585,
+  "center": {
+    "lat": 43.6434306,
+    "lon": -79.3790997
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "40",
+    "addr:street": "Bay Street",
+    "building": "yes",
+    "building:levels": "5",
+    "check_date": "2026-07-19",
+    "leisure": "stadium",
+    "name": "Scotiabank Arena",
+    "name:en": "Scotiabank Arena",
+    "name:ko": "스코샤뱅크 아레나(에어 캐나다 센터)",
+    "name:ru": "Эйр Канада-центр",
+    "name:uk": "Ер-Канада-центр",
+    "old_name": "Air Canada Centre",
+    "phone": "+1-416-815-5500",
+    "roof:colour": "lightgrey",
+    "sport": "hockey;basketball",
+    "website": "http://www.theaircanadacentre.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q406972",
+    "wikipedia": "en:Air Canada Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 22244757,
+  "center": {
+    "lat": 43.6442679,
+    "lon": -79.3893403
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "300",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:colour": "white",
+    "building:levels": "52",
+    "name": "Three Hundred Front Street West",
+    "operator": "Tridel",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 22248860,
+  "center": {
+    "lat": 43.6524336,
+    "lon": -79.3888618
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "23",
+    "building:material": "glass",
+    "name": "No.210 Residences on Simcoe"
+  }
+},
+{
+  "type": "way",
+  "id": 22252078,
+  "center": {
+    "lat": 43.6475377,
+    "lon": -79.3873355
+  },
+  "tags": {
+    "addr:housenumber": "224",
+    "addr:street": "King Street West",
+    "building": "apartments",
+    "building:levels": "47",
+    "building:material": "glass",
+    "name": "Theatre Park",
+    "note": "Theatre Park condo 47 stories theatrepark.ca 416-368-5262 proposed"
+  }
+},
+{
+  "type": "way",
+  "id": 22252459,
+  "center": {
+    "lat": 43.6484747,
+    "lon": -79.3912437
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "6",
+    "name": "RioCan Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 23143847,
+  "center": {
+    "lat": 43.6570743,
+    "lon": -79.3955799
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "206",
+    "addr:postcode": "M5T 1Z3",
+    "addr:street": "Beverley Street",
+    "architect": "Wieslaw Wodkiewicz",
+    "building": "civic",
+    "building:levels": "2",
+    "club": "social",
+    "name": "Polish Combatants Association, Branch 20",
+    "roof:levels": "0",
+    "start_date": "1973"
+  }
+},
+{
+  "type": "way",
+  "id": 23447362,
+  "center": {
+    "lat": 43.6579053,
+    "lon": -79.3805525
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "350",
+    "addr:street": "Victoria Street",
+    "amenity": "library",
+    "building": "university",
+    "building:colour": "gray",
+    "building:levels": "10",
+    "building:material": "concrete",
+    "name": "Library Building",
+    "note": "entrance is on 2nd floor (actually 2 floors up from entrance level because entrance is floor 0), top public floor is 10, but there is a non-public floor 11",
+    "operator": "Toronto Metropolitan University",
+    "operator:type": "private",
+    "ref": "LIB",
+    "start_date": "1974",
+    "wheelchair": "yes",
+    "wikipedia": "en:Ryerson University Library"
+  }
+},
+{
+  "type": "way",
+  "id": 23447424,
+  "center": {
+    "lat": 43.6568909,
+    "lon": -79.3794781
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "285",
+    "addr:street": "Victoria Street",
+    "amenity": "university",
+    "building": "university",
+    "building:levels": "8",
+    "internet_access": "wlan",
+    "name": "Victoria Building",
+    "operator": "Toronto Metropolitan University",
+    "operator:type": "university",
+    "ref": "VIC",
+    "start_date": "1946",
+    "toilets": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 23447437,
+  "center": {
+    "lat": 43.6573570,
+    "lon": -79.3791331
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "122",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "3",
+    "name": "School of Image Arts",
+    "operator": "Toronto Metropolitan University"
+  }
+},
+{
+  "type": "way",
+  "id": 23447438,
+  "center": {
+    "lat": 43.6572465,
+    "lon": -79.3796363
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "297",
+    "addr:street": "Victoria Street",
+    "building": "university",
+    "building:levels": "7",
+    "department": "The G. Raymond Chang School of Continuing Education",
+    "name": "Heaslip House",
+    "operator": "Toronto Metropolitan University",
+    "ref": "CED",
+    "wikidata": "Q5693138"
+  }
+},
+{
+  "type": "way",
+  "id": 23447474,
+  "center": {
+    "lat": 43.6585567,
+    "lon": -79.3801919
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "379",
+    "addr:street": "Victoria Street",
+    "building": "university",
+    "building:levels": "4",
+    "height": "16",
+    "name": "Kerr Hall West",
+    "operator": "Toronto Metropolitan University",
+    "ref": "KHW",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 23447478,
+  "center": {
+    "lat": 43.6581416,
+    "lon": -79.3790413
+  },
+  "tags": {
+    "building": "university",
+    "building:levels": "4",
+    "height": "16",
+    "name": "Kerr Hall South",
+    "operator": "Toronto Metropolitan University",
+    "ref": "KHS",
+    "roof:levels": "0",
+    "wikipedia": "en:Kerr Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 23447502,
+  "center": {
+    "lat": 43.6568615,
+    "lon": -79.3788279
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "112",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Projects office",
+    "operator": "Toronto Metropolitan University",
+    "ref": "PRO",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 23447506,
+  "center": {
+    "lat": 43.6578099,
+    "lon": -79.3786831
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "137",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "2",
+    "name": "O'Keefe House",
+    "operator": "Toronto Metropolitan University",
+    "ref": "OKF",
+    "roof:levels": "1",
+    "wikidata": "Q7071845"
+  }
+},
+{
+  "type": "way",
+  "id": 23447514,
+  "center": {
+    "lat": 43.6577518,
+    "lon": -79.3782458
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "55",
+    "addr:street": "Gould Street",
+    "amenity": "university",
+    "building": "university",
+    "building:colour": "beige",
+    "building:levels": "3",
+    "building:material": "brick",
+    "email": "info@tmusc.ca",
+    "internet_access": "wlan",
+    "name": "Student Campus Centre",
+    "note": "Student-owned and operated campus building, hosting independent student organizations like the campus newspaper and students' unions. Not to be confused with the Student Learning Centre.",
+    "opening_hours": "Mo-Fr 07:00-21:00; May-Aug Mo-Fr 09:00-16:00",
+    "operator": "Toronto Metropolitan University",
+    "phone": "+14169795000",
+    "ref": "SCC",
+    "roof:levels": "0",
+    "toilets": "yes",
+    "website": "https://www.tmustudentcentre.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 23447517,
+  "center": {
+    "lat": 43.6579237,
+    "lon": -79.3781073
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "63",
+    "addr:street": "Gould Street",
+    "building": "university",
+    "building:levels": "1",
+    "historic": "building",
+    "name": "Oakham House",
+    "operator": "Toronto Metropolitan University",
+    "ref": "OAK",
+    "roof:levels": "0",
+    "wikidata": "Q7073888",
+    "wikipedia": "en:Oakham House"
+  }
+},
+{
+  "type": "way",
+  "id": 23447519,
+  "center": {
+    "lat": 43.6571000,
+    "lon": -79.3782796
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "111",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Campus Planning and Facilities",
+    "operator": "Toronto Metropolitan University",
+    "ref": "CPF",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 23447522,
+  "center": {
+    "lat": 43.6568538,
+    "lon": -79.3781789
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "105",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "4",
+    "name": "South Bond Building",
+    "operator": "Toronto Metropolitan University",
+    "ref": "SBB",
+    "roof:levels": "0",
+    "start_date": "1912",
+    "wikidata": "Q7566343"
+  }
+},
+{
+  "type": "way",
+  "id": 23447525,
+  "center": {
+    "lat": 43.6575808,
+    "lon": -79.3772192
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "245",
+    "addr:street": "Church Street",
+    "building": "university",
+    "building:colour": "white",
+    "building:levels": "4",
+    "elevator": "yes",
+    "name": "George Vari Engineering and Computing Centre",
+    "operator": "Toronto Metropolitan University",
+    "ref": "ENG",
+    "wheelchair": "yes",
+    "wikidata": "Q5545461"
+  }
+},
+{
+  "type": "way",
+  "id": 23447589,
+  "center": {
+    "lat": 43.6575577,
+    "lon": -79.3784691
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "125",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "3",
+    "department": "School of Graphic Communications Management",
+    "name": "Heidelberg Centre",
+    "operator": "Toronto Metropolitan University",
+    "ref": "HEI",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 23448194,
+  "center": {
+    "lat": 43.6570334,
+    "lon": -79.3777070
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "288",
+    "addr:postcode": "M5B 1Z5",
+    "addr:province": "ON",
+    "addr:street": "Church Street",
+    "architect": "Perkins + Will",
+    "building": "university",
+    "building:levels": "27",
+    "name": "Daphne Cockwell Health Sciences Complex",
+    "note": "Academic, classroom and program space: 8 floors Residence space: 18 floors, 100 units"
+  }
+},
+{
+  "type": "way",
+  "id": 24008403,
+  "center": {
+    "lat": 43.6408405,
+    "lon": -79.3861030
+  },
+  "tags": {
+    "building": "roundhouse",
+    "building:levels": "1",
+    "building:material": "brick",
+    "heritage:website": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=544",
+    "layer": "1",
+    "name": "John Street Roundhouse",
+    "name:ru": "Локомотивное депо John Street",
+    "railway": "roundhouse",
+    "roof:colour": "grey",
+    "roof:shape": "gabled",
+    "start_date": "1931",
+    "wikipedia": "en:John Street Roundhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 24626769,
+  "center": {
+    "lat": 43.6486929,
+    "lon": -79.3715604
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "93-95",
+    "addr:postcode": "M5E 1C3",
+    "addr:street": "Front Street East",
+    "amenity": "marketplace",
+    "building": "retail",
+    "building:colour": "#954535",
+    "building:material": "brick",
+    "email": "stlawrencemarket@toronto.ca",
+    "height": "20",
+    "historic": "building",
+    "min_height": "0",
+    "name": "St. Lawrence Market South",
+    "name:ko": "세인트 로렌스 마켓(남쪽)",
+    "note": "Designated under Part IV - Ontario Heritage Act",
+    "opening_hours": "Tu-Fr 09:00-19:00; Sa 07:00-17:00; Su 10:00-17:00",
+    "phone": "+1-416-392-7219",
+    "roof:colour": "#826644",
+    "roof:height": "10",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "round",
+    "url": "https://www.stlawrencemarket.com",
+    "wikidata": "Q2320221",
+    "wikipedia": "en:St. Lawrence Market"
+  }
+},
+{
+  "type": "way",
+  "id": 24626954,
+  "center": {
+    "lat": 43.6501652,
+    "lon": -79.3721885
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "building:material": "stone",
+    "heritage": "yes",
+    "historic": "building",
+    "name": "St. Lawrence Hall",
+    "note": "National Historic Site",
+    "roof:material": "slate",
+    "start_date": "1851",
+    "wikidata": "Q7589484",
+    "wikipedia": "en:St. Lawrence Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 25107921,
+  "center": {
+    "lat": 43.6510936,
+    "lon": -79.3908315
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "15",
+    "addr:street": "Stephanie Street",
+    "building": "yes",
+    "building:levels": "1",
+    "leisure": "sports_centre",
+    "name": "Harrison Baths and Swimming Pool",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 25108215,
+  "center": {
+    "lat": 43.6503255,
+    "lon": -79.3804885
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "333",
+    "addr:postcode": "M5H 2R2",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:levels": "51",
+    "building:material": "glass",
+    "height": "218",
+    "name": "Bay Adelaide Centre West Tower",
+    "operator": "Brookfield",
+    "wikipedia": "en:Bay Adelaide Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 25108216,
+  "center": {
+    "lat": 43.6497682,
+    "lon": -79.3803216
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "325",
+    "addr:postcode": "M5H 4G3",
+    "addr:street": "Bay Street",
+    "alt_name": "Saint Regis",
+    "brand": "St. Regis",
+    "brand:wikidata": "Q30715430",
+    "brand:wikipedia": "en:St. Regis Hotels & Resorts",
+    "building": "yes",
+    "building:levels": "57",
+    "fax": "+1-416-306-5801",
+    "height": "1",
+    "internet_access": "wlan",
+    "name": "The St. Regis",
+    "old_name": "Trump International Hotel & Tower",
+    "operator": "Marriott International",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-416-306-5800",
+    "smoking": "no",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/hotels/travel/yyzxr-the-st-regis-toronto/",
+    "wheelchair": "yes",
+    "wikidata": "Q1567534",
+    "wikipedia": "en:The St. Regis Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 25485823,
+  "center": {
+    "lat": 43.6530338,
+    "lon": -79.3860535
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "361",
+    "addr:street": "University Avenue",
+    "amenity": "courthouse",
+    "building": "yes",
+    "building:colour": "gray",
+    "building:levels": "7",
+    "building:material": "concrete",
+    "check_date": "2023-07-16",
+    "name": "Toronto Courthouse",
+    "roof:colour": "grey",
+    "wikidata": "Q7826327",
+    "wikipedia": "en:Toronto Courthouse"
+  }
+},
+{
+  "type": "way",
+  "id": 25491342,
+  "center": {
+    "lat": 43.6491621,
+    "lon": -79.3862941
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "188",
+    "addr:street": "University Avenue",
+    "building": "hotel",
+    "building:colour": "#4682b4",
+    "building:levels": "65",
+    "building:material": "glass",
+    "check_date": "2026-10-25",
+    "height": "214",
+    "name": "Shangri-La",
+    "note": "Ultra luxury condos and hotel",
+    "opendata:type": "107006",
+    "phone": "+1-647-788-8888",
+    "roof:colour": "#d3d3d3",
+    "tourism": "hotel",
+    "website": "https://www.shangri-la.com/toronto/shangrila/",
+    "wikidata": "Q2276983",
+    "wikipedia": "en:Shangri-La Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 25822542,
+  "center": {
+    "lat": 43.6495789,
+    "lon": -79.3904559
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "299",
+    "addr:street": "Queen Street West",
+    "amenity": "studio",
+    "building": "yes",
+    "building:colour": "ivory",
+    "building:levels": "5",
+    "building:material": "stone",
+    "name": "MuchMusic/CTV",
+    "operator": "Bell Media",
+    "roof:colour": "black",
+    "wikidata": "Q2815717",
+    "wikipedia": "en:299 Queen Street West"
+  }
+},
+{
+  "type": "way",
+  "id": 25822544,
+  "center": {
+    "lat": 43.6502686,
+    "lon": -79.3904677
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "238",
+    "addr:street": "Queen Street West",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "1",
+    "building:material": "brick",
+    "name": "Queen Live Fresh Food Market",
+    "note": "In April 2019 this is vacant but the name sign remains"
+  }
+},
+{
+  "type": "way",
+  "id": 25823149,
+  "center": {
+    "lat": 43.6471313,
+    "lon": -79.3709146
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#954535",
+    "building:levels": "5",
+    "building:material": "brick",
+    "building:min_level": "0",
+    "capacity": "250",
+    "description": "Condominium buillding",
+    "height": "16.65",
+    "min_height": "0",
+    "name": "Market Wharf Condominiums",
+    "operator": "Context Developments",
+    "source": "http://www.context.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 25823200,
+  "center": {
+    "lat": 43.6464118,
+    "lon": -79.3729896
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Toronto",
+    "addr:housenumber": "2",
+    "addr:street": "Church Street",
+    "building": "yes",
+    "building:levels": "5",
+    "fee": "yes",
+    "name": "Green P",
+    "opendata:type": "108006",
+    "operator": "Toronto Parking Authority",
+    "parking": "multi-storey",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 26594773,
+  "center": {
+    "lat": 43.6378988,
+    "lon": -79.3847424
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "245",
+    "addr:street": "Queens Quay West",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:colour": "black",
+    "building:levels": "2",
+    "building:min_level": "0",
+    "check_date": "2025-07-21",
+    "cuisine": "american",
+    "height": "8.5",
+    "name": "Amsterdam Brew House",
+    "opening_hours": "Su-Th 11:00-23:00; Fr-Sa 11:00-01:00",
+    "roof:colour": "black",
+    "roof:height": "2",
+    "roof:levels": "1",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "toilets:wheelchair": "yes",
+    "website": "https://amsterdambeer.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 27616814,
+  "center": {
+    "lat": 43.6529560,
+    "lon": -79.3911837
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:postcode": "M5T 1W1",
+    "addr:street": "McCaul Street",
+    "building": "university",
+    "building:levels": "7",
+    "building:min_level": "5",
+    "height": "26",
+    "layer": "5",
+    "min_height": "19",
+    "name": "Sharp Centre for Design",
+    "name:ko": "샤프 디자인 센터",
+    "note": "Levels 5 to 6 of 100 McCaul (Levels 1 to 4 is the overlapping T-shaped building to the north). ref=0: All rooms in this building have 3-digit room numbers beginning with 5 or 6.",
+    "operator": "OCAD University",
+    "ref": "0",
+    "roof:colour": "#d3d3d3",
+    "website": "https://www.ocadu.ca/",
+    "wikidata": "Q111798791",
+    "wikipedia": "fr:Sharp Centre for Design"
+  }
+},
+{
+  "type": "way",
+  "id": 27767624,
+  "center": {
+    "lat": 43.6467337,
+    "lon": -79.3803458
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:postcode": "M5J 2J2",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "#FFD700",
+    "building:levels": "26",
+    "building:material": "glass",
+    "height": "114",
+    "layer": "1",
+    "lead_tenant": "RBC",
+    "name": "Royal Bank Plaza North Tower",
+    "operator": "Oxford",
+    "roof:colour": "lightgrey",
+    "roof:material": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 27767625,
+  "center": {
+    "lat": 43.6463577,
+    "lon": -79.3797707
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "#FFD700",
+    "building:levels": "41",
+    "building:material": "glass",
+    "height": "180",
+    "layer": "1",
+    "lead_tenant": "RBC",
+    "name": "Royal Bank Plaza South Tower",
+    "name:ko": "로얄 뱅크 플라자 남쪽 타워",
+    "operator": "Oxford",
+    "roof:colour": "lightgrey",
+    "roof:material": "gravel",
+    "wikidata": "Q1848303"
+  }
+},
+{
+  "type": "way",
+  "id": 27767627,
+  "center": {
+    "lat": 43.6487661,
+    "lon": -79.3816918
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:postcode": "M5X 1C7",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "#ffffff",
+    "building:levels": "72",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "check_date": "2021-04-21",
+    "height": "292",
+    "min_height": "0",
+    "name": "First Canadian Place",
+    "roof:colour": "#BAB49E",
+    "roof:material": "gravel",
+    "roof:shape": "flat",
+    "start_date": "1975",
+    "wikidata": "Q1052475",
+    "wikipedia": "en:First Canadian Place"
+  }
+},
+{
+  "type": "way",
+  "id": 27767628,
+  "center": {
+    "lat": 43.6481782,
+    "lon": -79.3795286
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:district": "Financial District",
+    "addr:housename": "Commerce Court West",
+    "addr:housenumber": "199",
+    "addr:province": "Ontario",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "#C9C0BB",
+    "building:levels": "57",
+    "building:material": "metal",
+    "building:min_level": "0",
+    "height": "239",
+    "min_height": "0",
+    "name": "Commerce Court West",
+    "roof:colour": "#353535",
+    "roof:material": "gravel",
+    "roof:shape": "flat",
+    "wikidata": "Q23527286"
+  }
+},
+{
+  "type": "way",
+  "id": 27767631,
+  "center": {
+    "lat": 43.6466292,
+    "lon": -79.3812475
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "79",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:colour": "#000000",
+    "building:levels": "39",
+    "building:material": "glass",
+    "height": "153.57",
+    "min_height": "0",
+    "name": "TD South Tower",
+    "old_name": "TD Waterhouse Tower",
+    "roof:colour": "#000000",
+    "roof:material": "tar_paper",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 27767632,
+  "center": {
+    "lat": 43.6461956,
+    "lon": -79.3824764
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "55",
+    "addr:street": "York Street",
+    "building": "yes",
+    "building:colour": "#EEDFCC",
+    "building:levels": "16",
+    "building:material": "stone",
+    "name": "Prudential House"
+  }
+},
+{
+  "type": "way",
+  "id": 27767633,
+  "center": {
+    "lat": 43.6464178,
+    "lon": -79.3821147
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "95",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:levels": "22",
+    "name": "95 Wellington Street West",
+    "operator": "Cadillac Fairview",
+    "website": "http://www.tdcentre.com/en/leasing/Pages/default.aspx"
+  }
+},
+{
+  "type": "way",
+  "id": 27767634,
+  "center": {
+    "lat": 43.6471335,
+    "lon": -79.3826854
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:colour": "black",
+    "building:levels": "32",
+    "building:min_level": "1",
+    "height": "128.02",
+    "loc_name": "CP Tower",
+    "name": "TD West Tower",
+    "old_name": "Canadian Pacific Tower",
+    "roof:colour": "black",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 27767635,
+  "center": {
+    "lat": 43.6476698,
+    "lon": -79.3829669
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "121",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:levels": "25",
+    "name": "Roserock Place",
+    "operator": "Bentall Kennedy",
+    "wikidata": "Q2330267",
+    "wikipedia": "de:Standard Life Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 27767636,
+  "center": {
+    "lat": 43.6484193,
+    "lon": -79.3832424
+  },
+  "tags": {
+    "addr:housenumber": "130",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:levels": "36",
+    "height": "146",
+    "name": "Exchange Tower",
+    "wikidata": "Q1383518",
+    "wikipedia": "en:Exchange Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 27767637,
+  "center": {
+    "lat": 43.6481196,
+    "lon": -79.3844677
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "150",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "#4169e1",
+    "building:levels": "28",
+    "building:material": "glass",
+    "height": "125",
+    "layer": "1",
+    "name": "Sun Life Financial",
+    "opendata:type": "104008",
+    "roof:colour": "#d3d3d3",
+    "wikidata": "Q6679958",
+    "wikipedia": "en:Lord Simcoe Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 27767639,
+  "center": {
+    "lat": 43.6496426,
+    "lon": -79.3837492
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "130",
+    "addr:street": "Adelaide Street West",
+    "building": "office",
+    "building:levels": "33",
+    "fixme": "need PATH access added",
+    "height": "137",
+    "name": "Oxford Tower",
+    "operator": "Oxford Properties Group",
+    "wikidata": "Q7115473",
+    "wikipedia": "en:Oxford Tower (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 27767640,
+  "center": {
+    "lat": 43.6499386,
+    "lon": -79.3853804
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "145",
+    "addr:postcode": "M5H 2L2",
+    "addr:province": "Ontario",
+    "addr:street": "Richmond Street West",
+    "brand": "Hilton",
+    "brand:wikidata": "Q598884",
+    "brand:wikipedia": "en:Hilton Hotels & Resorts",
+    "building": "hotel",
+    "building:levels": "32",
+    "check_date": "2026-10-07",
+    "email": "TORHI_GM@hilton.com",
+    "fax": "+1 416 869 3187",
+    "internet_access": "yes",
+    "layer": "1",
+    "name": "Hilton Toronto",
+    "phone": "+1 416 869 3456",
+    "tourism": "hotel",
+    "website": "https://www.hilton.com/en/hotels/torhihh-hilton-toronto/",
+    "wheelchair": "yes",
+    "wikidata": "Q105550772",
+    "wikipedia": "en:Hilton Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 27767642,
+  "center": {
+    "lat": 43.6492620,
+    "lon": -79.3851978
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "181",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "24",
+    "layer": "1",
+    "name": "DBRS Tower",
+    "operator": "Dundee"
+  }
+},
+{
+  "type": "way",
+  "id": 27767648,
+  "center": {
+    "lat": 43.6502141,
+    "lon": -79.3778785
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:street": "Adelaide Street East",
+    "building": "office",
+    "building:colour": "grey",
+    "building:levels": "30",
+    "building:material": "stone",
+    "height": "129",
+    "name": "Dundee Place",
+    "roof:colour": "grey",
+    "wikipedia": "en:List of tallest buildings in Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 27778415,
+  "center": {
+    "lat": 43.6578600,
+    "lon": -79.3838555
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "655",
+    "addr:postcode": "M5G 2K4",
+    "addr:province": "ON",
+    "addr:street": "Bay Street",
+    "addr:unit": "200",
+    "building": "office",
+    "building:levels": "17",
+    "name": "International Business University",
+    "short_name": "IBU"
+  }
+},
+{
+  "type": "way",
+  "id": 27778549,
+  "center": {
+    "lat": 43.6510527,
+    "lon": -79.3873221
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "160",
+    "addr:postcode": "M5H 3H3",
+    "addr:province": "ON",
+    "addr:street": "Queen Street West",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "2",
+    "building:material": "brick",
+    "check_date:opening_hours": "2023-09-29",
+    "fee": "yes",
+    "name": "Campbell House",
+    "opening_hours:url": "https://www.campbellhousemuseum.ca/admission-rates/",
+    "roof:colour": "grey",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q5028095",
+    "wikipedia": "en:Campbell House (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 27778572,
+  "center": {
+    "lat": 43.6550395,
+    "lon": -79.3846089
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "111",
+    "addr:postcode": "M5G 1P7",
+    "addr:street": "Elizabeth Street",
+    "building": "apartments",
+    "building:levels": "16",
+    "building:material": "glass",
+    "name": "One City Hall",
+    "non_existent_levels": "4;13;14",
+    "smoking": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 27778689,
+  "center": {
+    "lat": 43.6546848,
+    "lon": -79.3861150
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "108",
+    "addr:postcode": "M5G 1R3",
+    "addr:street": "Chestnut Street",
+    "air_conditioning": "yes",
+    "brand": "DoubleTree",
+    "brand:wikidata": "Q2504643",
+    "brand:wikipedia": "en:DoubleTree",
+    "building": "hotel",
+    "building:levels": "27",
+    "check_date": "2026-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Double Tree by Hilton Hotel",
+    "official_name": "DoubleTree by Hilton",
+    "opening_hours": "24/7",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-416-977-5000",
+    "reservation": "yes",
+    "roof:levels": "1",
+    "roof:shape": "flat",
+    "smoking": "no",
+    "tourism": "hotel",
+    "website": "https://doubletree3.hilton.com/en/hotels/ontario/doubletree-by-hilton-hotel-toronto-downtown-YTOCSDT/index.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 31727498,
+  "center": {
+    "lat": 43.6524584,
+    "lon": -79.3984549
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "519",
+    "addr:street": "Dundas Street West",
+    "building": "retail",
+    "building:levels": "4",
+    "check_date": "2026-06-27",
+    "fixme": "This has been expanded twice. Towards west it's around 10 levels. Towards south it's got a new addition.",
+    "name": "Dragon City",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 31728090,
+  "center": {
+    "lat": 43.6460895,
+    "lon": -79.3778158
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:street": "Front Street West",
+    "building": "office",
+    "building:colour": "#EEDFCC",
+    "building:levels": "7",
+    "building:material": "stone",
+    "building:min_level": "0",
+    "built_date": "1930",
+    "name": "Dominion Public Building",
+    "name:en": "Dominion Public Building",
+    "name:fr": "Édifice public Dominion",
+    "roof:colour": "lightgrey",
+    "roof:levels": "0",
+    "roof:material": "tar_paper",
+    "wikidata": "Q5291066",
+    "wikipedia": "en:Dominion Public Building"
+  }
+},
+{
+  "type": "way",
+  "id": 31728160,
+  "center": {
+    "lat": 43.6459071,
+    "lon": -79.3815116
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:postcode": "M5J 1E3",
+    "addr:province": "ON",
+    "addr:street": "Front Street West",
+    "brand": "Fairmont",
+    "brand:wikidata": "Q1393345",
+    "brand:wikipedia": "en:Fairmont Hotels and Resorts",
+    "building": "hotel",
+    "building:colour": "#EEDFCC",
+    "building:levels": "17",
+    "building:material": "stone",
+    "building:min_level": "5",
+    "building:part": "yes",
+    "height": "67",
+    "layer": "1",
+    "min_height": "25",
+    "name": "Fairmont Royal York Hotel",
+    "name:ko": "페어몬트 로열 요크 호텔",
+    "operator": "Fairmont",
+    "phone": "+1-416-368-2511",
+    "roof:colour": "lightgrey",
+    "roof:material": "gravel",
+    "roof:shape": "flat",
+    "tourism": "hotel",
+    "website": "https://www.fairmont.com/royal-york-toronto/",
+    "wheelchair": "no",
+    "wikidata": "Q1393350",
+    "wikipedia": "en:Fairmont Royal York"
+  }
+},
+{
+  "type": "way",
+  "id": 31728272,
+  "center": {
+    "lat": 43.6518022,
+    "lon": -79.3802183
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "176",
+    "addr:postcode": "M5C 2L7",
+    "addr:street": "Yonge Street",
+    "building": "retail",
+    "building:levels": "8",
+    "name": "Hudson's Bay/Saks Fifth Avenue",
+    "roof:colour": "grey"
+  }
+},
+{
+  "type": "way",
+  "id": 32023077,
+  "center": {
+    "lat": 43.6438393,
+    "lon": -79.3866374
+  },
+  "tags": {
+    "amenity": "convention_centre",
+    "building": "yes",
+    "building:colour": "#C3B091",
+    "building:levels": "4",
+    "building:material": "concrete",
+    "layer": "1",
+    "name": "Metro Toronto Convention Centre - North Building",
+    "name:ko": "메트로 토론토 컨벤션 센터 - 북쪽 빌딩",
+    "operator": "Metro Toronto Convention Centre",
+    "wikipedia": "en:Metro Toronto Convention Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 32023935,
+  "center": {
+    "lat": 43.6450504,
+    "lon": -79.3913023
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "270",
+    "addr:postcode": "M5V 3P5",
+    "addr:street": "Wellington Street West",
+    "building": "residential",
+    "building:levels": "13",
+    "name": "The Icon I",
+    "roof:shape": "flat",
+    "website": "https://www.delsuites.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 32023936,
+  "center": {
+    "lat": 43.6452521,
+    "lon": -79.3903662
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "250",
+    "addr:postcode": "M5V 3P6",
+    "addr:street": "Wellington Street West",
+    "building": "residential",
+    "building:levels": "18",
+    "name": "The Icon II",
+    "website": "https://www.delsuites.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 32740772,
+  "center": {
+    "lat": 43.6464526,
+    "lon": -79.3826155
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "107",
+    "addr:street": "Wellington Street West",
+    "amenity": "private_club",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "Toronto Club",
+    "note": "exclusive club for elite businesspeople",
+    "opendata:type": "106008",
+    "wikidata": "Q7769628",
+    "wikipedia": "en:The Toronto Club"
+  }
+},
+{
+  "type": "way",
+  "id": 32742026,
+  "center": {
+    "lat": 43.6449518,
+    "lon": -79.3925979
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "318",
+    "addr:postcode": "M5V 3T4",
+    "addr:province": "ON",
+    "addr:street": "Wellington Street West",
+    "building": "hotel",
+    "building:levels": "17",
+    "contact:facebook": "https://www.facebook.com/sohohoteltoronto",
+    "email": "info@sohohoteltoronto.com",
+    "internet_access": "wlan",
+    "name": "SoHo Hotel Toronto",
+    "opening_hours": "24/7",
+    "payment:american_express": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-416-599-8800",
+    "rooms": "145",
+    "start_date": "2003-04-01",
+    "tourism": "hotel",
+    "website": "https://www.sohohoteltoronto.com/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 32742028,
+  "center": {
+    "lat": 43.6445684,
+    "lon": -79.3913513
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "277",
+    "addr:postcode": "M5V 3H2",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:levels": "9",
+    "name": "Chartered Professional Accountants Canada",
+    "name:fr": "Comptables professionnels agréés du Canada",
+    "note": "CPA Canada",
+    "old_name": "Chartered Accountants of Canada",
+    "phone": "+1-416-977-3222",
+    "website": "https://www.cpacanada.ca",
+    "wheelchair": "yes",
+    "wikidata": "Q42417411",
+    "wikipedia": "en:CPA Canada"
+  }
+},
+{
+  "type": "way",
+  "id": 32742038,
+  "center": {
+    "lat": 43.6425651,
+    "lon": -79.3871200
+  },
+  "tags": {
+    "3dmr": "120",
+    "addr:city": "Toronto",
+    "addr:housenumber": "290",
+    "addr:postcode": "M5V 3L9",
+    "addr:street": "Bremner Boulevard",
+    "building": "yes",
+    "building:material": "concrete",
+    "building:part": "no",
+    "communication:radio": "yes",
+    "communication:television": "yes",
+    "height": "553",
+    "landmark": "2",
+    "man_made": "tower",
+    "name": "CN Tower",
+    "name:fr": "Tour CN",
+    "name:he": "מגדל סי אן",
+    "name:hu": "CN Torony",
+    "name:ko": "CN 타워",
+    "name:ru": "Си-Эн Тауэр",
+    "name:uk": "Сі-Ен Тауер",
+    "name:zh": "加拿大國家電視塔",
+    "official_name:en": "Canada's National Tower",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+1416-868-6937",
+    "tourism": "attraction",
+    "tower:type": "communication",
+    "website": "https://www.cntower.ca/",
+    "wheelchair": "yes",
+    "wikidata": "Q134883",
+    "wikipedia": "en:CN Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 32742066,
+  "center": {
+    "lat": 43.6449918,
+    "lon": -79.3858608
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:street": "Front Street West",
+    "building": "office",
+    "building:colour": "#ADD8E6",
+    "building:levels": "4",
+    "height": "17.92",
+    "name": "Simcoe Place",
+    "note": "The height for bldg parts was interpolated from the stated max height of 148 metres.",
+    "operator": "Cadillac Fairview",
+    "wikidata": "Q1762378",
+    "wikipedia": "en:Simcoe Place"
+  }
+},
+{
+  "type": "way",
+  "id": 32742071,
+  "center": {
+    "lat": 43.6449046,
+    "lon": -79.3830732
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "123",
+    "addr:street": "Front Street West",
+    "building": "office",
+    "building:levels": "19",
+    "height": "63",
+    "name": "Citigroup Place",
+    "wikidata": "Q1093364",
+    "wikipedia": "de:Citigroup Place (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 32773288,
+  "center": {
+    "lat": 43.6581109,
+    "lon": -79.3755806
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "222",
+    "addr:street": "Jarvis Street",
+    "building": "office",
+    "building:levels": "7",
+    "government": "administrative",
+    "name": "Government of Ontario",
+    "office": "government",
+    "roof:levels": "0",
+    "wikidata": "Q4631220",
+    "wikipedia": "en:222 Jarvis Street"
+  }
+},
+{
+  "type": "way",
+  "id": 33296492,
+  "center": {
+    "lat": 43.6396762,
+    "lon": -79.3921148
+  },
+  "tags": {
+    "addr:housenumber": "35",
+    "addr:street": "Mariner Terrace",
+    "building": "apartments",
+    "building:levels": "49",
+    "building:material": "glass",
+    "name": "Harbourview Estates 2",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 33296493,
+  "center": {
+    "lat": 43.6397684,
+    "lon": -79.3904050
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "36",
+    "name": "Harbourview Estates",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 33296494,
+  "center": {
+    "lat": 43.6404069,
+    "lon": -79.3918744
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "10",
+    "addr:street": "Navy Wharf Court",
+    "building": "apartments",
+    "building:levels": "40",
+    "name": "Harbour View Estates 1",
+    "operator": "Concord",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 33406317,
+  "center": {
+    "lat": 43.6570647,
+    "lon": -79.3708953
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:street": "Sherbourne Street",
+    "building": "apartments",
+    "building:colour": "red",
+    "building:levels": "6",
+    "building:material": "brick",
+    "name": "Pembroke Mews",
+    "note": "apartments",
+    "opendata:type": "100002"
+  }
+},
+{
+  "type": "way",
+  "id": 33406323,
+  "center": {
+    "lat": 43.6562745,
+    "lon": -79.3655701
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "295",
+    "addr:street": "Shuter Street",
+    "building": "apartments",
+    "building:colour": "red",
+    "building:levels": "15",
+    "building:material": "brick",
+    "name": "Moss Park Apartments",
+    "opendata:type": "115001"
+  }
+},
+{
+  "type": "way",
+  "id": 33406436,
+  "center": {
+    "lat": 43.6488755,
+    "lon": -79.3691843
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "red",
+    "building:levels": "7",
+    "building:material": "brick",
+    "name": "David B. Archer Co-Operative"
+  }
+},
+{
+  "type": "way",
+  "id": 33406514,
+  "center": {
+    "lat": 43.6492128,
+    "lon": -79.3737139
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "35",
+    "addr:street": "Church Street",
+    "building": "apartments",
+    "building:levels": "8",
+    "name": "Market Square"
+  }
+},
+{
+  "type": "way",
+  "id": 33406542,
+  "center": {
+    "lat": 43.6475650,
+    "lon": -79.3765494
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "13",
+    "name": "Altus Group",
+    "old_name": "EDS Building"
+  }
+},
+{
+  "type": "way",
+  "id": 34111206,
+  "center": {
+    "lat": 43.6472129,
+    "lon": -79.3783068
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "181",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:levels": "5",
+    "building:min_level": "0",
+    "height": "16.96",
+    "layer": "1",
+    "min_height": "0",
+    "name": "Brookfield Place",
+    "name:ko": "브룩필드 플레이스",
+    "old_name": "BCE Place",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 34111207,
+  "center": {
+    "lat": 43.6465135,
+    "lon": -79.3787499
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#DBD7D2",
+    "building:levels": "2",
+    "building:material": "stone",
+    "name": "TD Canada Trust Tower",
+    "roof:colour": "lightgrey",
+    "roof:material": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 34121572,
+  "center": {
+    "lat": 43.6516699,
+    "lon": -79.3876018
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "330",
+    "addr:street": "University Avenue",
+    "alt_name": "The Canada Life Assurance Company",
+    "building": "office",
+    "building:colour": "#EEDFCC",
+    "building:levels": "15",
+    "building:material": "stone",
+    "height": "97.8",
+    "name": "Canada Life",
+    "opendata:type": "104008",
+    "roof:colour": "#d3d3d3",
+    "wikipedia": "en:Canada Life Building"
+  }
+},
+{
+  "type": "way",
+  "id": 34316166,
+  "center": {
+    "lat": 43.6426230,
+    "lon": -79.3932561
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "397",
+    "addr:postcode": "M5V 3S1",
+    "addr:province": "Ontario",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "36",
+    "building:material": "glass",
+    "name": "Apex West"
+  }
+},
+{
+  "type": "way",
+  "id": 34316167,
+  "center": {
+    "lat": 43.6427158,
+    "lon": -79.3926450
+  },
+  "tags": {
+    "addr:housenumber": "381",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "28",
+    "building:material": "glass",
+    "name": "Apex East"
+  }
+},
+{
+  "type": "way",
+  "id": 34316235,
+  "center": {
+    "lat": 43.6481050,
+    "lon": -79.3967513
+  },
+  "tags": {
+    "addr:housenumber": "438",
+    "addr:street": "Richmond Street West",
+    "building": "apartments",
+    "building:colour": "#daa520",
+    "building:levels": "16",
+    "name": "The Morgan",
+    "roof:colour": "#d3d3d3",
+    "source": "yahoo",
+    "website": "http://www.themorgan.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 34320500,
+  "center": {
+    "lat": 43.6434555,
+    "lon": -79.3809135
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "25",
+    "addr:street": "York Street",
+    "building": "office",
+    "building:levels": "30",
+    "height": "121.77",
+    "lead_tenant": "TELUS",
+    "name": "TELUS Harbour",
+    "operator": "Menkes",
+    "roof:colour": "white",
+    "roof:material": "tar_paper",
+    "wikidata": "Q2402458",
+    "wikipedia": "en:Telus Harbour"
+  }
+},
+{
+  "type": "way",
+  "id": 34320502,
+  "center": {
+    "lat": 43.6431569,
+    "lon": -79.3822287
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "PwC Tower",
+    "addr:housenumber": "18",
+    "addr:street": "York Street",
+    "alt_name": "Southcore Financial Centre",
+    "building": "office",
+    "building:levels": "26",
+    "height": "117",
+    "lead_tenant": "PwC",
+    "name": "PwC Tower",
+    "note": "used a floor height of 4.5m to get height in metres",
+    "operator": "bcimc"
+  }
+},
+{
+  "type": "way",
+  "id": 34320520,
+  "center": {
+    "lat": 43.6429677,
+    "lon": -79.3850724
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "222",
+    "addr:street": "Bremner Boulevard",
+    "amenity": "convention_centre",
+    "building": "yes",
+    "building:levels": "3",
+    "description": "$395 (EXPENSIVE!!!)",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Metro Toronto Convention Centre - South Building",
+    "name:ko": "메트로 토론토 컨벤션 센터 - 남쪽 빌딩",
+    "operator": "Metro Toronto Convention Centre",
+    "wikipedia": "en:Metro Toronto Convention Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 34529401,
+  "center": {
+    "lat": 43.6375855,
+    "lon": -79.3951608
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "500",
+    "addr:province": "Ontario",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "12",
+    "name": "5QQ",
+    "roof:shape": "flat",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 34529456,
+  "center": {
+    "lat": 43.6367305,
+    "lon": -79.3978214
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "11",
+    "name": "Queens Harbour West"
+  }
+},
+{
+  "type": "way",
+  "id": 34529457,
+  "center": {
+    "lat": 43.6369055,
+    "lon": -79.3973142
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "11",
+    "name": "Queens Harbour East"
+  }
+},
+{
+  "type": "way",
+  "id": 34545829,
+  "center": {
+    "lat": 43.6548014,
+    "lon": -79.3823043
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "525",
+    "addr:street": "Bay Street",
+    "brand": "Marriott",
+    "brand:wikidata": "Q3918608",
+    "brand:wikipedia": "en:Marriott Hotels & Resorts",
+    "building": "hotel",
+    "building:levels": "18",
+    "name": "Marriott",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/en-us/hotels/yyzec-marriott-downtown-at-cf-toronto-eaton-centre/overview/"
+  }
+},
+{
+  "type": "way",
+  "id": 34551654,
+  "center": {
+    "lat": 43.6528476,
+    "lon": -79.3788277
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "2",
+    "addr:street": "Queen Street East",
+    "building": "office",
+    "building:levels": "20",
+    "name": "Manulife Financial"
+  }
+},
+{
+  "type": "way",
+  "id": 34573775,
+  "center": {
+    "lat": 43.6423592,
+    "lon": -79.3744515
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:postcode": "M5E 1E5",
+    "addr:street": "Yonge Street",
+    "alt_name": "Toronto Star Building",
+    "building": "office",
+    "building:colour": "grey",
+    "building:levels": "25",
+    "height": "100",
+    "layer": "1",
+    "name": "One Yonge Street",
+    "old_name": "Toronto Star Building",
+    "wikidata": "Q7093438",
+    "wikipedia": "en:One Yonge Street"
+  }
+},
+{
+  "type": "way",
+  "id": 34587440,
+  "center": {
+    "lat": 43.6517736,
+    "lon": -79.3810970
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "32",
+    "height": "144",
+    "name": "Simpson Tower",
+    "source": "bing",
+    "wikidata": "Q153625",
+    "wikipedia": "en:Simpson Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 34587522,
+  "center": {
+    "lat": 43.6514796,
+    "lon": -79.3923193
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "50",
+    "addr:street": "Stephanie Street",
+    "building": "apartments",
+    "building:levels": "24",
+    "building:use": "residential",
+    "name": "Gallery Towers",
+    "operator": "Bernada Properties",
+    "phone": "+1-416-977-1154",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 34587720,
+  "center": {
+    "lat": 43.6510500,
+    "lon": -79.3884887
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "12",
+    "name": "Pullan Place",
+    "note": "Mackenzie Investments",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 34614474,
+  "center": {
+    "lat": 43.6470592,
+    "lon": -79.3952125
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "119",
+    "addr:postcode": "M5V 2L1",
+    "addr:province": "Ontario",
+    "addr:street": "Spadina Avenue",
+    "building": "commercial",
+    "building:colour": "brown",
+    "building:levels": "12",
+    "building:material": "brick",
+    "height": "48",
+    "name": "Balfour Building",
+    "roof:colour": "grey",
+    "wikidata": "Q19873005",
+    "wikipedia:en": "Balfour Building"
+  }
+},
+{
+  "type": "way",
+  "id": 34614747,
+  "center": {
+    "lat": 43.6372364,
+    "lon": -79.3963347
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "550",
+    "addr:province": "Ontario",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "12",
+    "name": "55Q",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 34614787,
+  "center": {
+    "lat": 43.6377929,
+    "lon": -79.3935077
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "480",
+    "addr:province": "Ontario",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "12",
+    "fixme": "more shops",
+    "name": "King's Landing",
+    "roof:shape": "flat",
+    "source": "bing",
+    "wikidata": "Q1287193"
+  }
+},
+{
+  "type": "way",
+  "id": 34615186,
+  "center": {
+    "lat": 43.6416279,
+    "lon": -79.3778930
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "20",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "#D9C7BB",
+    "building:levels": "24",
+    "building:material": "stone",
+    "name": "Waterpark Place North",
+    "operator": "Oxford",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper"
+  }
+},
+{
+  "type": "way",
+  "id": 34615187,
+  "center": {
+    "lat": 43.6412223,
+    "lon": -79.3775500
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "10",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "#D9C7BB",
+    "building:levels": "18",
+    "building:material": "stone",
+    "name": "Waterpark Place South",
+    "operator": "Oxford",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 34615193,
+  "center": {
+    "lat": 43.6388483,
+    "lon": -79.3806148
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "8",
+    "name": "Queen's Quay Terminal",
+    "source": "Bing",
+    "wikidata": "Q7270085",
+    "wikipedia": "en:Queen's Quay Terminal"
+  }
+},
+{
+  "type": "way",
+  "id": 34720688,
+  "center": {
+    "lat": 43.6435823,
+    "lon": -79.3665508
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "8",
+    "name": "Corus Quay",
+    "wikidata": "Q5173418",
+    "wikipedia": "en:Corus Quay"
+  }
+},
+{
+  "type": "way",
+  "id": 34769928,
+  "center": {
+    "lat": 43.6425474,
+    "lon": -79.3772162
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "33",
+    "addr:street": "Bay Street",
+    "building": "yes",
+    "building:colour": "#218359",
+    "building:levels": "51",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "name": "33 Bay Street",
+    "roof:colour": "#bdbdbd",
+    "roof:material": "tar_paper",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 34769930,
+  "center": {
+    "lat": 43.6428672,
+    "lon": -79.3762023
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Pinnacle B",
+    "addr:housenumber": "12",
+    "addr:postcode": "M5E 1Z9",
+    "addr:street": "Yonge Street",
+    "building": "apartments",
+    "building:colour": "#218359",
+    "building:levels": "29",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "height": "92",
+    "layer": "1",
+    "name": "Pinnacle B",
+    "roof:colour": "#bdbdbd",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 34769931,
+  "center": {
+    "lat": 43.6430384,
+    "lon": -79.3769717
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "18",
+    "addr:street": "Harbour Street",
+    "building": "apartments",
+    "building:colour": "#218359",
+    "building:levels": "53",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "height": "157.4",
+    "name": "Success Tower",
+    "roof:colour": "#bdbdbd",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 34769933,
+  "center": {
+    "lat": 43.6434325,
+    "lon": -79.3760995
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Pinnacle A",
+    "addr:housenumber": "16",
+    "addr:postcode": "M5E 2A1",
+    "addr:street": "Yonge Street",
+    "building": "yes",
+    "building:colour": "#218359",
+    "building:levels": "40",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "layer": "1",
+    "name": "Pinnacle A",
+    "roof:colour": "#bdbdbd",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 35024029,
+  "center": {
+    "lat": 43.6535317,
+    "lon": -79.3883609
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "400",
+    "addr:street": "University Avenue",
+    "building": "yes",
+    "building:levels": "24",
+    "name": "Tata Consultancy Services",
+    "old_name": "Zurich Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 35154280,
+  "center": {
+    "lat": 43.6506270,
+    "lon": -79.3722513
+  },
+  "tags": {
+    "addr:housenumber": "142-144",
+    "building": "retail",
+    "building:levels": "3",
+    "name": "Former Canadian Imperial Bank of Commerce"
+  }
+},
+{
+  "type": "way",
+  "id": 35155100,
+  "center": {
+    "lat": 43.6556673,
+    "lon": -79.3735933
+  },
+  "tags": {
+    "addr:housenumber": "203",
+    "addr:street": "Jarvis Street",
+    "building": "hotel",
+    "building:levels": "15",
+    "contact:facebook": "toorhoteltoronto",
+    "contact:instagram": "toor_hotel",
+    "email": "guest@toorhotel.com",
+    "fee": "yes",
+    "internet_access": "wlan",
+    "name": "TOOR Hotel - JDV by Hyatt",
+    "phone": "+1 416 674 8855",
+    "tourism": "hotel",
+    "website": "https://toorhotel.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 35155101,
+  "center": {
+    "lat": 43.6559018,
+    "lon": -79.3744344
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "178",
+    "addr:street": "Jarvis Street",
+    "building": "yes",
+    "building:levels": "11",
+    "name": "Hazelburn Co-Op"
+  }
+},
+{
+  "type": "way",
+  "id": 35159806,
+  "center": {
+    "lat": 43.6562058,
+    "lon": -79.3773587
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "252",
+    "addr:postcode": "M5B 1Z2",
+    "addr:province": "ON",
+    "addr:street": "Church Street",
+    "architect": "CentreCourt",
+    "building": "apartments",
+    "building:levels": "52",
+    "check_date": "2025-06-06",
+    "fee": "yes",
+    "name": "252 Church",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 35893795,
+  "center": {
+    "lat": 43.6385539,
+    "lon": -79.3858929
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "249",
+    "addr:postcode": "M5J2N5",
+    "addr:province": "ON",
+    "addr:street": "Queens Quay West",
+    "air_conditioning": "yes",
+    "brand": "Radisson Blu",
+    "brand:wikidata": "Q7281341",
+    "brand:wikipedia": "en:Radisson Hotels",
+    "building": "yes",
+    "building:levels": "9",
+    "check_date": "2025-07-21",
+    "email": "RHI_TORO@radisson.com",
+    "fax": "+1-416-203-3100",
+    "name": "Radisson Blu Hotel Toronto - Harbour Front",
+    "phone": "+1-416-203-3333",
+    "tourism": "hotel",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-toronto-harbourfront-admiral"
+  }
+},
+{
+  "type": "way",
+  "id": 35980705,
+  "center": {
+    "lat": 43.6386925,
+    "lon": -79.3891372
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "350",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "21",
+    "name": "Maple Leaf Quay",
+    "website": "mapleleafquay.net"
+  }
+},
+{
+  "type": "way",
+  "id": 38745446,
+  "center": {
+    "lat": 43.6560603,
+    "lon": -79.3846734
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "610",
+    "addr:postcode": "M5G 1M6",
+    "addr:street": "Bay Street",
+    "building": "parking",
+    "building:levels": "2",
+    "building:material": "stone",
+    "building:platforms": "7",
+    "disused": "yes",
+    "name": "Toronto Coach Terminal (disused)",
+    "note": "Lease on bus terminal buildings ended July 7, 2021. Last service was July 4. Services that were still running moved to Union Station Bus Terminal.",
+    "wikidata": "Q2812149",
+    "wikipedia": "en:Toronto Coach Terminal"
+  }
+},
+{
+  "type": "way",
+  "id": 40542427,
+  "center": {
+    "lat": 43.6384633,
+    "lon": -79.3903416
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "390",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "21",
+    "name": "Maple Leaf Quay",
+    "website": "mapleleafquay.net"
+  }
+},
+{
+  "type": "way",
+  "id": 41363027,
+  "center": {
+    "lat": 43.6410078,
+    "lon": -79.3944139
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "25",
+    "addr:street": "Telegram Mews",
+    "building": "apartments",
+    "building:levels": "47",
+    "name": "Montage",
+    "source": "approximate"
+  }
+},
+{
+  "type": "way",
+  "id": 41789267,
+  "center": {
+    "lat": 43.6416309,
+    "lon": -79.4002157
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "560",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "13",
+    "name": "Reve Condo",
+    "operator": "Tridel",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 41949957,
+  "center": {
+    "lat": 43.6515636,
+    "lon": -79.3822699
+  },
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:street": "Queen Street West",
+    "building": "office",
+    "building:levels": "24",
+    "height": "95",
+    "name": "Thomson Building",
+    "opendata:type": "115001"
+  }
+},
+{
+  "type": "way",
+  "id": 41949958,
+  "center": {
+    "lat": 43.6513398,
+    "lon": -79.3817763
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "390",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:levels": "31",
+    "height": "120",
+    "name": "Munich Re Centre",
+    "opendata:type": "115001",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 41949959,
+  "center": {
+    "lat": 43.6516291,
+    "lon": -79.3818723
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "33",
+    "name": "390 Bay"
+  }
+},
+{
+  "type": "way",
+  "id": 41949966,
+  "center": {
+    "lat": 43.6512377,
+    "lon": -79.3821488
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "80",
+    "addr:street": "Richmond Street West",
+    "building": "office",
+    "building:levels": "20",
+    "height": "77.7",
+    "name": "The Victory Building",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 42333323,
+  "center": {
+    "lat": 43.6420772,
+    "lon": -79.3784700
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "60",
+    "addr:street": "Harbour Street",
+    "building": "office",
+    "building:colour": "#FBD7B3",
+    "building:levels": "6",
+    "building:material": "stone",
+    "name": "Toronto Port Authority",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "source": "yahoo;survey"
+  }
+},
+{
+  "type": "way",
+  "id": 42334918,
+  "center": {
+    "lat": 43.6466648,
+    "lon": -79.3760315
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:postcode": "M5E 1B2",
+    "addr:province": "ON",
+    "addr:street": "Front Street East",
+    "amenity": "theatre",
+    "building": "yes",
+    "building:levels": "9",
+    "check_date": "2025-06-06",
+    "historic": "building",
+    "name": "Meridian Hall",
+    "note": "Designated under Part IV - Ontario Heritage Act",
+    "old_name": "Hummingbird Centre;O'Keefe Centre;Sony Centre",
+    "opendata:type": "107010",
+    "phone": "+1-416-368-6161",
+    "website": "https://tolive.com/Meridian-Hall",
+    "wheelchair": "yes",
+    "wikidata": "Q2302468",
+    "wikipedia": "en:Meridian Hall (Toronto, Ontario)"
+  }
+},
+{
+  "type": "way",
+  "id": 43054561,
+  "center": {
+    "lat": 43.6487708,
+    "lon": -79.3781782
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:street": "King Street West",
+    "building": "apartments",
+    "building:levels": "51",
+    "name": "1 King West",
+    "wikidata": "Q2024006",
+    "wikipedia": "en:One King Street West"
+  }
+},
+{
+  "type": "way",
+  "id": 43417400,
+  "center": {
+    "lat": 43.6485895,
+    "lon": -79.3790268
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:district": "Financial District",
+    "addr:housename": "Commerce Court North",
+    "addr:housenumber": "25",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "#EEDFCC",
+    "building:material": "stone",
+    "height": "32",
+    "name": "Commerce Court North",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "source": "OpenAddress.io",
+    "wikidata": "Q16507527",
+    "wikipedia": "fr:Commerce Court North"
+  }
+},
+{
+  "type": "way",
+  "id": 43417401,
+  "center": {
+    "lat": 43.6491442,
+    "lon": -79.3800092
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:district": "Financial District",
+    "addr:housenumber": "44",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "#EEDFCC",
+    "building:levels": "6",
+    "building:material": "stone",
+    "built_date": "1949",
+    "height": "25.6",
+    "name": "Bank of Nova Scotia",
+    "source": "OpenAddress.io",
+    "wikidata": "Q68618992"
+  }
+},
+{
+  "type": "way",
+  "id": 43417475,
+  "center": {
+    "lat": 43.6491010,
+    "lon": -79.3828261
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "105",
+    "addr:street": "Adelaide Street West",
+    "building": "office",
+    "building:levels": "12",
+    "name": "Northbridge Place",
+    "opendata:type": "115001"
+  }
+},
+{
+  "type": "way",
+  "id": 43804408,
+  "center": {
+    "lat": 43.6442944,
+    "lon": -79.3697679
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "10",
+    "addr:street": "Lower Jarvis Street",
+    "brand": "Loblaws",
+    "brand:wikidata": "Q3257626",
+    "brand:wikipedia": "en:Loblaws",
+    "building": "retail",
+    "building:levels": "2",
+    "check_date": "2025-02-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Loblaws",
+    "opening_hours": "07:00-22:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 43808577,
+  "center": {
+    "lat": 43.6513090,
+    "lon": -79.3702504
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:postcode": "M5A 3W8",
+    "addr:street": "King Street East",
+    "attribution": "Natural Resources Canada",
+    "building": "school",
+    "building:colour": "red",
+    "building:levels": "8",
+    "building:material": "brick",
+    "canvec:CODE": "2010422",
+    "canvec:UUID": "a8197cce61d84f44af16f3da3b6c815b",
+    "name": "George Brown College St. James Campus",
+    "name:ko": "엄마학교(조지 브라운 컬리지)",
+    "operator": "George Brown College",
+    "roof:colour": "lightgrey",
+    "source": "CanVec_Import_2009",
+    "website": "https://www.georgebrown.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 43808581,
+  "center": {
+    "lat": 43.6549915,
+    "lon": -79.3770928
+  },
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:postcode": "M5B 1X5",
+    "addr:street": "Bond Street",
+    "amenity": "place_of_worship",
+    "basilica": "minor",
+    "building": "cathedral",
+    "building:colour": "#FFFACD",
+    "building:levels:underground": "1",
+    "building:material": "brick",
+    "denomination": "catholic",
+    "diocese": "Toronto",
+    "email": "stmichaelscathedral@archtoronto.org",
+    "height": "27.8",
+    "min_height": "0",
+    "name": "Saint Michael's Cathedral Basilica",
+    "phone": "+1 416-364-0234",
+    "religion": "christian",
+    "roof:colour": "lightslategray",
+    "roof:height": "16.38",
+    "roof:material": "slate",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "website": "https://stmichaelscathedral.archtoronto.org/",
+    "wheelchair": "yes",
+    "wikidata": "Q2942399",
+    "wikipedia": "en:St. Michael's Cathedral (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 43810877,
+  "center": {
+    "lat": 43.6520076,
+    "lon": -79.3913857
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "23",
+    "addr:street": "Grange Road",
+    "amenity": "community_centre",
+    "attribution": "Natural Resources Canada",
+    "building": "yes",
+    "building:levels": "2",
+    "canvec:CODE": "2010082",
+    "canvec:UUID": "e8384c66a8ea4e619e26680a45cff2e5",
+    "name": "The University Settlement Recreation Centre",
+    "source": "CanVec_Import_2009",
+    "website": "https://www.universitysettlement.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 44076451,
+  "center": {
+    "lat": 43.6453404,
+    "lon": -79.3870873
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "181",
+    "addr:street": "Wellington Street West",
+    "brand": "The Ritz-Carlton",
+    "brand:wikidata": "Q782200",
+    "brand:wikipedia": "en:The Ritz-Carlton Hotel Company",
+    "building": "hotel",
+    "building:colour": "#ADD8E6",
+    "building:levels": "52",
+    "building:material": "glass",
+    "check_date": "2025-07-11",
+    "height": "210",
+    "name": "The Ritz-Carlton Hotel",
+    "note": "Condos and hotel",
+    "roof:colour": "#ADD8E6",
+    "roof:material": "glass",
+    "tourism": "hotel",
+    "wikidata": "Q1143174",
+    "wikipedia": "en:Ritz-Carlton Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 44076452,
+  "center": {
+    "lat": 43.6458106,
+    "lon": -79.3831926
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "19",
+    "height": "66",
+    "name": "1 University Avenue",
+    "source": "Bing;https://www.oxfordproperties.com/legacy/en/stkplan.asp?buID=54090;https://www.emporis.com/buildings/132848/1-university-avenue-toronto-canada"
+  }
+},
+{
+  "type": "way",
+  "id": 44076453,
+  "center": {
+    "lat": 43.6455335,
+    "lon": -79.3861480
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "155",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:levels": "42",
+    "building:material": "glass",
+    "name": "RBC Centre",
+    "note": "Building says \"RBC Dexia\"",
+    "wikidata": "Q1224878",
+    "wikipedia": "en:RBC Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 47655545,
+  "center": {
+    "lat": 43.6543675,
+    "lon": -79.3887063
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "20",
+    "name": "Air Miles Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 55763690,
+  "center": {
+    "lat": 43.6581147,
+    "lon": -79.3855283
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "77",
+    "addr:province": "ON",
+    "addr:street": "Gerrard Street West",
+    "building": "yes",
+    "building:levels": "32",
+    "name": "LuCliff Place",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 58868549,
+  "center": {
+    "lat": 43.6579599,
+    "lon": -79.3983712
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "239",
+    "addr:postcode": "M5T 1R5",
+    "addr:street": "College Street",
+    "amenity": "library",
+    "building": "yes",
+    "building:colour": "beige",
+    "building:levels": "4",
+    "building:material": "brick",
+    "check_date": "2025-01-30",
+    "contact:instagram": "tpllilliansmith",
+    "contact:twitter": "TPLLillianSmith",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Toronto Public Library - Lillian H. Smith",
+    "note": "Sunday only open September to June",
+    "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+    "operator": "Toronto Public Library",
+    "operator:short": "TPL",
+    "operator:type": "public",
+    "operator:wikidata": "Q2901516",
+    "operator:wikipedia": "en:Toronto Public Library",
+    "phone": "+1-416-393-7746",
+    "website": "https://tpl.ca/locations/LS/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 59259503,
+  "center": {
+    "lat": 43.6484978,
+    "lon": -79.3622336
+  },
+  "tags": {
+    "building": "terrace",
+    "building:levels": "3",
+    "building:min_level": "0",
+    "name": "Caroline Co-Op",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 59259525,
+  "center": {
+    "lat": 43.6492156,
+    "lon": -79.3638492
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "125",
+    "addr:street": "Scadding Avenue",
+    "building": "apartments",
+    "building:levels": "10",
+    "name": "Windmill Line Housing Co-Op",
+    "note": "townhouses at bottom street level with apts on top"
+  }
+},
+{
+  "type": "way",
+  "id": 59259573,
+  "center": {
+    "lat": 43.6465980,
+    "lon": -79.3742991
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "45",
+    "addr:street": "The Esplanade",
+    "amenity": "social_facility",
+    "brand": "Novotel",
+    "brand:wikidata": "Q420545",
+    "brand:wikipedia": "en:Novotel",
+    "building": "hotel",
+    "building:levels": "8",
+    "name": "Novotel Toronto Centre",
+    "opendata:type": "115001",
+    "social_facility": "shelter",
+    "social_facility:for": "homeless",
+    "source": "yahoo",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 59432478,
+  "center": {
+    "lat": 43.6437109,
+    "lon": -79.3917582
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "24",
+    "name": "Element",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 60304156,
+  "center": {
+    "lat": 43.6558185,
+    "lon": -79.3880010
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "505",
+    "addr:province": "Ontario",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "20",
+    "layer": "1",
+    "name": "505 University",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 60304652,
+  "center": {
+    "lat": 43.6564063,
+    "lon": -79.3860284
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "17",
+    "name": "YWCA Laughlin Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 61014008,
+  "center": {
+    "lat": 43.6576809,
+    "lon": -79.3733498
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "212",
+    "addr:street": "Dundas Street East",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "brick",
+    "disused:amenity": "stripclub",
+    "name": "Filmore's Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 61014077,
+  "center": {
+    "lat": 43.6577291,
+    "lon": -79.3765355
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "11",
+    "name": "The Merchandise Building",
+    "roof:levels": "0",
+    "source": "Bing",
+    "wikidata": "Q6818343",
+    "wikipedia:en": "Merchandise Building"
+  }
+},
+{
+  "type": "way",
+  "id": 61014137,
+  "center": {
+    "lat": 43.6559949,
+    "lon": -79.3784787
+  },
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:street": "Dundas Street East",
+    "amenity": "social_facility",
+    "building": "yes",
+    "building:levels": "19",
+    "name": "Bond Place Hotel homeless shelter",
+    "social_facility": "shelter",
+    "social_facility:for": "homeless",
+    "source": "yahoo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 61014139,
+  "center": {
+    "lat": 43.6565718,
+    "lon": -79.3778021
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "16",
+    "building:material": "brick",
+    "name": "John Frank Place"
+  }
+},
+{
+  "type": "way",
+  "id": 61240443,
+  "center": {
+    "lat": 43.6484889,
+    "lon": -79.3758647
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "26",
+    "addr:street": "Wellington Street East",
+    "building": "yes",
+    "building:levels": "12",
+    "name": "Wellington Square",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61428501,
+  "center": {
+    "lat": 43.6458287,
+    "lon": -79.3946034
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "438",
+    "addr:street": "King Street West",
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "21",
+    "building:material": "brick",
+    "name": "The Hudson",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61428505,
+  "center": {
+    "lat": 43.6495046,
+    "lon": -79.3873218
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "17",
+    "name": "University Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 61429668,
+  "center": {
+    "lat": 43.6430754,
+    "lon": -79.3829712
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Southcore Financial Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 61429672,
+  "center": {
+    "lat": 43.6455337,
+    "lon": -79.3896866
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "20",
+    "name": "The Rosemont Theatre District"
+  }
+},
+{
+  "type": "way",
+  "id": 61429677,
+  "center": {
+    "lat": 43.6464499,
+    "lon": -79.3918121
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "370",
+    "addr:postcode": "M5V 1J9",
+    "addr:province": "ON",
+    "addr:street": "King Street West",
+    "brand": "Hyatt Regency",
+    "brand:wikidata": "Q115794868",
+    "brand:wikipedia": "en:Hyatt",
+    "building": "hotel",
+    "building:colour": "white",
+    "building:levels": "20",
+    "check_date": "2026-08-20",
+    "name": "Hyatt Regency Toronto",
+    "old_name": "Holiday Inn",
+    "operator": "Hyatt",
+    "phone": "+1-416-343-1234",
+    "tourism": "hotel",
+    "website": "https://toronto.regency.hyatt.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 61429973,
+  "center": {
+    "lat": 43.6470595,
+    "lon": -79.3892481
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Princess of Wales Theatre",
+    "addr:housenumber": "300",
+    "addr:street": "King Street West",
+    "amenity": "theatre",
+    "building": "yes",
+    "building:levels": "4",
+    "check_date": "2026-01-10",
+    "name": "Princess of Wales Theatre",
+    "operator": "Mirvish",
+    "phone": "+1-416-872-1212",
+    "website": "https://www.mirvish.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q7244906",
+    "wikipedia": "en:Princess of Wales Theatre"
+  }
+},
+{
+  "type": "way",
+  "id": 61429977,
+  "center": {
+    "lat": 43.6469405,
+    "lon": -79.3872430
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "layer": "1",
+    "name": "To Metro Centre concourse"
+  }
+},
+{
+  "type": "way",
+  "id": 61429979,
+  "center": {
+    "lat": 43.6473695,
+    "lon": -79.3850664
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "12",
+    "name": "North Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 61430204,
+  "center": {
+    "lat": 43.6472833,
+    "lon": -79.3943833
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "366",
+    "addr:street": "Adelaide Street West",
+    "building": "commercial",
+    "building:levels": "7",
+    "building:material": "brick",
+    "name": "The Capitol Building"
+  }
+},
+{
+  "type": "way",
+  "id": 61430414,
+  "center": {
+    "lat": 43.6468601,
+    "lon": -79.3834394
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "70",
+    "addr:postcode": "M5J 1S9",
+    "addr:street": "York Street",
+    "building": "office",
+    "building:levels": "17",
+    "name": "Former HSBC Building"
+  }
+},
+{
+  "type": "way",
+  "id": 61511326,
+  "center": {
+    "lat": 43.6460576,
+    "lon": -79.3866834
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "layer": "1",
+    "name": "To Metro Centre concourse",
+    "note": "elevator and stairs"
+  }
+},
+{
+  "type": "way",
+  "id": 61511473,
+  "center": {
+    "lat": 43.6457968,
+    "lon": -79.3909687
+  },
+  "tags": {
+    "building": "hotel",
+    "building:colour": "red",
+    "building:levels": "11",
+    "building:material": "brick",
+    "name": "Hotel Le Germain",
+    "tourism": "hotel",
+    "wikidata": "Q111231537"
+  }
+},
+{
+  "type": "way",
+  "id": 61698408,
+  "center": {
+    "lat": 43.6433727,
+    "lon": -79.4001100
+  },
+  "tags": {
+    "addr:housenumber": "50",
+    "addr:street": "Portland Street",
+    "building": "apartments",
+    "building:levels": "13",
+    "name": "fifty on the park"
+  }
+},
+{
+  "type": "way",
+  "id": 61698464,
+  "center": {
+    "lat": 43.6459127,
+    "lon": -79.3965715
+  },
+  "tags": {
+    "addr:housenumber": "23",
+    "addr:street": "Brant Street",
+    "building": "apartments",
+    "building:levels": "11",
+    "name": "Quad Lofts East",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 61698675,
+  "center": {
+    "lat": 43.6492374,
+    "lon": -79.3912765
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "10",
+    "name": "NFB"
+  }
+},
+{
+  "type": "way",
+  "id": 61698676,
+  "center": {
+    "lat": 43.6482453,
+    "lon": -79.3951461
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "14",
+    "name": "District Lofts"
+  }
+},
+{
+  "type": "way",
+  "id": 61698677,
+  "center": {
+    "lat": 43.6509212,
+    "lon": -79.3894156
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "20",
+    "addr:street": "St. Patrick Street",
+    "building": "apartments",
+    "building:colour": "brown",
+    "building:levels": "14",
+    "name": "Grange Tower",
+    "roof:shape": "flat",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61698685,
+  "center": {
+    "lat": 43.6471877,
+    "lon": -79.3923788
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "#daa520",
+    "building:levels": "10",
+    "building:material": "brick",
+    "name": "The Commodore"
+  }
+},
+{
+  "type": "way",
+  "id": 61698773,
+  "center": {
+    "lat": 43.6488351,
+    "lon": -79.3879834
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "16",
+    "name": "Boutique Condo West",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 61698777,
+  "center": {
+    "lat": 43.6493345,
+    "lon": -79.3887698
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "New Textile Building",
+    "addr:housenumber": "205",
+    "addr:street": "Richmond Street West",
+    "alt_name": "Graduate Studies",
+    "building": "university",
+    "building:levels": "7",
+    "name": "205 Richmond Street West",
+    "note": "ref=7: All rooms in this building have 4-digitroom numbers starting with 7",
+    "operator": "OCAD University",
+    "ref": "7",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 61698779,
+  "center": {
+    "lat": 43.6498199,
+    "lon": -79.3886069
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "230",
+    "addr:street": "Richmond Street West",
+    "building": "yes",
+    "building:levels": "10",
+    "name": "230 Richmond West",
+    "operator": "OCAD University"
+  }
+},
+{
+  "type": "way",
+  "id": 61698842,
+  "center": {
+    "lat": 43.6475993,
+    "lon": -79.3925589
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "40",
+    "name": "Peter St. Condos"
+  }
+},
+{
+  "type": "way",
+  "id": 61698844,
+  "center": {
+    "lat": 43.6465927,
+    "lon": -79.3935405
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "19",
+    "addr:postcode": "M5V 2H5",
+    "addr:street": "Charlotte Street",
+    "building": "office",
+    "building:colour": "red",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "G Adventures"
+  }
+},
+{
+  "type": "way",
+  "id": 61698945,
+  "center": {
+    "lat": 43.6511432,
+    "lon": -79.3766481
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "17",
+    "name": "State Street Financial Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 61759776,
+  "center": {
+    "lat": 43.6554489,
+    "lon": -79.3891627
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "522",
+    "addr:street": "University Avenue",
+    "amenity": "university",
+    "building": "yes",
+    "building:levels": "10",
+    "check_date": "2025-02-01",
+    "name": "Rehabilitation Sciences Building",
+    "note": "University of Toronto, Faculty of Medicine",
+    "operator": "University of Toronto",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61759777,
+  "center": {
+    "lat": 43.6562537,
+    "lon": -79.3881873
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "14",
+    "name": "AT&T Canada",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61760382,
+  "center": {
+    "lat": 43.6559267,
+    "lon": -79.3893478
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "522",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "15",
+    "height": "50",
+    "name": "Industrial Alliance",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61760417,
+  "center": {
+    "lat": 43.6539993,
+    "lon": -79.3871899
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "393",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "22",
+    "name": "University Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 61760418,
+  "center": {
+    "lat": 43.6557683,
+    "lon": -79.3902600
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "16",
+    "name": "One Park Lane C",
+    "source": "resident"
+  }
+},
+{
+  "type": "way",
+  "id": 61760419,
+  "center": {
+    "lat": 43.6559537,
+    "lon": -79.3905767
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "14",
+    "name": "Hastings Co-op",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 61760423,
+  "center": {
+    "lat": 43.6551790,
+    "lon": -79.3902956
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "10",
+    "name": "One Park Lane B",
+    "source": "resident"
+  }
+},
+{
+  "type": "way",
+  "id": 61760424,
+  "center": {
+    "lat": 43.6554089,
+    "lon": -79.3898141
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "15",
+    "name": "One Park Lane A",
+    "source": "resident"
+  }
+},
+{
+  "type": "way",
+  "id": 61760498,
+  "center": {
+    "lat": 43.6568454,
+    "lon": -79.3853263
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "77",
+    "addr:street": "Elm Street",
+    "architect": "Uno Prii",
+    "building": "apartments",
+    "building:levels": "17",
+    "name": "Alan Brown Building",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 62004061,
+  "center": {
+    "lat": 43.6544693,
+    "lon": -79.3791899
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:street": "Victoria Street",
+    "building": "apartments",
+    "building:levels": "45",
+    "name": "Pantages Tower",
+    "wikidata": "Q7131626",
+    "wikipedia:en": "Pantages Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 62004062,
+  "center": {
+    "lat": 43.6539659,
+    "lon": -79.3789814
+  },
+  "tags": {
+    "addr:housenumber": "178",
+    "addr:street": "Victoria Street",
+    "amenity": "theatre",
+    "building": "yes",
+    "building:colour": "#803539",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "Massey Hall",
+    "name:ko": "매시 홀",
+    "roof:colour": "grey",
+    "roof:levels": "1",
+    "roof:material": "tar_paper",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "source": "bing",
+    "wikidata": "Q1122776",
+    "wikipedia": "en:Massey Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 62004493,
+  "center": {
+    "lat": 43.6555337,
+    "lon": -79.3772024
+  },
+  "tags": {
+    "addr:housenumber": "200",
+    "addr:street": "Church Street",
+    "alt_name": "Saint Michael's Palace",
+    "building": "semidetached_house",
+    "building:levels": "3",
+    "name": "St. Michael's Cathedral Rectory",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 62057334,
+  "center": {
+    "lat": 43.6509540,
+    "lon": -79.3815164
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "372",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "beige",
+    "building:levels": "21",
+    "building:material": "brick",
+    "name": "Sterling Tower",
+    "roof:colour": "grey",
+    "wikidata": "Q7611475"
+  }
+},
+{
+  "type": "way",
+  "id": 62057466,
+  "center": {
+    "lat": 43.6516553,
+    "lon": -79.3778975
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "22",
+    "name": "Cambridge Suites Hotel",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 62057653,
+  "center": {
+    "lat": 43.6561281,
+    "lon": -79.3914733
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "200",
+    "addr:street": "Elm Street",
+    "building": "apartments",
+    "building:colour": "white",
+    "building:levels": "13",
+    "name": "Elm Place East",
+    "operator": "Cherishome Living"
+  }
+},
+{
+  "type": "way",
+  "id": 62057772,
+  "center": {
+    "lat": 43.6556485,
+    "lon": -79.3913637
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "14",
+    "check_date": "2026-06-07",
+    "name": "The Michener Institute",
+    "office": "educational_institution",
+    "wikidata": "Q7751248",
+    "wikipedia": "en:The Michener Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 62058551,
+  "center": {
+    "lat": 43.6512299,
+    "lon": -79.3757897
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "60",
+    "addr:street": "Adelaide Street East",
+    "building": "yes",
+    "building:levels": "14",
+    "name": "60 Adelaide Street",
+    "note": "Verizon"
+  }
+},
+{
+  "type": "way",
+  "id": 62058554,
+  "center": {
+    "lat": 43.6510237,
+    "lon": -79.3743068
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "name": "Anglican Diocese Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 62058557,
+  "center": {
+    "lat": 43.6503326,
+    "lon": -79.3759235
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "11",
+    "name": "15 Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 62058559,
+  "center": {
+    "lat": 43.6491889,
+    "lon": -79.3760625
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "37",
+    "addr:postcode": "M5C 1E9",
+    "addr:street": "King Street East",
+    "alt_name": "King Eddy",
+    "architect": "Henry Ives Cobb;E.J. Lennox",
+    "building": "hotel",
+    "building:colour": "beige",
+    "building:levels": "18",
+    "building:material": "brick",
+    "historic": "building",
+    "name": "The Omni King Edward Hotel",
+    "opendata:type": "107006",
+    "operator": "Omni Hotels & Resorts",
+    "phone": "+1-416-865-9700",
+    "source": "survey",
+    "tourism": "hotel",
+    "website": "https://www.omnihotels.com/hotels/toronto-king-edward",
+    "wheelchair": "limited",
+    "wikidata": "Q6411469",
+    "wikipedia": "en:King Edward Hotel (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 62058560,
+  "center": {
+    "lat": 43.6514532,
+    "lon": -79.3753149
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "45",
+    "building:material": "glass",
+    "name": "Spire",
+    "wikidata": "Q1471340",
+    "wikipedia:en": "SP!RE"
+  }
+},
+{
+  "type": "way",
+  "id": 62058561,
+  "center": {
+    "lat": 43.6501178,
+    "lon": -79.3749168
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "17",
+    "name": "King Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 62058562,
+  "center": {
+    "lat": 43.6500051,
+    "lon": -79.3772003
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Imperial Life Building",
+    "addr:housenumber": "20",
+    "addr:street": "Victoria Street",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "Imperial Life Building",
+    "wikidata": "Q123134264",
+    "wikipedia": "en:Restaurant 20 Victoria"
+  }
+},
+{
+  "type": "way",
+  "id": 62058567,
+  "center": {
+    "lat": 43.6503664,
+    "lon": -79.3767376
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "12",
+    "name": "20 Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 62058574,
+  "center": {
+    "lat": 43.6496181,
+    "lon": -79.3771306
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "18",
+    "addr:street": "King Street East",
+    "building": "office",
+    "building:levels": "17",
+    "name": "Continental Building"
+  }
+},
+{
+  "type": "way",
+  "id": 62058575,
+  "center": {
+    "lat": 43.6488808,
+    "lon": -79.3743596
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "30",
+    "addr:street": "Church Street",
+    "building": "apartments",
+    "building:levels": "9",
+    "name": "Gooderham Court",
+    "source": "yahoo",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 62058576,
+  "center": {
+    "lat": 43.6494570,
+    "lon": -79.3777264
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "2",
+    "addr:street": "King Street East",
+    "building": "office",
+    "building:colour": "beige",
+    "building:levels": "21",
+    "building:material": "stone",
+    "name": "Royal Bank Building",
+    "wikidata": "Q7373788",
+    "wikipedia:en": "Royal Bank Building (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 62058577,
+  "center": {
+    "lat": 43.6499663,
+    "lon": -79.3756619
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:street": "Toronto Street",
+    "building": "office",
+    "building:colour": "grey",
+    "building:levels": "15",
+    "name": "One Toronto Street"
+  }
+},
+{
+  "type": "way",
+  "id": 62058586,
+  "center": {
+    "lat": 43.6522330,
+    "lon": -79.3775963
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "14",
+    "name": "The Victorian"
+  }
+},
+{
+  "type": "way",
+  "id": 62058587,
+  "center": {
+    "lat": 43.6525145,
+    "lon": -79.3777333
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "13",
+    "name": "Queen Victoria Building"
+  }
+},
+{
+  "type": "way",
+  "id": 62202665,
+  "center": {
+    "lat": 43.6464388,
+    "lon": -79.3852946
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "180",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:colour": "white",
+    "building:levels": "12",
+    "building:material": "glass",
+    "name": "RBC Wellington Square"
+  }
+},
+{
+  "type": "way",
+  "id": 62255416,
+  "center": {
+    "lat": 43.6469729,
+    "lon": -79.3773001
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Brookfield Place",
+    "addr:housenumber": "30",
+    "addr:postcode": "M5E 1X8",
+    "addr:street": "Yonge Street",
+    "building": "yes",
+    "building:levels": "3",
+    "check_date": "2026-06-07",
+    "fee": "yes",
+    "hst_number": "R102875664",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "HHOF (Public)",
+    "name": "Hockey Hall of Fame",
+    "name:en": "Hockey Hall of Fame",
+    "name:fr": "Temple de la renommée du hockey",
+    "name:ko": "하키 명예의 전당",
+    "name:ru": "Зал хоккейной славы",
+    "opening_hours": "Mo-Su 10:00-17:00; Mar 14-21 10:00-18:00; Jun 26-Sep 07 09:00-17:00; Nov 09 off; Dec 24,25 off",
+    "outdoor_seating": "no",
+    "phone": "+1-416-360-7765",
+    "toilets": "yes",
+    "toilets:wheelchair": "yes",
+    "tourism": "museum",
+    "website": "https://www.hhof.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q1136687",
+    "wikipedia": "en:Hockey Hall of Fame"
+  }
+},
+{
+  "type": "way",
+  "id": 62255567,
+  "center": {
+    "lat": 43.6507433,
+    "lon": -79.3910699
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "171",
+    "addr:street": "John Street",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Quality Knitting Building"
+  }
+},
+{
+  "type": "way",
+  "id": 62256154,
+  "center": {
+    "lat": 43.6499759,
+    "lon": -79.3964244
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "195",
+    "addr:postcode": "M5T 2C5",
+    "addr:province": "Ontario",
+    "addr:street": "Spadina Avenue",
+    "building": "yes",
+    "building:colour": "beige",
+    "building:levels": "3",
+    "building:material": "brick",
+    "check_date": "2026-03-16",
+    "internet_access": "wlan",
+    "name": "Hotel Ocho",
+    "phone": "+1-416-593-0885",
+    "tourism": "hotel",
+    "website": "https://www.hotelocho.com/",
+    "wikidata": "Q111887314"
+  }
+},
+{
+  "type": "way",
+  "id": 62256268,
+  "center": {
+    "lat": 43.6506624,
+    "lon": -79.4002561
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "14",
+    "name": "Alexandra Park",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 80560946,
+  "center": {
+    "lat": 43.6540057,
+    "lon": -79.3885534
+  },
+  "tags": {
+    "addr:housenumber": "426",
+    "addr:street": "University Avenue",
+    "building": "apartments",
+    "building:levels": "42",
+    "name": "Royal Canadian Military Institute Condos",
+    "wikidata": "Q7373898",
+    "wikipedia": "en:Royal Canadian Military Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 85776345,
+  "center": {
+    "lat": 43.6518497,
+    "lon": -79.3759759
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "26",
+    "name": "The Indigo"
+  }
+},
+{
+  "type": "way",
+  "id": 88172341,
+  "center": {
+    "lat": 43.6547439,
+    "lon": -79.3783269
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "9",
+    "name": "Li Ka Shing Knowledge Institute",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 88172683,
+  "center": {
+    "lat": 43.6576326,
+    "lon": -79.3853736
+  },
+  "tags": {
+    "building": "industrial",
+    "building:levels": "4",
+    "height": "17",
+    "name": "Enwave"
+  }
+},
+{
+  "type": "way",
+  "id": 96144517,
+  "center": {
+    "lat": 43.6460473,
+    "lon": -79.3887639
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Metro Hall",
+    "addr:housenumber": "55",
+    "addr:street": "John Street",
+    "building": "office",
+    "building:levels": "4",
+    "height": "16",
+    "name": "Metro Hall",
+    "operator": "Oxford",
+    "source": "Bing",
+    "wikidata": "Q1777464",
+    "wikipedia": "en:Metro Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 96156270,
+  "center": {
+    "lat": 43.6413905,
+    "lon": -79.3914343
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "81",
+    "addr:street": "Navy Wharf Court",
+    "building": "yes",
+    "building:levels": "34",
+    "name": "Optima",
+    "source": "local_knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 102595579,
+  "center": {
+    "lat": 43.6450317,
+    "lon": -79.3958214
+  },
+  "tags": {
+    "addr:housenumber": "445-447",
+    "addr:street": "King Street West",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Krangle Building"
+  }
+},
+{
+  "type": "way",
+  "id": 102596800,
+  "center": {
+    "lat": 43.6473886,
+    "lon": -79.3938972
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "360",
+    "addr:street": "Adelaide Street West",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "The Weld Building",
+    "operator": "Allied Properties REIT"
+  }
+},
+{
+  "type": "way",
+  "id": 102596804,
+  "center": {
+    "lat": 43.6474908,
+    "lon": -79.3954113
+  },
+  "tags": {
+    "addr:housenumber": "129",
+    "addr:postcode": "M5V 2L3",
+    "addr:street": "Spadina Avenue",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "7",
+    "building:material": "brick",
+    "inscription": "Spadina Building 1919",
+    "name": "Spadina Building"
+  }
+},
+{
+  "type": "way",
+  "id": 103096652,
+  "center": {
+    "lat": 43.6562955,
+    "lon": -79.3962874
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "Toronto Labor Lyceum",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 103096656,
+  "center": {
+    "lat": 43.6565393,
+    "lon": -79.3960512
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "25",
+    "addr:postcode": "M5T 1N1",
+    "addr:province": "Ontario",
+    "addr:street": "Cecil Street",
+    "building": "office",
+    "building:colour": "brown",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "United Steelworkers Hall",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 104934501,
+  "center": {
+    "lat": 43.6534159,
+    "lon": -79.3792173
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "197",
+    "addr:street": "Yonge Street",
+    "building": "yes",
+    "building:levels": "60",
+    "height": "207",
+    "name": "Massey Tower",
+    "wikidata": "Q20006849"
+  }
+},
+{
+  "type": "way",
+  "id": 104934502,
+  "center": {
+    "lat": 43.6536604,
+    "lon": -79.3794142
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "209",
+    "addr:postcode": "M5B 1M4",
+    "addr:province": "Ontario",
+    "addr:street": "Yonge Street",
+    "building": "hotel",
+    "building:levels": "12",
+    "name": "Yonge Suites",
+    "note": "Extended Stay ApartHotel, Furnished short term apartments",
+    "smoking": "outside",
+    "source": "Bing;local knowledge;streetlevel imagery;survey"
+  }
+},
+{
+  "type": "way",
+  "id": 104934558,
+  "center": {
+    "lat": 43.6538290,
+    "lon": -79.3794821
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "13",
+    "name": "209 Yonge",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 104945735,
+  "center": {
+    "lat": 43.6445471,
+    "lon": -79.3951629
+  },
+  "tags": {
+    "addr:housenumber": "40-46",
+    "addr:street": "Spadina Avenue",
+    "building": "commercial",
+    "building:colour": "red",
+    "building:levels": "5",
+    "building:material": "brick",
+    "name": "Systems Building",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 104945749,
+  "center": {
+    "lat": 43.6439546,
+    "lon": -79.3969959
+  },
+  "tags": {
+    "addr:housenumber": "436",
+    "addr:street": "Wellington Street West",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "6",
+    "building:material": "brick",
+    "name": "Monarch Building",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106664776,
+  "center": {
+    "lat": 43.6434624,
+    "lon": -79.3936567
+  },
+  "tags": {
+    "building": "retail",
+    "building:colour": "red",
+    "building:levels": "5",
+    "building:material": "brick",
+    "name": "Steele Briggs Building"
+  }
+},
+{
+  "type": "way",
+  "id": 106664835,
+  "center": {
+    "lat": 43.6430368,
+    "lon": -79.3914430
+  },
+  "tags": {
+    "addr:housenumber": "361",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "32",
+    "name": "Matrix East",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106664838,
+  "center": {
+    "lat": 43.6428743,
+    "lon": -79.3920442
+  },
+  "tags": {
+    "addr:housenumber": "373",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "28",
+    "name": "Matrix West",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 110166031,
+  "center": {
+    "lat": 43.6481738,
+    "lon": -79.3807241
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "55",
+    "addr:street": "King Street West",
+    "alt_name": "TD Canada Trust",
+    "amenity": "bank",
+    "brand": "TD",
+    "brand:wikidata": "Q1080670",
+    "brand:wikipedia": "en:TD Canada Trust",
+    "building": "office",
+    "building:colour": "black",
+    "building:levels": "1",
+    "building:material": "glass",
+    "name": "TD",
+    "note": "This is the main branch of TD Canada Trust (this one building is a tall 1 story banking hall)",
+    "roof:colour": "black",
+    "roof:shape": "flat",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 111661581,
+  "center": {
+    "lat": 43.6476841,
+    "lon": -79.3790677
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "30",
+    "addr:street": "Wellington Street West",
+    "building": "office",
+    "building:levels": "5",
+    "name": "Commerce Court South",
+    "occupant": "Deloitte",
+    "source": "Bing",
+    "wikidata": "Q122733299"
+  }
+},
+{
+  "type": "way",
+  "id": 112652188,
+  "center": {
+    "lat": 43.6361685,
+    "lon": -79.3997100
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "553",
+    "addr:province": "Ontario",
+    "addr:street": "Lake Shore Boulevard West",
+    "amenity": "fuel",
+    "brand": "Esso",
+    "brand:wikidata": "Q867662",
+    "brand:wikipedia": "en:Esso",
+    "building": "roof",
+    "building:levels": "1",
+    "fuel:diesel": "yes",
+    "fuel:octane_87": "yes",
+    "fuel:octane_89": "yes",
+    "fuel:octane_91": "yes",
+    "name": "Esso",
+    "opening_hours": "24/7",
+    "phone": "+1-416-955-0099",
+    "self_service": "yes",
+    "source": "Bing",
+    "website": "http://www.esso.ca"
+  }
+},
+{
+  "type": "way",
+  "id": 114206168,
+  "center": {
+    "lat": 43.6476823,
+    "lon": -79.3864985
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "212",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "beige",
+    "building:levels": "6",
+    "building:material": "brick",
+    "name": "Cambridge House",
+    "operator": "Dream Office REIT",
+    "source": "Bing",
+    "wikidata": "Q20006949",
+    "wikipedia": "en:Union Building, Toronto"
+  }
+},
+{
+  "type": "way",
+  "id": 115626114,
+  "center": {
+    "lat": 43.6460887,
+    "lon": -79.3977438
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "10",
+    "building:material": "brick",
+    "name": "Adelaide Brant Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 115685710,
+  "center": {
+    "lat": 43.6403562,
+    "lon": -79.3964436
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "9",
+    "building:min_level": "3",
+    "height": "28",
+    "min_height": "6.2",
+    "name": "Parade",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 115685712,
+  "center": {
+    "lat": 43.6385013,
+    "lon": -79.3983109
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "75",
+    "addr:street": "Queens Wharf Road",
+    "building": "apartments",
+    "building:levels": "42",
+    "name": "Quartz"
+  }
+},
+{
+  "type": "way",
+  "id": 115685713,
+  "center": {
+    "lat": 43.6408028,
+    "lon": -79.3955697
+  },
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:street": "Capreol Court",
+    "building": "apartments",
+    "building:levels": "38",
+    "name": "Luna Vista",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 115685714,
+  "center": {
+    "lat": 43.6400461,
+    "lon": -79.3976241
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "height": "28",
+    "min_height": "0",
+    "name": "Parade"
+  }
+},
+{
+  "type": "way",
+  "id": 117233727,
+  "center": {
+    "lat": 43.6508297,
+    "lon": -79.3779366
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Birkbeck Building, Ontario Heritage Building",
+    "addr:housenumber": "10",
+    "addr:street": "Adelaide Street East",
+    "building": "yes",
+    "building:colour": "#FBD7B3",
+    "building:levels": "4",
+    "building:material": "stone",
+    "historic": "building",
+    "name": "Ontario Heritage Centre",
+    "wheelchair": "no",
+    "wikipedia": "en:Ontario Heritage Trust"
+  }
+},
+{
+  "type": "way",
+  "id": 117236058,
+  "center": {
+    "lat": 43.6507979,
+    "lon": -79.3782580
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Lumsden Building",
+    "addr:housenumber": "6",
+    "addr:street": "Adelaide Street East",
+    "building": "yes",
+    "building:colour": "grey",
+    "building:levels": "10",
+    "building:material": "stone",
+    "heritage": "yes",
+    "name": "Lumsden Building",
+    "wheelchair": "yes",
+    "wikidata": "Q56705209"
+  }
+},
+{
+  "type": "way",
+  "id": 122169599,
+  "center": {
+    "lat": 43.6546249,
+    "lon": -79.3964088
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "building:colour": "red",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "First Baptist Church",
+    "religion": "christian",
+    "source": "Bing",
+    "wikidata": "Q85845928",
+    "wikipedia": "en:First Baptist Church (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 122204304,
+  "center": {
+    "lat": 43.6468585,
+    "lon": -79.3961446
+  },
+  "tags": {
+    "addr:housenumber": "106",
+    "addr:street": "Spadina Avenue",
+    "building": "commercial",
+    "building:colour": "#daa520",
+    "building:levels": "10",
+    "building:material": "brick",
+    "name": "Tower Building",
+    "note": "Building height is estimated",
+    "roof:colour": "grey",
+    "roof:shape": "flat",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 122204577,
+  "center": {
+    "lat": 43.6473689,
+    "lon": -79.3982132
+  },
+  "tags": {
+    "addr:housenumber": "477",
+    "addr:street": "Richmond Street West",
+    "alt_name": "Starwood Centre",
+    "building": "yes",
+    "building:levels": "10",
+    "name": "Soho Lofts",
+    "note": "\"Soho Lofts at the Starwood Centre\" - mix of condos and commercial space",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 122204579,
+  "center": {
+    "lat": 43.6475869,
+    "lon": -79.3963684
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "130",
+    "addr:postcode": "M5V 2L4",
+    "addr:street": "Spadina Avenue",
+    "building": "yes",
+    "building:colour": "beige",
+    "building:levels": "8",
+    "building:material": "brick",
+    "name": "The Fashion Building",
+    "source": "Bing",
+    "wikidata": "Q105623583"
+  }
+},
+{
+  "type": "way",
+  "id": 122205423,
+  "center": {
+    "lat": 43.6485380,
+    "lon": -79.3938659
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "17",
+    "name": "Queen Richmond Centre West",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 122205726,
+  "center": {
+    "lat": 43.6462921,
+    "lon": -79.3942702
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "16",
+    "name": "Glas Condominium",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 127288025,
+  "center": {
+    "lat": 43.6557689,
+    "lon": -79.3797158
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "15",
+    "name": "HNR Building",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 127288048,
+  "center": {
+    "lat": 43.6548232,
+    "lon": -79.3793526
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "22",
+    "name": "Opus",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 127288074,
+  "center": {
+    "lat": 43.6549870,
+    "lon": -79.3799606
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "247",
+    "addr:postcode": "M5B 1N8",
+    "addr:street": "Yonge Street",
+    "building": "retail",
+    "building:colour": "gray",
+    "building:levels": "2",
+    "check_date": "2026-10-15",
+    "leisure": "amusement_arcade",
+    "name": "Octo",
+    "opening_hours": "Mo-Th 12:30-23:00; Fr 12:30-24:00; Sa 11:00-24:00; Su 11:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 129031473,
+  "center": {
+    "lat": 43.6527271,
+    "lon": -79.3768099
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "15",
+    "name": "Fifty Five Queen East",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 132645713,
+  "center": {
+    "lat": 43.6507833,
+    "lon": -79.3717586
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "150",
+    "addr:street": "King Street East",
+    "building": "yes",
+    "building:levels": "5",
+    "historic": "building",
+    "name": "Daniel Brooke Building",
+    "source": "field survey",
+    "wikidata": "Q5216670",
+    "wikipedia": "en:Daniel Brooke Building"
+  }
+},
+{
+  "type": "way",
+  "id": 132645723,
+  "center": {
+    "lat": 43.6508586,
+    "lon": -79.3691766
+  },
+  "tags": {
+    "building": "school",
+    "building:levels": "4",
+    "name": "Centre for Hospitality & Culinary Arts",
+    "operator": "George Brown College",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 132646523,
+  "center": {
+    "lat": 43.6513872,
+    "lon": -79.3658164
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "6",
+    "name": "Toronto Sun",
+    "note": "Also Coca-Cola headquarters",
+    "source": "Bing",
+    "wikipedia": "en:Toronto Sun Building"
+  }
+},
+{
+  "type": "way",
+  "id": 132647325,
+  "center": {
+    "lat": 43.6504492,
+    "lon": -79.3661815
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "207",
+    "addr:postcode": "M5A 2B5",
+    "addr:street": "Front Street East",
+    "amenity": "fire_station",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "2",
+    "building:material": "brick",
+    "check_date": "2026-06-15",
+    "name": "Toronto Fire Station 333",
+    "wikidata": "Q112032406"
+  }
+},
+{
+  "type": "way",
+  "id": 137916397,
+  "center": {
+    "lat": 43.6496730,
+    "lon": -79.3766813
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "12",
+    "name": "The Canadian Press",
+    "roof:shape": "flat",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 137923156,
+  "center": {
+    "lat": 43.6490036,
+    "lon": -79.3775845
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#FBD7B3",
+    "building:levels": "15",
+    "building:material": "stone",
+    "name": "Canadian Pacific Building",
+    "source": "Bing",
+    "wikidata": "Q5030422",
+    "wikipedia:en": "Canadian Pacific Building (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 137923157,
+  "center": {
+    "lat": 43.6487806,
+    "lon": -79.3770723
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "25",
+    "name": "Executive Hotel Cosmopolitan",
+    "phone": "+1-416-350-2000",
+    "source": "Bing",
+    "website": "https://www.cosmotoronto.com/default.htm",
+    "wikidata": "Q111231543"
+  }
+},
+{
+  "type": "way",
+  "id": 137923158,
+  "center": {
+    "lat": 43.6490110,
+    "lon": -79.3769113
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "23",
+    "name": "The Metropole",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 137923159,
+  "center": {
+    "lat": 43.6487471,
+    "lon": -79.3773912
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "67",
+    "addr:postcode": "M5E 1J8",
+    "addr:street": "Yonge Street",
+    "building": "office",
+    "building:colour": "#FBD7B3",
+    "building:levels": "15",
+    "building:material": "stone",
+    "name": "Traders Bank",
+    "source": "Bing",
+    "wikidata": "Q7832148",
+    "wikipedia:en": "Trader's Bank Building"
+  }
+},
+{
+  "type": "way",
+  "id": 137925238,
+  "center": {
+    "lat": 43.6521403,
+    "lon": -79.3745728
+  },
+  "tags": {
+    "abbr_name": "MCC",
+    "addr:city": "Toronto",
+    "addr:housenumber": "76",
+    "addr:street": "Lombard Street",
+    "building": "apartments",
+    "building:levels": "10",
+    "building:name": "Mills Building",
+    "full_name": "Muriel Collins Housing Co-operative",
+    "name": "Muriel Collins Co-operative",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 141693334,
+  "center": {
+    "lat": 43.6535508,
+    "lon": -79.3925239
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "317",
+    "addr:postcode": "M5T 1G4",
+    "addr:street": "Dundas Street West",
+    "building": "yes",
+    "building:levels": "5",
+    "check_date": "2026-10-25",
+    "check_date:opening_hours": "2026-05-17",
+    "fee": "yes",
+    "museum": "art",
+    "museum_type": "regional",
+    "name": "Art Gallery of Ontario",
+    "name:fr": "Musée des beaux-arts de l’Ontario",
+    "name:ko": "온타리오 미술관",
+    "note": "heights are estimated",
+    "opening_hours": "Mo off; Tu,Th 10:30-17:00; We,Fr 10:30-21:00; Sa,Su 10:30-17:30",
+    "phone": "+1 416-979-6648",
+    "roof:colour": "#d3d3d3",
+    "short_name": "AGO",
+    "toilets:access": "customers",
+    "toilets:wheelchair": "designated",
+    "tourism": "gallery",
+    "website": "https://ago.ca/",
+    "wheelchair": "limited",
+    "wikidata": "Q670250",
+    "wikipedia": "en:Art Gallery of Ontario"
+  }
+},
+{
+  "type": "way",
+  "id": 141693728,
+  "center": {
+    "lat": 43.6475280,
+    "lon": -79.3810710
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "black",
+    "building:levels": "56",
+    "building:material": "glass",
+    "height": "222.86",
+    "name": "Toronto Dominion Bank Tower",
+    "note": "Toronto Dominion Centre",
+    "roof:colour": "lightgrey",
+    "roof:shape": "flat",
+    "source": "bing (approximate)",
+    "wikidata": "Q9360189",
+    "wikipedia": "fr:TD Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 141693739,
+  "center": {
+    "lat": 43.6478992,
+    "lon": -79.3819976
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "77",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:colour": "black",
+    "building:levels": "46",
+    "building:material": "glass",
+    "building:min_level": "1",
+    "height": "182.88",
+    "layer": "3",
+    "name": "TD North Tower",
+    "note": "pedestrian area extends into the building outline at ground level",
+    "old_name": "Royal Trust Tower",
+    "roof:colour": "lightgrey",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 141693951,
+  "center": {
+    "lat": 43.6477677,
+    "lon": -79.3802521
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "222",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:colour": "black",
+    "building:levels": "31",
+    "building:material": "glass",
+    "height": "133.20",
+    "name": "222 Bay",
+    "note": "Toronto Dominion Centre",
+    "roof:colour": "lightgrey",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 141693952,
+  "center": {
+    "lat": 43.6474266,
+    "lon": -79.3801201
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "220",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:levels": "15",
+    "height": "47",
+    "name": "220 Bay St",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 142432175,
+  "center": {
+    "lat": 43.6500336,
+    "lon": -79.3811696
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "330",
+    "addr:street": "Bay Street",
+    "building": "office",
+    "building:levels": "15",
+    "name": "Northern Ontario Building",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 142739261,
+  "center": {
+    "lat": 43.6480583,
+    "lon": -79.3782006
+  },
+  "tags": {
+    "addr:housename": "Commerce Court East",
+    "building": "office",
+    "building:levels": "14",
+    "name": "Commerce Court East",
+    "source": "Bing",
+    "wikidata": "Q122738817"
+  }
+},
+{
+  "type": "way",
+  "id": 147495094,
+  "center": {
+    "lat": 43.6512898,
+    "lon": -79.3892576
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "12",
+    "name": "St. Patrick Tower",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 149578978,
+  "center": {
+    "lat": 43.6466047,
+    "lon": -79.3942534
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "36",
+    "addr:street": "Charlotte Street",
+    "building": "apartments",
+    "building:levels": "14",
+    "name": "The Charlotte"
+  }
+},
+{
+  "type": "way",
+  "id": 149578979,
+  "center": {
+    "lat": 43.6374532,
+    "lon": -79.3982032
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Panorama",
+    "addr:housenumber": "38",
+    "addr:postcode": "M5V 2V6",
+    "addr:street": "Dan Leckie Way",
+    "building": "apartments",
+    "building:levels": "28",
+    "building:material": "glass",
+    "height": "96",
+    "name": "Panorama"
+  }
+},
+{
+  "type": "way",
+  "id": 150212768,
+  "center": {
+    "lat": 43.6418179,
+    "lon": -79.3766620
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "11",
+    "addr:street": "Bay Street",
+    "amenity": "conference_centre",
+    "building": "yes",
+    "building:levels": "5",
+    "check_date": "2025-05-19",
+    "name": "Westin Harbour Conference Centre",
+    "website": "https://www.marriott.com/hotels/event-planning/business-meeting/yyzwi-the-westin-harbour-castle-toronto/"
+  }
+},
+{
+  "type": "way",
+  "id": 150352630,
+  "center": {
+    "lat": 43.6433545,
+    "lon": -79.3891678
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "315",
+    "addr:province": "ON",
+    "addr:street": "Front Street West",
+    "building": "yes",
+    "building:levels": "17",
+    "name": "Ontario Provincial Government"
+  }
+},
+{
+  "type": "way",
+  "id": 150370475,
+  "center": {
+    "lat": 43.6490178,
+    "lon": -79.3871587
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "34",
+    "name": "Boutique Condo East"
+  }
+},
+{
+  "type": "way",
+  "id": 150371478,
+  "center": {
+    "lat": 43.6500137,
+    "lon": -79.3876968
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "14",
+    "name": "Qwest Condo"
+  }
+},
+{
+  "type": "way",
+  "id": 150372478,
+  "center": {
+    "lat": 43.6527147,
+    "lon": -79.3889149
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "220",
+    "addr:street": "Simcoe Street",
+    "building": "service",
+    "building:levels": "11",
+    "name": "Bell Canada Toronto-Simcoe TOROON63CG5 TOROON63DS6 TOROON63DS7 TOROON63DS8 TOROON63DS9",
+    "operator": "Bell Canada",
+    "operator:wikidata": "Q815694",
+    "telecom": "exchange"
+  }
+},
+{
+  "type": "way",
+  "id": 150374123,
+  "center": {
+    "lat": 43.6535006,
+    "lon": -79.3901690
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "8",
+    "building:min_level": "5",
+    "layer": "5",
+    "name": "Village by the Grange 2",
+    "note": "Original data mentioned 13 levels. The lower 5 levels (actually more like 4.5 levels) have been occupied by OCAD University as its “Annex Building”."
+  }
+},
+{
+  "type": "way",
+  "id": 150374126,
+  "center": {
+    "lat": 43.6541408,
+    "lon": -79.3911400
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "115",
+    "addr:street": "McCaul Street",
+    "building": "university",
+    "building:colour": "maroon",
+    "building:levels": "3",
+    "name": "Rosalie Sharp Pavilion",
+    "operator": "OCAD University"
+  }
+},
+{
+  "type": "way",
+  "id": 150375147,
+  "center": {
+    "lat": 43.6530316,
+    "lon": -79.3900744
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "18",
+    "name": "9T6 Condo Residences"
+  }
+},
+{
+  "type": "way",
+  "id": 150375158,
+  "center": {
+    "lat": 43.6517787,
+    "lon": -79.3901072
+  },
+  "tags": {
+    "building": "residential",
+    "building:levels": "5",
+    "building:min_level": "1",
+    "layer": "1",
+    "name": "Village by the Grange",
+    "note": "ref=4: All rooms in this building have 4-digit room numbers starting with 49",
+    "ref": "4",
+    "source": "Visual inspection – http://incd.ambroseli.ca/node/99"
+  }
+},
+{
+  "type": "way",
+  "id": 150431484,
+  "center": {
+    "lat": 43.6467166,
+    "lon": -79.3905116
+  },
+  "tags": {
+    "amenity": "cinema",
+    "building": "yes",
+    "building:colour": "grey",
+    "building:levels": "6",
+    "name": "Bell Lightbox",
+    "name:ko": "벨 라이트박스",
+    "wikipedia": "en:Toronto International Film Festival"
+  }
+},
+{
+  "type": "way",
+  "id": 150494718,
+  "center": {
+    "lat": 43.6487354,
+    "lon": -79.3755618
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "21",
+    "name": "The Wellington"
+  }
+},
+{
+  "type": "way",
+  "id": 150494721,
+  "center": {
+    "lat": 43.6495018,
+    "lon": -79.3774994
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "14",
+    "name": "Deak International"
+  }
+},
+{
+  "type": "way",
+  "id": 150512482,
+  "center": {
+    "lat": 43.6462299,
+    "lon": -79.3831543
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "60",
+    "addr:street": "York Street",
+    "building": "yes",
+    "building:levels": "12",
+    "name": "The Strathcona Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 150901600,
+  "center": {
+    "lat": 43.6562320,
+    "lon": -79.3919518
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "222",
+    "addr:street": "Elm Street",
+    "building": "apartments",
+    "building:colour": "white",
+    "building:levels": "14",
+    "name": "Elm Place West",
+    "operator": "Cherishome Living"
+  }
+},
+{
+  "type": "way",
+  "id": 151179640,
+  "center": {
+    "lat": 43.6523478,
+    "lon": -79.3699942
+  },
+  "tags": {
+    "building": "school",
+    "building:levels": "3",
+    "name": "Centre for Hospitality and Culinary Arts",
+    "operator": "George Brown College",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 156242947,
+  "center": {
+    "lat": 43.6546533,
+    "lon": -79.3727975
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "130",
+    "addr:street": "Queen Street East",
+    "building": "military",
+    "building:levels": "3",
+    "name": "Moss Park Armoury",
+    "wikidata": "Q6916591",
+    "wikipedia:en": "Moss Park Armoury"
+  }
+},
+{
+  "type": "way",
+  "id": 156716970,
+  "center": {
+    "lat": 43.6503110,
+    "lon": -79.3610307
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "33",
+    "addr:street": "Mill Street",
+    "building": "apartments",
+    "building:levels": "5",
+    "name": "Pure Spirit",
+    "note": "Condo"
+  }
+},
+{
+  "type": "way",
+  "id": 161836042,
+  "center": {
+    "lat": 43.6507622,
+    "lon": -79.3966288
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "215",
+    "addr:postcode": "M5T 2C7",
+    "addr:street": "Spadina Avenue",
+    "building": "commercial",
+    "building:colour": "red",
+    "building:levels": "5",
+    "building:material": "brick",
+    "height": "20",
+    "name": "Robertson Building",
+    "source": "Bing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 162607309,
+  "center": {
+    "lat": 43.6471052,
+    "lon": -79.3849256
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "12",
+    "name": "South Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 168876332,
+  "center": {
+    "lat": 43.6409376,
+    "lon": -79.3756144
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "1",
+    "addr:postcode": "M5J 1A6",
+    "addr:province": "ON",
+    "addr:street": "Harbour Square",
+    "brand": "Westin",
+    "brand:wikidata": "Q1969162",
+    "brand:wikipedia": "en:Westin Hotels & Resorts",
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2025-05-19",
+    "internet_access": "wlan",
+    "layer": "1",
+    "name": "Westin Harbour Castle",
+    "operator": "Westin",
+    "phone": "+1 416-869-1600",
+    "rooms": "977",
+    "smoking": "no",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://www.westinharbourcastletoronto.com/?SWAQ=958P",
+    "wheelchair": "yes",
+    "wikidata": "Q2565400",
+    "wikipedia": "en:Westin Harbour Castle Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 169886305,
+  "center": {
+    "lat": 43.6487660,
+    "lon": -79.3740903
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "60",
+    "addr:street": "Wellington Street East",
+    "amenity": "restaurant",
+    "brand": "The Works",
+    "brand:wikidata": "Q123410138",
+    "building": "retail",
+    "building:colour": "black",
+    "building:levels": "2",
+    "cuisine": "burger",
+    "diet:vegetarian": "yes",
+    "indoor_seating": "yes",
+    "name": "The Works",
+    "note": "Opened on 07 Jan 2013",
+    "old_name": "Pizza Pizza, Golden Griddle",
+    "opening_hours": "Su-We 11:00-22:00; Th-Sa 11:00-23:00",
+    "outdoor_seating": "no",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "smoking": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 170269984,
+  "center": {
+    "lat": 43.6515669,
+    "lon": -79.3610838
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "321",
+    "addr:street": "Front Street East",
+    "brand": "Chrysler",
+    "brand:wikidata": "Q29610",
+    "brand:wikipedia": "en:Chrysler",
+    "building": "retail",
+    "building:colour": "beige",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "Chrysler Dodge Jeep Ram Toronto",
+    "operator": "Chrysler",
+    "shop": "car",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 170490459,
+  "center": {
+    "lat": 43.6436836,
+    "lon": -79.3882388
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#C3B091",
+    "building:levels": "13",
+    "building:material": "concrete",
+    "building:min_level": "0",
+    "name": "Oracle",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper"
+  }
+},
+{
+  "type": "way",
+  "id": 171254369,
+  "center": {
+    "lat": 43.6470195,
+    "lon": -79.3747427
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "London on the Esplanade",
+    "addr:housenumber": "38",
+    "addr:street": "The Esplanade",
+    "building": "apartments",
+    "building:levels": "16",
+    "building:min_level": "5",
+    "name": "London on the Esplanade",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 172869963,
+  "center": {
+    "lat": 43.6397267,
+    "lon": -79.3837039
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "228-230",
+    "addr:street": "Queens Quay West",
+    "building": "apartments",
+    "building:levels": "11",
+    "name": "Riviera Condos",
+    "roof:shape": "flat",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 173480043,
+  "center": {
+    "lat": 43.6425308,
+    "lon": -79.3804944
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "building": "yes",
+    "building:colour": "#ADD8E6",
+    "building:levels": "2",
+    "building:material": "glass",
+    "height": "9",
+    "name": "Maple Leaf Square",
+    "wikidata": "Q1892072",
+    "wikipedia": "en:Maple Leaf Square"
+  }
+},
+{
+  "type": "way",
+  "id": 173877723,
+  "center": {
+    "lat": 43.6582111,
+    "lon": -79.3937935
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "240",
+    "addr:street": "McCaul Street",
+    "amenity": "social_facility",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Ronald McDonald House",
+    "phone": "+1-416-977-7763"
+  }
+},
+{
+  "type": "way",
+  "id": 176969075,
+  "center": {
+    "lat": 43.6510451,
+    "lon": -79.3803633
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "40",
+    "addr:street": "Temperance Street",
+    "building": "office",
+    "building:levels": "32",
+    "name": "Scotiabank Tower at Bay Adelaide Centre",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 178090074,
+  "center": {
+    "lat": 43.6520396,
+    "lon": -79.3784400
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Confederation Life",
+    "addr:housenumber": "2",
+    "addr:street": "Richmond Street East",
+    "building": "office",
+    "building:colour": "red",
+    "building:material": "brick",
+    "height": "36",
+    "name": "Confederation Life Building",
+    "note": "heights are estimated",
+    "wikidata": "Q5159787",
+    "wikipedia": "en:Confederation Life Building"
+  }
+},
+{
+  "type": "way",
+  "id": 179297875,
+  "center": {
+    "lat": 43.6441807,
+    "lon": -79.3852526
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "225",
+    "addr:postcode": "M5V 2X3",
+    "addr:street": "Front Street West",
+    "brand": "InterContinental",
+    "brand:wikidata": "Q1825730",
+    "brand:wikipedia": "en:InterContinental",
+    "building": "hotel",
+    "building:colour": "#C3B091",
+    "building:levels": "25",
+    "building:material": "concrete",
+    "building:min_level": "0",
+    "name": "InterContinental Toronto Centre Hotel",
+    "operator": "Intercontinental",
+    "phone": "+1-416-597-1400",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "tourism": "hotel",
+    "website": "https://www.torontocentre.intercontinental.com/",
+    "wheelchair": "yes",
+    "wheelchair:description": "No automatic door",
+    "wikidata": "Q14875207",
+    "wikipedia": "en:InterContinental Toronto Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 181906001,
+  "center": {
+    "lat": 43.6439865,
+    "lon": -79.3655763
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "51",
+    "addr:street": "Dockside Drive",
+    "building": "public",
+    "building:levels": "8",
+    "name": "Health Sciences Building",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 183248449,
+  "center": {
+    "lat": 43.6533232,
+    "lon": -79.3986905
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "302",
+    "addr:street": "Spadina Avenue",
+    "alt_name": "Sunwise Professional Building",
+    "building": "office",
+    "building:colour": "grey",
+    "building:levels": "5",
+    "building:material": "concrete",
+    "name": "W. & H.S. Commercial Building",
+    "name:zh": "胡邵商業大廈",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 183438655,
+  "center": {
+    "lat": 43.6417725,
+    "lon": -79.3849499
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "description": "Cabin D is a interlocking tower built by the Grand Trunk Railway in 1890s. The tower was originally located along the mailline rail corridor junction west of Bathurst Street where several tracks diverged.",
+    "height": "8",
+    "name": "Cabin D",
+    "roof:shape": "hipped",
+    "source": "sign"
+  }
+},
+{
+  "type": "way",
+  "id": 183625683,
+  "center": {
+    "lat": 43.6415186,
+    "lon": -79.3850113
+  },
+  "tags": {
+    "building": "train_station",
+    "building:levels": "1",
+    "building:part": "yes",
+    "description": "Originally situated in Toronto's east end, Don Station was brought piece by piece to Roundhouse park and restored. it now acts as a gift shop and ticket office for the miniature railway operated by the Toronto Railway Museum.",
+    "height": "7",
+    "heritage:website": "http://www.trha.ca/donstation.html",
+    "historic": "train_station",
+    "moved": "yes",
+    "name": "Don Station",
+    "roof:shape": "hipped",
+    "shop": "gift",
+    "start_date": "1896"
+  }
+},
+{
+  "type": "way",
+  "id": 184346013,
+  "center": {
+    "lat": 43.6539435,
+    "lon": -79.3602932
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "pink",
+    "building:levels": "1",
+    "name": "Thruway Muffler",
+    "shop": "car_repair",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 184353027,
+  "center": {
+    "lat": 43.6535288,
+    "lon": -79.3728008
+  },
+  "tags": {
+    "addr:housenumber": "145",
+    "addr:street": "Queen Street East",
+    "building": "yes",
+    "building:levels": "9",
+    "name": "Fred Victor",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 184486986,
+  "center": {
+    "lat": 43.6528615,
+    "lon": -79.3976592
+  },
+  "tags": {
+    "addr:housenumber": "501",
+    "addr:postcode": "M5T 1H1",
+    "addr:street": "Dundas Street West",
+    "amenity": "bank",
+    "brand": "National Bank",
+    "brand:en": "National Bank",
+    "brand:fr": "Banque Nationale",
+    "brand:wikidata": "Q634298",
+    "brand:wikipedia": "en:National Bank of Canada",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-06-21",
+    "fax": "+1-416-977-5705",
+    "name": "National Bank",
+    "name:en": "National Bank",
+    "name:fr": "Banque Nationale",
+    "official_name": "National Bank of Canada",
+    "official_name:en": "National Bank of Canada",
+    "official_name:fr": "Banque Nationale du Canada",
+    "phone": "+1-416-977-6812",
+    "website": "https://locator.nbc.ca/banking-solutions/on/toronto/501-dundas-st-west"
+  }
+},
+{
+  "type": "way",
+  "id": 192836911,
+  "center": {
+    "lat": 43.6498248,
+    "lon": -79.3605184
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "28",
+    "addr:postcode": "M5A 3C4",
+    "addr:street": "Distillery Lane",
+    "building": "yes",
+    "building:colour": "grey",
+    "building:levels": "1",
+    "building:material": "stone",
+    "name": "The Fermenting Cellar",
+    "roof:colour": "black",
+    "roof:shape": "gabled",
+    "wikidata": "Q109606013"
+  }
+},
+{
+  "type": "way",
+  "id": 192836912,
+  "center": {
+    "lat": 43.6498293,
+    "lon": -79.3599555
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Deaf Culture Centre",
+    "tourism": "museum",
+    "website": "https://deafculturecentre.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 193613797,
+  "center": {
+    "lat": 43.6567455,
+    "lon": -79.3788497
+  },
+  "tags": {
+    "addr:housenumber": "110",
+    "addr:street": "Bond Street",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Creative Innovation Studio",
+    "operator": "Toronto Metropolitan University",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 195412354,
+  "center": {
+    "lat": 43.6551677,
+    "lon": -79.3654950
+  },
+  "tags": {
+    "addr:housenumber": "145",
+    "addr:street": "Berkeley Street",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "ME to WE",
+    "office": "company",
+    "phone": "+1 416-964-8942"
+  }
+},
+{
+  "type": "way",
+  "id": 195412840,
+  "center": {
+    "lat": 43.6564773,
+    "lon": -79.3621391
+  },
+  "tags": {
+    "addr:housenumber": "426",
+    "addr:street": "Queen Street East",
+    "building": "residential",
+    "building:levels": "4",
+    "name": "The Knitting Mill"
+  }
+},
+{
+  "type": "way",
+  "id": 197447638,
+  "center": {
+    "lat": 43.6424924,
+    "lon": -79.3861757
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "288",
+    "addr:postcode": "M5V 3L9",
+    "addr:street": "Bremner Boulevard",
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2025-05-09",
+    "fee": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:ssid": "ripleyguest",
+    "name": "Ripley's Aquarium of Canada",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-647-351-3474",
+    "tourism": "aquarium",
+    "website": "https://www.ripleys.com/attractions/ripleys-aquarium-of-canada",
+    "wheelchair": "yes",
+    "wikidata": "Q14875406",
+    "wikipedia": "en:Ripley's Aquarium of Canada"
+  }
+},
+{
+  "type": "way",
+  "id": 198500761,
+  "center": {
+    "lat": 43.6535702,
+    "lon": -79.3839426
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "100",
+    "addr:postcode": "M5H 2N2",
+    "addr:street": "Queen Street West",
+    "amenity": "townhall",
+    "building": "civic",
+    "building:levels": "3",
+    "building:material": "concrete",
+    "building:part": "yes",
+    "check_date": "2025-04-23",
+    "contact:bluesky": "@toronto.ca",
+    "height": "8",
+    "level": "0",
+    "name": "Toronto City Hall",
+    "name:ko": "토론토 시청",
+    "note": "Footprint should follow the base of the structure, not the overhang (can be discerned by dark line around outside)",
+    "note:height": "guesstimate",
+    "toilets:wheelchair": "yes",
+    "townhall:type": "city",
+    "website": "https://www.toronto.ca/",
+    "wheelchair": "yes",
+    "wikidata": "Q1093941",
+    "wikipedia": "en:Toronto City Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 202903577,
+  "center": {
+    "lat": 43.6537343,
+    "lon": -79.3906860
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "275",
+    "addr:street": "Dundas Street West",
+    "building": "yes",
+    "building:levels": "9",
+    "building:material": "brick",
+    "name": "Village by the Grange",
+    "note": "food court",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 202903581,
+  "center": {
+    "lat": 43.6524944,
+    "lon": -79.3909475
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "74",
+    "addr:postcode": "M5T 3K2",
+    "addr:street": "McCaul Street",
+    "building": "retail",
+    "building:colour": "green",
+    "building:levels": "2",
+    "building:material": "brick",
+    "check_date": "2025-12-17",
+    "name": "Above Ground Art Supplies",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 12:00-17:00",
+    "shop": "art",
+    "website": "https://www.abovegroundartsupplies.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 202990170,
+  "center": {
+    "lat": 43.6526509,
+    "lon": -79.3753052
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "107",
+    "addr:street": "Church Street",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "GOP Building"
+  }
+},
+{
+  "type": "way",
+  "id": 202991306,
+  "center": {
+    "lat": 43.6533931,
+    "lon": -79.3708199
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "George Brown College"
+  }
+},
+{
+  "type": "way",
+  "id": 203841581,
+  "center": {
+    "lat": 43.6495931,
+    "lon": -79.3896753
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "grey",
+    "building:levels": "6",
+    "building:material": "stone",
+    "heritage": "yes",
+    "name": "Tip Top Tailors",
+    "roof:colour": "#d3d3d3"
+  }
+},
+{
+  "type": "way",
+  "id": 204497838,
+  "center": {
+    "lat": 43.6495893,
+    "lon": -79.3748171
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "85",
+    "addr:street": "King Street East",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "The Marine and Sportsmen Building"
+  }
+},
+{
+  "type": "way",
+  "id": 205006663,
+  "center": {
+    "lat": 43.6501109,
+    "lon": -79.3598085
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:street": "Trinity Street",
+    "attribution": "Natural Resources Canada",
+    "building": "yes",
+    "building:levels": "4",
+    "canvec:CODE": "2010252",
+    "canvec:UUID": "4dac4e439cf8452bace0fdbf8130c7a4",
+    "name": "The Cooperage",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 205417273,
+  "center": {
+    "lat": 43.6554684,
+    "lon": -79.3617256
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "80",
+    "addr:postcode": "M5A 3E5",
+    "addr:province": "Ontario",
+    "addr:street": "Sackville Street",
+    "addr:unit": "107",
+    "attribution": "Natural Resources Canada",
+    "building": "school",
+    "building:levels": "1",
+    "name": "EarlyON Child and Family Centre Sackville Site",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 211993823,
+  "center": {
+    "lat": 43.6414731,
+    "lon": -79.3994948
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "550",
+    "addr:street": "Front Street West",
+    "building": "apartments",
+    "building:levels": "9",
+    "name": "Portland Park"
+  }
+},
+{
+  "type": "way",
+  "id": 214550922,
+  "center": {
+    "lat": 43.6360322,
+    "lon": -79.3995020
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:province": "Ontario",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Circle K",
+    "old_name": "On the Run",
+    "operator": "Esso",
+    "shop": "convenience",
+    "website": "https://www.circlek.com/store-locator/CA/toronto/553-lakeshore-blvd-w/0852582",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 217672218,
+  "center": {
+    "lat": 43.6511056,
+    "lon": -79.3791484
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "2",
+    "addr:street": "Temperance Street",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Dineen Building"
+  }
+},
+{
+  "type": "way",
+  "id": 219170377,
+  "center": {
+    "lat": 43.6519782,
+    "lon": -79.3704050
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "260",
+    "addr:postcode": "M5A 1N0",
+    "addr:province": "Ontario",
+    "addr:street": "Adelaide Street East",
+    "amenity": "post_office",
+    "brand": "Canada Post",
+    "brand:wikidata": "Q1032001",
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "post_office",
+    "name": "First Toronto Post Office",
+    "old_name": "York Post Office",
+    "wikipedia": "en:First Toronto Post Office"
+  }
+},
+{
+  "type": "way",
+  "id": 219170378,
+  "center": {
+    "lat": 43.6519074,
+    "lon": -79.3706199
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "building",
+    "name": "De La Salle Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 220416375,
+  "center": {
+    "lat": 43.6499807,
+    "lon": -79.3840096
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "165",
+    "addr:postcode": "M5H 3R8",
+    "addr:street": "York Street",
+    "alt_name": "The Keg Steakhouse and Bar",
+    "amenity": "restaurant",
+    "brand": "The Keg",
+    "brand:wikidata": "Q7744066",
+    "brand:wikipedia": "en:The Keg",
+    "building": "commercial",
+    "building:levels": "2",
+    "check_date": "2026-10-07",
+    "contact:facebook": "thekegsteakhouseandbar",
+    "contact:instagram": "thekegsteakhouse",
+    "contact:twitter": "thekeg",
+    "cuisine": "steak_house",
+    "internet_access": "wlan",
+    "name": "The Keg",
+    "opening_hours": "Mo-Th 11:30-00:00; Fr 11:30-01:00; Sa 16:00-01:00; Su 16:00-00:00",
+    "phone": "+1-416-703-1773",
+    "website": "https://thekeg.com/en/locations/york-street",
+    "website:en": "https://thekeg.com/en/locations/york-street",
+    "website:fr": "https://thekeg.com/fr/restaurants/york-street",
+    "website:menu": "https://thekeg.com/en/locations/york-street/menu",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 221156011,
+  "center": {
+    "lat": 43.6462075,
+    "lon": -79.3834913
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "33",
+    "addr:street": "University Avenue",
+    "building": "apartments",
+    "building:colour": "brown",
+    "building:levels": "28",
+    "building:material": "stone",
+    "name": "Empire Plaza",
+    "note": "private residences",
+    "source": "yahoo",
+    "wikidata": "Q15110341"
+  }
+},
+{
+  "type": "way",
+  "id": 225373245,
+  "center": {
+    "lat": 43.6517787,
+    "lon": -79.3900603
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "49",
+    "addr:street": "McCaul Street",
+    "alt_name": "Open Gallery",
+    "building": "university",
+    "building:levels": "1",
+    "name": "Inclusive Design Institute",
+    "operator": "OCAD University",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 225373380,
+  "center": {
+    "lat": 43.6517754,
+    "lon": -79.3901882
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "51",
+    "addr:street": "McCaul Street",
+    "building": "university",
+    "building:levels": "1",
+    "name": "OCAD Student Centre",
+    "note": "ref=5: All rooms in this building have a 4-digit room number starting wit 5",
+    "operator": "OCAD University",
+    "ref": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 225377144,
+  "center": {
+    "lat": 43.6532964,
+    "lon": -79.3915917
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Main Building",
+    "addr:housenumber": "100",
+    "addr:postcode": "M5T 1W1",
+    "addr:street": "McCaul Street",
+    "building": "university",
+    "building:levels": "4",
+    "name": "Main Building",
+    "name:ko": "메인 빌딩",
+    "note": "Levels 1 to 4 of 100 McCaul (Levels 5 and 6 is the overlapping rectangular building to the south). ref=0: All rooms in this building have 3-digit room numbers beginning with 1, 2, 3, or 4.",
+    "operator": "OCAD University",
+    "ref": "0",
+    "website": "https://www.ocadu.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 225384024,
+  "center": {
+    "lat": 43.6497571,
+    "lon": -79.3889079
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "240",
+    "addr:street": "Richmond Street West",
+    "building": "office",
+    "building:colour": "red",
+    "building:levels": "5",
+    "building:material": "brick",
+    "name": "240 Richmond West",
+    "operator": "OCAD University"
+  }
+},
+{
+  "type": "way",
+  "id": 225730611,
+  "center": {
+    "lat": 43.6535029,
+    "lon": -79.3901685
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "113",
+    "addr:street": "McCaul Street",
+    "building": "university",
+    "building:levels": "5",
+    "name": "Annex Building",
+    "note": "The lower-middle portion of the physical structure, consisting of half a floor at Level 1 (i.e., ground floor) and whole floors from Level 2 to Level 5. ref=1: All rooms in this “building” have 4-dgit room numbers starting with 1.",
+    "operator": "OCAD University",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 231268036,
+  "center": {
+    "lat": 43.6411083,
+    "lon": -79.3786582
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "85",
+    "addr:street": "Harbour Street",
+    "building": "office",
+    "building:colour": "#4682b4",
+    "building:levels": "30",
+    "building:material": "glass",
+    "name": "RBC Waterpark Place III",
+    "note": "the grey part on the north side is a metal overhang, not building",
+    "wikidata": "Q29561418",
+    "wikipedia": "en:RBC WaterPark Place"
+  }
+},
+{
+  "type": "way",
+  "id": 231284912,
+  "center": {
+    "lat": 43.6430555,
+    "lon": -79.3831263
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "120",
+    "addr:street": "Bremner Boulevard",
+    "addr:subdistrict": "South Core",
+    "building": "yes",
+    "building:colour": "#5f9ea0",
+    "building:levels": "30",
+    "building:material": "glass",
+    "building:min_level": "4",
+    "height": "135",
+    "name": "Bremner Tower",
+    "note": "used a floor height of 4.5m to get height in metres"
+  }
+},
+{
+  "type": "way",
+  "id": 231284913,
+  "center": {
+    "lat": 43.6430839,
+    "lon": -79.3838770
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Delta Toronto",
+    "addr:housenumber": "75",
+    "addr:postcode": "M5J 3A6",
+    "addr:street": "Lower Simcoe Street",
+    "addr:subdistrict": "South Core",
+    "brand": "Delta Hotels",
+    "brand:wikidata": "Q5254663",
+    "brand:wikipedia": "en:Delta Hotels",
+    "building": "hotel",
+    "building:levels": "47",
+    "building:material": "glass",
+    "check_date": "2026-11-05",
+    "height": "160",
+    "name": "Southcore Financial Centre Delta Hotel",
+    "phone": "+1-416-849-1200",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/hotels/travel/yyzdl-delta-hotels-toronto/?scid=bb1a189a-fec3-4d19-a255-54ba596febe2",
+    "wheelchair": "limited",
+    "wikidata": "Q19817552",
+    "wikipedia": "en:Delta Toronto Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 231770361,
+  "center": {
+    "lat": 43.6478487,
+    "lon": -79.3738795
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "55",
+    "addr:street": "Front Street East",
+    "building": "yes",
+    "building:levels": "11",
+    "building:material": "brick",
+    "name": "The Berczy"
+  }
+},
+{
+  "type": "way",
+  "id": 234014500,
+  "center": {
+    "lat": 43.6563011,
+    "lon": -79.3751435
+  },
+  "tags": {
+    "addr:housenumber": "77",
+    "addr:postcode": "M5B 2A9",
+    "addr:street": "Mutual Street",
+    "building": "apartments",
+    "building:levels": "36",
+    "email": "maxcondos@mytribute.ca",
+    "name": "MAX Condos",
+    "phone": "+1-416-546-1502"
+  }
+},
+{
+  "type": "way",
+  "id": 234014502,
+  "center": {
+    "lat": 43.6555681,
+    "lon": -79.3743190
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "170",
+    "addr:street": "Jarvis Street",
+    "amenity": "social_facility",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "Haven Toronto",
+    "note": "club for seniors",
+    "old_name": "Good Neighbours Club",
+    "social_facility:for": "senior",
+    "website": "https://www.haventoronto.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 237613281,
+  "center": {
+    "lat": 43.6403098,
+    "lon": -79.3974475
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "21",
+    "addr:street": "Iceboat Terrace",
+    "building": "apartments",
+    "building:levels": "44",
+    "building:material": "glass",
+    "height": "128",
+    "min_height": "28",
+    "name": "Parade"
+  }
+},
+{
+  "type": "way",
+  "id": 237888193,
+  "center": {
+    "lat": 43.6549118,
+    "lon": -79.3813924
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "Trinity Square",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "The Old Rectory",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 238264282,
+  "center": {
+    "lat": 43.6461752,
+    "lon": -79.3763116
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "The Esplanade",
+    "building": "yes",
+    "building:colour": "#4682b4",
+    "building:levels": "58",
+    "building:material": "glass",
+    "height": "1",
+    "name": "L Tower",
+    "roof:colour": "#4682b4",
+    "roof:material": "glass",
+    "wikidata": "Q780392",
+    "wikipedia": "en:L Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 240835896,
+  "center": {
+    "lat": 43.6535608,
+    "lon": -79.3870266
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "375",
+    "addr:postcode": "M5G 2J5",
+    "addr:street": "University Avenue",
+    "building": "office",
+    "building:levels": "9",
+    "built_date": "1953",
+    "name": "University Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 241020327,
+  "center": {
+    "lat": 43.6469699,
+    "lon": -79.3931022
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "92",
+    "addr:postcode": "M5V 2G5",
+    "addr:street": "Peter Street",
+    "brand": "Curio Collection",
+    "brand:wikidata": "Q19903229",
+    "building": "hotel",
+    "building:levels": "16",
+    "check_date": "2026-10-06",
+    "fax": "+1-416-593-9202",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Revery Toronto Downtown, Curio Collection by Hilton",
+    "operator": "Hilton",
+    "phone": "+1-416-593-9200",
+    "rooms": "224",
+    "sauna": "no",
+    "smoking": "no",
+    "swimming_pool": "no",
+    "tourism": "hotel",
+    "website": "https://www.hilton.com/en/hotels/yyzdtqq-revery-toronto-downtown/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 242550201,
+  "center": {
+    "lat": 43.6531179,
+    "lon": -79.3925061
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "height": "10",
+    "name": "The Grange",
+    "roof:colour": "grey",
+    "wikidata": "Q7737530",
+    "wikipedia": "en:The Grange (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 243576611,
+  "center": {
+    "lat": 43.6459708,
+    "lon": -79.3649927
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "44",
+    "name": "Monde Condominiums"
+  }
+},
+{
+  "type": "way",
+  "id": 257053551,
+  "center": {
+    "lat": 43.6520658,
+    "lon": -79.3658095
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "280",
+    "addr:street": "King Street East",
+    "building": "office",
+    "building:levels": "8",
+    "height": "39",
+    "name": "SAS"
+  }
+},
+{
+  "type": "way",
+  "id": 257053580,
+  "center": {
+    "lat": 43.6515882,
+    "lon": -79.3647538
+  },
+  "tags": {
+    "addr:housenumber": "351",
+    "addr:street": "King Street East",
+    "building": "office",
+    "building:levels": "17",
+    "building:material": "glass",
+    "height": "77",
+    "name": "Globe and Mail",
+    "operator": "First Gulf",
+    "website": "http://www.globeandmailcentre.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 261789373,
+  "center": {
+    "lat": 43.6574658,
+    "lon": -79.3825516
+  },
+  "tags": {
+    "addr:housenumber": "17",
+    "addr:street": "Elm Street",
+    "amenity": "social_centre",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Fraternal Order Of Eagles : Maple Leaf Aerie 2311",
+    "website": "https://www.eagles2311.ca/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 262740197,
+  "center": {
+    "lat": 43.6484262,
+    "lon": -79.3771411
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "55",
+    "addr:street": "Yonge Street",
+    "building": "office",
+    "building:levels": "12",
+    "name": "55 Yonge",
+    "source": "yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 263302013,
+  "center": {
+    "lat": 43.6541191,
+    "lon": -79.3990505
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Scott Mission",
+    "note": "Former Hsin Huang Centre, rebuilt and in May 2019 empty/for lease"
+  }
+},
+{
+  "type": "way",
+  "id": 267070540,
+  "center": {
+    "lat": 43.6558912,
+    "lon": -79.3950517
+  },
+  "tags": {
+    "addr:housenumber": "186",
+    "addr:street": "Beverley Street",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "George Brown House",
+    "name:en": "George Brown House",
+    "name:fr": "Maison George Brown",
+    "tourism": "attraction",
+    "wikidata": "Q5537330",
+    "wikipedia": "en:George Brown House (Toronto)"
+  }
+},
+{
+  "type": "way",
+  "id": 275137218,
+  "center": {
+    "lat": 43.6431401,
+    "lon": -79.3882545
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "layer": "-1",
+    "location": "surface",
+    "name": "John Street signal house"
+  }
+},
+{
+  "type": "way",
+  "id": 278446964,
+  "center": {
+    "lat": 43.6381139,
+    "lon": -79.3925002
+  },
+  "tags": {
+    "addr:housenumber": "20",
+    "addr:street": "Lower Spadina Avenue",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "Le Centre Francophone"
+  }
+},
+{
+  "type": "way",
+  "id": 285803484,
+  "center": {
+    "lat": 43.6481406,
+    "lon": -79.3724063
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Performing Arts Lodge",
+    "addr:housenumber": "110",
+    "addr:postcode": "M5E 1X9",
+    "addr:street": "The Esplanade",
+    "building": "yes",
+    "height": "9",
+    "name": "Performing Arts Lodge",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 298926536,
+  "center": {
+    "lat": 43.6578106,
+    "lon": -79.3811641
+  },
+  "tags": {
+    "addr:housenumber": "341",
+    "addr:postcode": "M5B 1S1",
+    "addr:street": "Yonge Street",
+    "building": "university",
+    "building:colour": "#E6FFFF",
+    "building:levels": "9",
+    "building:material": "glass",
+    "name": "Sheldon & Tracy Levy Student Learning Centre",
+    "note": "Not to be confused with the Student Campus Centre.",
+    "old_name": "Ryerson Student Learning Centre",
+    "operator": "Toronto Metropolitan University",
+    "ref": "SLC",
+    "roof:colour": "white",
+    "wheelchair": "yes",
+    "wikidata": "Q117350779",
+    "wikipedia": "en:Sheldon & Tracy Levy Student Learning Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 298938780,
+  "center": {
+    "lat": 43.6517793,
+    "lon": -79.3596353
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Toronto",
+    "addr:housenumber": "373",
+    "addr:province": "ON",
+    "addr:street": "Front Street East",
+    "building": "apartments",
+    "building:levels": "13",
+    "capacity": "450",
+    "capacity:disabled": "yes",
+    "name": "West Cherry House",
+    "operator": "Tricon Residential",
+    "parking": "underground",
+    "ref": "289"
+  }
+},
+{
+  "type": "way",
+  "id": 298948111,
+  "center": {
+    "lat": 43.6456110,
+    "lon": -79.3929880
+  },
+  "tags": {
+    "addr:housenumber": "373",
+    "addr:street": "King Street West",
+    "building": "apartments",
+    "building:levels": "35",
+    "name": "M5V Condominiums"
+  }
+},
+{
+  "type": "way",
+  "id": 299156467,
+  "center": {
+    "lat": 43.6389627,
+    "lon": -79.3985303
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "85",
+    "addr:street": "Queens Wharf Road",
+    "building": "yes",
+    "building:levels": "39",
+    "building:part": "yes",
+    "name": "Spectra"
+  }
+},
+{
+  "type": "way",
+  "id": 300590094,
+  "center": {
+    "lat": 43.6581448,
+    "lon": -79.3615671
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "402",
+    "addr:postcode": "M5A1X6",
+    "addr:province": "Ontario",
+    "addr:street": "Shuter Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Regent Park Community Centre",
+    "opening_hours": "Mo-Fr 07:30-22:00; Sa 09:00-23:00; Su 10:00-18:00",
+    "website": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3502"
+  }
+},
+{
+  "type": "way",
+  "id": 300798412,
+  "center": {
+    "lat": 43.6393903,
+    "lon": -79.3997120
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "170",
+    "addr:street": "Fort York Boulevard",
+    "building": "apartments",
+    "building:levels": "29",
+    "name": "Library District Condominiums",
+    "operator": "Context"
+  }
+},
+{
+  "type": "way",
+  "id": 300880290,
+  "center": {
+    "lat": 43.6405987,
+    "lon": -79.3951625
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "18",
+    "name": "Luna"
+  }
+},
+{
+  "type": "way",
+  "id": 300884213,
+  "center": {
+    "lat": 43.6505262,
+    "lon": -79.3795144
+  },
+  "tags": {
+    "addr:housenumber": "22",
+    "addr:postcode": "M5H 4E3",
+    "addr:street": "Adelaide Street West",
+    "building": "office",
+    "building:levels": "44",
+    "building:material": "glass",
+    "building:min_level": "0",
+    "height": "196",
+    "name": "Bay Adelaide Centre East Tower",
+    "wikidata": "Q812062",
+    "wikipedia": "en:Bay Adelaide Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 300884214,
+  "center": {
+    "lat": 43.6483708,
+    "lon": -79.3743109
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "49",
+    "addr:street": "Wellington Street East",
+    "building": "yes",
+    "building:colour": "#905047",
+    "building:levels": "5",
+    "building:material": "brick",
+    "height": "22",
+    "heritage": "yes",
+    "historic": "building",
+    "loc_name": "Flatiron Building",
+    "name": "Gooderham Building",
+    "note": "Designated under Part IV - Ontario Heritage Act",
+    "roof:colour": "lightgrey",
+    "roof:material": "tar_paper",
+    "start_date": "1892",
+    "wikidata": "Q1537553",
+    "wikipedia": "en:Gooderham Building"
+  }
+},
+{
+  "type": "way",
+  "id": 301310697,
+  "center": {
+    "lat": 43.6514796,
+    "lon": -79.3784451
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "151",
+    "addr:street": "Yonge Street",
+    "building": "office",
+    "building:levels": "15",
+    "name": "Yonge-Richmond Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 301418954,
+  "center": {
+    "lat": 43.6411044,
+    "lon": -79.3814956
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "10",
+    "addr:postcode": "M5J 0E1",
+    "addr:province": "ON",
+    "addr:street": "York Street",
+    "building": "apartments",
+    "building:levels": "68",
+    "building:material": "glass",
+    "height": "8",
+    "min_height": "0",
+    "name": "Ten York",
+    "roof:colour": "lightgrey",
+    "wikidata": "Q30744065",
+    "wikipedia": "en:Ten York"
+  }
+},
+{
+  "type": "way",
+  "id": 302107922,
+  "center": {
+    "lat": 43.6509284,
+    "lon": -79.3617665
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "45",
+    "addr:postcode": "M5A 0G7",
+    "addr:province": "Ontario",
+    "addr:street": "Parliament Street",
+    "building": "service",
+    "building:levels": "5",
+    "name": "Equinix TR2",
+    "operator": "Equinix",
+    "operator:wikidata": "Q851641",
+    "ref": "TR2",
+    "telecom": "data_center"
+  }
+},
+{
+  "type": "way",
+  "id": 302352940,
+  "center": {
+    "lat": 43.6492107,
+    "lon": -79.3882093
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "41",
+    "name": "Studio 2"
+  }
+},
+{
+  "type": "way",
+  "id": 304742256,
+  "center": {
+    "lat": 43.6459643,
+    "lon": -79.3901554
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "8",
+    "addr:street": "Mercer Street",
+    "building": "apartments",
+    "building:levels": "33",
+    "name": "8 Mercer"
+  }
+},
+{
+  "type": "way",
+  "id": 305420075,
+  "center": {
+    "lat": 43.6446080,
+    "lon": -79.3659056
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "185",
+    "addr:postcode": "M5A 1B6",
+    "addr:province": "Ontario",
+    "addr:street": "Queens Quay East",
+    "architect": "Moriyama Teshima Architects",
+    "building": "yes",
+    "building:levels": "10",
+    "building:material": "timber_framing",
+    "fee": "yes",
+    "name": "Limberlost Place",
+    "opening_date": "2024",
+    "operator": "George Brown College"
+  }
+},
+{
+  "type": "way",
+  "id": 314654703,
+  "center": {
+    "lat": 43.6461667,
+    "lon": -79.3971872
+  },
+  "tags": {
+    "addr:housenumber": "399",
+    "addr:street": "Adelaide Street West",
+    "building": "apartments",
+    "building:colour": "gray",
+    "building:levels": "11",
+    "building:material": "brick",
+    "name": "Lofts399"
+  }
+},
+{
+  "type": "way",
+  "id": 316749838,
+  "center": {
+    "lat": 43.6453807,
+    "lon": -79.3936986
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "393",
+    "addr:street": "King Street West",
+    "building": "office",
+    "building:levels": "12",
+    "name": "393 King West"
+  }
+},
+{
+  "type": "way",
+  "id": 334916363,
+  "center": {
+    "lat": 43.6451957,
+    "lon": -79.3997538
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "582",
+    "addr:province": "Ontario",
+    "addr:street": "King Street West",
+    "architect": "Chadwick & Beckett",
+    "building": "commercial",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Canadian Kodak Building",
+    "source": "Bing;City of Toronto Open Data",
+    "start_date": "1902"
+  }
+},
+{
+  "type": "way",
+  "id": 341024684,
+  "center": {
+    "lat": 43.6479181,
+    "lon": -79.3712504
+  },
+  "tags": {
+    "addr:housenumber": "125",
+    "addr:street": "The Esplanade",
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "2",
+    "name": "St. Lawrence North Market (Temporary)",
+    "note": "as of 2015 this is the temporary north market, not parking",
+    "roof:colour": "white",
+    "roof:levels": "2",
+    "roof:shape": "gambrel"
+  }
+},
+{
+  "type": "way",
+  "id": 353964126,
+  "center": {
+    "lat": 43.6546565,
+    "lon": -79.3812713
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Trinity Square",
+    "building": "house",
+    "building:levels": "3",
+    "name": "Henry Scadding House",
+    "roof:levels": "1",
+    "wikidata": "Q28162780",
+    "wikipedia": "en:Henry Scadding House"
+  }
+},
+{
+  "type": "way",
+  "id": 355794812,
+  "center": {
+    "lat": 43.6505630,
+    "lon": -79.3921784
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "15",
+    "addr:street": "Beverley Street",
+    "building": "yes",
+    "building:levels": "12",
+    "name": "12 Degrees"
+  }
+},
+{
+  "type": "way",
+  "id": 366547307,
+  "center": {
+    "lat": 43.6570284,
+    "lon": -79.3804179
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "10",
+    "addr:postcode": "M5B 2G9",
+    "addr:street": "Dundas Street East",
+    "building": "yes",
+    "building:levels": "10",
+    "description": "Large office, retail and entertainment complex. Includes an AMC movie theatre, a Future Shop, a Shoppers Drug Mart and an Adidas Store. The exterior is covered with large numbers of billboards.",
+    "name": "The Tenor",
+    "old_name": "Metropolis, Toronto Life Square, Ten Dundas East",
+    "old_operator": "PenEquity Management Corp.",
+    "operator": "10 Dundas St. Ltd.",
+    "property_manager": "Bentall Kennedy",
+    "shop": "mall",
+    "wikidata": "Q4546868",
+    "wikipedia": "en:The Tenor"
+  }
+},
+{
+  "type": "way",
+  "id": 366983679,
+  "center": {
+    "lat": 43.6443505,
+    "lon": -79.3836053
+  },
+  "tags": {
+    "building": "public",
+    "building:levels": "3",
+    "layer": "-2",
+    "name": "Skywalk",
+    "wikidata": "Q14629193",
+    "wikipedia": "en:SkyWalk"
+  }
+},
+{
+  "type": "way",
+  "id": 367347131,
+  "center": {
+    "lat": 43.6500055,
+    "lon": -79.3826170
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "40",
+    "fixme": "rough outline, needs fine tuning",
+    "height": "1",
+    "name": "EY Tower",
+    "wikidata": "Q19817569",
+    "wikipedia": "en:EY Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 376764178,
+  "center": {
+    "lat": 43.6489869,
+    "lon": -79.3996676
+  },
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:postcode": "M5T 2K7",
+    "addr:street": "Augusta Avenue",
+    "amenity": "social_facility",
+    "building": "house",
+    "building:levels": "3",
+    "name": "St. Felix House",
+    "operator": "St. Felix Centre",
+    "operator:type": "charitable",
+    "phone": "+1-416-203-1624",
+    "social_facility": "shelter",
+    "social_facility:for": "woman",
+    "website": "https://stfelixcentre.org/womens-transitional-program/"
+  }
+},
+{
+  "type": "way",
+  "id": 377478334,
+  "center": {
+    "lat": 43.6562064,
+    "lon": -79.3745991
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "186-188",
+    "addr:postcode": "M5B 2B7",
+    "addr:province": "ON",
+    "addr:street": "Jarvis Street",
+    "building": "dormitory",
+    "building:levels": "30",
+    "construction": "residential",
+    "name": "HOEM Student Residence",
+    "website": "https://www.hoem.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 416989000,
+  "center": {
+    "lat": 43.6453152,
+    "lon": -79.3924348
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "42",
+    "check_date": "2026-10-06",
+    "name": "Bisha Hotel & Residences",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 425415470,
+  "center": {
+    "lat": 43.6452301,
+    "lon": -79.3690212
+  },
+  "tags": {
+    "building": "residential",
+    "building:levels": "45",
+    "name": "Daniels Waterfront Condos",
+    "operator": "ICC Property Management Ltd.",
+    "residential": "condominium",
+    "start_date": "2020-06-01"
+  }
+},
+{
+  "type": "way",
+  "id": 468577351,
+  "center": {
+    "lat": 43.6446938,
+    "lon": -79.3641209
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "13",
+    "name": "Aqualina Condos"
+  }
+},
+{
+  "type": "way",
+  "id": 468747327,
+  "center": {
+    "lat": 43.6471112,
+    "lon": -79.3981644
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "50",
+    "addr:postcode": "M5V 3N1",
+    "addr:province": "Ontario",
+    "addr:street": "Camden Street",
+    "building": "apartments",
+    "building:flats": "65",
+    "building:levels": "8",
+    "building:levels:underground": "3",
+    "name": "The Sylvia Lofts",
+    "reg_name": "50 Camden",
+    "start_date": "2000-12-31",
+    "website": "https://www.50camden.net/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 468748876,
+  "center": {
+    "lat": 43.6465331,
+    "lon": -79.3976444
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "11",
+    "name": "Brant Park"
+  }
+},
+{
+  "type": "way",
+  "id": 468748877,
+  "center": {
+    "lat": 43.6467175,
+    "lon": -79.3980570
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "51",
+    "addr:postcode": "M5V 3N1",
+    "addr:province": "Ontario",
+    "addr:street": "Camden Street",
+    "architect": "Shim-Sutcliffe",
+    "building": "hotel",
+    "building:levels": "13",
+    "height": "44.80",
+    "name": "Ace Hotel",
+    "website": "https://acehotel.com/toronto/"
+  }
+},
+{
+  "type": "way",
+  "id": 475483985,
+  "center": {
+    "lat": 43.6505325,
+    "lon": -79.3821052
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "70",
+    "addr:street": "Temperance Street",
+    "building": "yes",
+    "building:levels": "54",
+    "name": "INDX"
+  }
+},
+{
+  "type": "way",
+  "id": 483341399,
+  "center": {
+    "lat": 43.6483760,
+    "lon": -79.3766263
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "58",
+    "height": "204",
+    "name": "88 Scott",
+    "wikidata": "Q17507890",
+    "wikipedia": "fr:88 Scott"
+  }
+},
+{
+  "type": "way",
+  "id": 495300892,
+  "center": {
+    "lat": 43.6446055,
+    "lon": -79.3686040
+  },
+  "tags": {
+    "addr:housenumber": "130",
+    "addr:street": "Queens Quay East",
+    "building": "office",
+    "building:levels": "14",
+    "name": "130 QQE Office Building",
+    "operator": "Daniels Corp."
+  }
+},
+{
+  "type": "way",
+  "id": 504767829,
+  "center": {
+    "lat": 43.6408683,
+    "lon": -79.3747963
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Toronto Marine Safety School",
+    "office": "educational_institution",
+    "phone": "+1-416-995-6809"
+  }
+},
+{
+  "type": "way",
+  "id": 536129164,
+  "center": {
+    "lat": 43.6504582,
+    "lon": -79.3892637
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "212",
+    "addr:postcode": "M5V 1Z2",
+    "addr:street": "Queen Street West",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-10-25",
+    "cuisine": "vietnamese",
+    "indoor_seating": "yes",
+    "name": "Ginger",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1-416-977-8778",
+    "smoking": "no",
+    "toilets:wheelchair": "no",
+    "website": "https://www.gingerone.ca/",
+    "wheelchair": "no",
+    "wheelchair:description": "Entrance door is narrow and without electric accessible door."
+  }
+},
+{
+  "type": "way",
+  "id": 537274899,
+  "center": {
+    "lat": 43.6372262,
+    "lon": -79.3991295
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:province": "Ontario",
+    "building": "apartments",
+    "building:levels": "41",
+    "name": "The LakeShore Condos",
+    "operator": "Concord Adex",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 608007367,
+  "center": {
+    "lat": 43.6495834,
+    "lon": -79.3981952
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "38",
+    "addr:postcode": "M5T 0C3",
+    "addr:street": "Cameron Street",
+    "architect": "Teeple Architects",
+    "building": "apartments",
+    "building:colour": "white",
+    "building:levels": "14",
+    "name": "SQ At Alexandra Park",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 616121212,
+  "center": {
+    "lat": 43.6424363,
+    "lon": -79.3820435
+  },
+  "tags": {
+    "addr:housenumber": "16",
+    "addr:street": "York Street",
+    "building": "office",
+    "building:levels": "32",
+    "building:material": "glass",
+    "name": "16 York",
+    "operator": "Cadillac Fairview",
+    "website": "https://16york.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 620488880,
+  "center": {
+    "lat": 43.6548027,
+    "lon": -79.3753419
+  },
+  "tags": {
+    "addr:housenumber": "77",
+    "addr:postcode": "M5B0B8",
+    "addr:street": "Shuter Street",
+    "building": "apartments",
+    "building:levels": "27",
+    "name": "88 Queen North"
+  }
+},
+{
+  "type": "way",
+  "id": 620752205,
+  "center": {
+    "lat": 43.6432304,
+    "lon": -79.3901158
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "OneEleven Scaleup Hub",
+    "website": "https://www.oneeleven.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 622351691,
+  "center": {
+    "lat": 43.6503570,
+    "lon": -79.3773177
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "Victoria Tower",
+    "addr:housenumber": "44",
+    "addr:street": "Victoria Street",
+    "building": "yes",
+    "building:colour": "olive",
+    "building:levels": "20",
+    "building:material": "brick",
+    "name": "Victoria Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 628845422,
+  "center": {
+    "lat": 43.6574665,
+    "lon": -79.3778875
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "302",
+    "addr:postcode": "M5B 1E9",
+    "addr:street": "Church Street",
+    "building": "university",
+    "building:levels": "3",
+    "name": "School of Interior Design"
+  }
+},
+{
+  "type": "way",
+  "id": 668372120,
+  "center": {
+    "lat": 43.6569214,
+    "lon": -79.3740941
+  },
+  "tags": {
+    "addr:housenumber": "181",
+    "addr:street": "Dundas Street East",
+    "building": "apartments",
+    "building:levels": "50",
+    "name": "Grid Condos"
+  }
+},
+{
+  "type": "way",
+  "id": 672184849,
+  "center": {
+    "lat": 43.6507397,
+    "lon": -79.3822929
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "73",
+    "addr:street": "Richmond Street West",
+    "building": "residential",
+    "building:colour": "beige",
+    "building:levels": "5",
+    "building:material": "limestone",
+    "name": "Graphic Arts Building",
+    "wikidata": "Q67222238"
+  }
+},
+{
+  "type": "way",
+  "id": 683399383,
+  "center": {
+    "lat": 43.6495844,
+    "lon": -79.3944314
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "318",
+    "addr:street": "Queen Street West",
+    "brand": "Lululemon",
+    "brand:wikidata": "Q6702957",
+    "brand:wikipedia": "en:Lululemon Athletica",
+    "building": "yes",
+    "building:levels": "3",
+    "clothes": "men;women",
+    "name": "Lululemon",
+    "official_name": "Lululemon Athletica",
+    "shop": "clothes",
+    "website": "https://www.318queen.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 686163960,
+  "center": {
+    "lat": 43.6453472,
+    "lon": -79.3846149
+  },
+  "tags": {
+    "addr:housenumber": "160",
+    "addr:street": "Front Street West",
+    "building": "office",
+    "building:colour": "#6495ed",
+    "building:material": "glass",
+    "height": "239.87",
+    "name": "TD Terrace",
+    "roof:colour": "#6495ed",
+    "wikidata": "Q131548710",
+    "wikipedia": "en:TD Terrace"
+  }
+},
+{
+  "type": "way",
+  "id": 779981247,
+  "center": {
+    "lat": 43.6526162,
+    "lon": -79.3790109
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "173",
+    "addr:province": "Ontario",
+    "addr:street": "Yonge Street",
+    "building": "yes",
+    "building:levels": "3",
+    "building:part": "yes",
+    "historic": "building",
+    "layer": "1",
+    "name": "The former Bank of Montreal"
+  }
+},
+{
+  "type": "way",
+  "id": 804457315,
+  "center": {
+    "lat": 43.6576704,
+    "lon": -79.3989105
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "254",
+    "addr:postcode": "M5T 1R5",
+    "addr:province": "ON",
+    "addr:street": "College Street",
+    "building": "dormitory",
+    "building:levels": "25",
+    "name": "CampusOne",
+    "not:name": "Campus One",
+    "website": "https://live-campusone.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 804639114,
+  "center": {
+    "lat": 43.6474994,
+    "lon": -79.3997445
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "2",
+    "addr:province": "Ontario",
+    "addr:street": "Augusta Avenue",
+    "architect": "BDP Quadrangle",
+    "building": "apartments",
+    "building:levels": "13",
+    "name": "Rush Condos",
+    "operator": "Alterra Management",
+    "start_date": "2023"
+  }
+},
+{
+  "type": "way",
+  "id": 848527892,
+  "center": {
+    "lat": 43.6538331,
+    "lon": -79.3884861
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "400",
+    "addr:postcode": "M5G 1S5",
+    "addr:province": "ON",
+    "addr:street": "University Avenue",
+    "amenity": "pub",
+    "building": "retail",
+    "building:levels": "1",
+    "check_date": "2026-10-06",
+    "name": "Duke of Cornwall",
+    "phone": "+1 416-640-3853"
+  }
+},
+{
+  "type": "way",
+  "id": 859883766,
+  "center": {
+    "lat": 43.6496488,
+    "lon": -79.3894203
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "name": "CHUM 104.5"
+  }
+},
+{
+  "type": "way",
+  "id": 943559319,
+  "center": {
+    "lat": 43.6448236,
+    "lon": -79.3632062
+  },
+  "tags": {
+    "addr:housenumber": "35",
+    "addr:street": "Edgewater Drive",
+    "building": "apartments",
+    "building:colour": "grey",
+    "building:levels": "13",
+    "building:material": "brick",
+    "name": "Aquavista"
+  }
+},
+{
+  "type": "way",
+  "id": 943701267,
+  "center": {
+    "lat": 43.6442252,
+    "lon": -79.3670124
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "155",
+    "addr:province": "Ontario",
+    "addr:street": "Queens Quay East",
+    "architect": "Sweeny & Co Architects Inc.",
+    "building": "commercial",
+    "building:levels": "11",
+    "name": "Waterfront Innovation Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 947829716,
+  "center": {
+    "lat": 43.6538869,
+    "lon": -79.3688976
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "17",
+    "name": "The Modern"
+  }
+},
+{
+  "type": "way",
+  "id": 951835034,
+  "center": {
+    "lat": 43.6496334,
+    "lon": -79.3811142
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#FBD7B3",
+    "building:material": "stone",
+    "height": "77",
+    "name": "Canada Permanent Building",
+    "roof:colour": "grey",
+    "wikidata": "Q5029412",
+    "wikipedia": "en:Canada Permanent Trust Building"
+  }
+},
+{
+  "type": "way",
+  "id": 951868037,
+  "center": {
+    "lat": 43.6499654,
+    "lon": -79.3817877
+  },
+  "tags": {
+    "alt_name": "TOROON01CG3 TOROON01DS0 TOROON01DS4 TOROON01DS5 TOROON01DS6",
+    "building": "service",
+    "building:levels": "15",
+    "name": "Toronto-Adelaide",
+    "operator": "Bell Canada",
+    "operator:wikidata": "Q815694",
+    "telecom": "exchange"
+  }
+},
+{
+  "type": "way",
+  "id": 952519892,
+  "center": {
+    "lat": 43.6494938,
+    "lon": -79.3881122
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "199",
+    "addr:street": "Richmond Street West",
+    "building": "apartments",
+    "building:levels": "31",
+    "name": "Studio 2"
+  }
+},
+{
+  "type": "way",
+  "id": 952825620,
+  "center": {
+    "lat": 43.6477761,
+    "lon": -79.3895251
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Purman Building"
+  }
+},
+{
+  "type": "way",
+  "id": 952825635,
+  "center": {
+    "lat": 43.6471402,
+    "lon": -79.3888745
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Anderson Building"
+  }
+},
+{
+  "type": "way",
+  "id": 965836277,
+  "center": {
+    "lat": 43.6556043,
+    "lon": -79.3764082
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "199",
+    "addr:province": "ON",
+    "addr:street": "Church Street",
+    "building": "apartments",
+    "building:levels": "3",
+    "name": "199 Church Condominiums",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 979832994,
+  "center": {
+    "lat": 43.6574582,
+    "lon": -79.3857288
+  },
+  "tags": {
+    "addr:housenumber": "175",
+    "addr:street": "Elizabeth Street",
+    "architect": "B+H Architects",
+    "building": "hospital",
+    "building:levels": "22",
+    "building:material": "glass",
+    "height": "99",
+    "name": "Hospital for Sick Children Patient Support Centre",
+    "start_date": "2023"
+  }
+},
+{
+  "type": "way",
+  "id": 1005469109,
+  "center": {
+    "lat": 43.6550356,
+    "lon": -79.3703000
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "140",
+    "addr:province": "Ontario",
+    "addr:street": "Sherbourne Street",
+    "building": "yes",
+    "building:levels": "1",
+    "leisure": "sports_centre",
+    "name": "Moss Park Arena",
+    "sport": "ice_hockey"
+  }
+},
+{
+  "type": "way",
+  "id": 1074628320,
+  "center": {
+    "lat": 43.6378149,
+    "lon": -79.3997945
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "95",
+    "addr:postcode": "M5V 0S4",
+    "addr:province": "Ontario",
+    "addr:street": "Housey Street",
+    "addr:unit": "B",
+    "air_conditioning": "yes",
+    "branch": "751",
+    "brand": "LCBO",
+    "brand:wikidata": "Q845263",
+    "brand:wikipedia": "en:Liquor Control Board of Ontario",
+    "building": "retail",
+    "building:levels": "1",
+    "drive_through": "no",
+    "level": "0",
+    "name": "LCBO",
+    "opening_hours": "Mo-Th 10:00-21:00; Su 11:00-18:00; Fr,Sa 10:00-22:00",
+    "operator": "The Government of Ontario",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:interac": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-416-360-0881",
+    "roof:shape": "flat",
+    "shop": "alcohol",
+    "stroller": "yes",
+    "website": "https://www.lcbo.com/en/stores/bathurst-lakeshore-751",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1086987729,
+  "center": {
+    "lat": 43.6413551,
+    "lon": -79.3865779
+  },
+  "tags": {
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Sand & Coaling Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 1281062696,
+  "center": {
+    "lat": 43.6576972,
+    "lon": -79.3792807
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "33",
+    "addr:postcode": "M5B 1W1",
+    "addr:province": "ON",
+    "addr:street": "Gould Street",
+    "building": "university",
+    "building:levels": "3",
+    "museum": "art",
+    "name": "The Image Centre",
+    "operator": "Toronto Metropolitan University",
+    "operator:type": "university",
+    "tourism": "museum",
+    "website": "https://theimagecentre.ca/",
+    "wikidata": "Q7385034",
+    "wikipedia": "en:The Image Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1364420922,
+  "center": {
+    "lat": 43.6417703,
+    "lon": -79.3848361
+  },
+  "tags": {
+    "building": "transportation",
+    "building:levels": "1",
+    "height": "3",
+    "historic": "yes",
+    "layer": "1",
+    "name": "Canadian Pacific Railcar"
+  }
+},
+{
+  "type": "way",
+  "id": 1364949525,
+  "center": {
+    "lat": 43.6470883,
+    "lon": -79.3918068
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "30",
+    "addr:postcode": "M5V 2E7",
+    "addr:province": "ON",
+    "addr:street": "Widmer Street",
+    "building": "apartments",
+    "building:levels": "48",
+    "name": "Theatre District Residence",
+    "source": "https://www.riu.com/en/hotel/canada/toronto/hotel-riu-plaza-toronto",
+    "website": "https://www.theatredistrict.ca/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1373213222,
+  "center": {
+    "lat": 43.6521907,
+    "lon": -79.3846513
+  },
+  "tags": {
+    "architect": "John Keeshig Maya-waasige",
+    "building": "yes",
+    "building:colour": "brown",
+    "building:levels": "1",
+    "building:material": "wood",
+    "name": "Teaching Lodge",
+    "roof:material": "wood",
+    "roof:shape": "dome"
+  }
+},
+{
+  "type": "relation",
+  "id": 3116,
+  "center": {
+    "lat": 43.6526544,
+    "lon": -79.3817686
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "60",
+    "addr:postcode": "M5H 2M4",
+    "addr:province": "ON",
+    "addr:street": "Queen Street West",
+    "building": "townhall",
+    "building:colour": "#954535",
+    "building:levels": "7",
+    "building:material": "sandstone",
+    "name": "Old City Hall",
+    "name:ko": "구 시청",
+    "roof:colour": "#483C32",
+    "roof:material": "copper",
+    "type": "multipolygon",
+    "wikidata": "Q439501",
+    "wikipedia": "en:Old City Hall (Toronto)"
+  }
+},
+{
+  "type": "relation",
+  "id": 1457339,
+  "center": {
+    "lat": 43.6478258,
+    "lon": -79.3945628
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housename": "401 Richmond",
+    "addr:housenumber": "401",
+    "addr:street": "Richmond Street West",
+    "building": "commercial",
+    "building:colour": "red",
+    "building:levels": "4",
+    "building:levels:underground": "1",
+    "building:material": "brick",
+    "name": "401 Richmond",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 1780914,
+  "center": {
+    "lat": 43.6501385,
+    "lon": -79.3645533
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "6",
+    "name": "Berkeley Castle",
+    "roof:levels": "0",
+    "source": "Bing",
+    "type": "multipolygon",
+    "wikidata": "Q116995787"
+  }
+},
+{
+  "type": "relation",
+  "id": 2248865,
+  "center": {
+    "lat": 43.6403683,
+    "lon": -79.3752632
+  },
+  "tags": {
+    "addr:housenumber": "9",
+    "addr:postcode": "M5J 2H3",
+    "addr:street": "Queens Quay West",
+    "amenity": "ferry_terminal",
+    "building": "roof",
+    "building:levels": "1",
+    "check_date": "2026-06-06",
+    "fee": "yes",
+    "ferry": "yes",
+    "name": "Jack Layton Ferry Terminal",
+    "old_name": "Island Ferry Docks",
+    "operator": "City of Toronto",
+    "public_transport": "station",
+    "type": "multipolygon",
+    "website": "https://www.toronto.ca/explore-enjoy/toronto-island-ferries/ferry-routes-schedules/",
+    "wikidata": "Q17514005",
+    "wikipedia": "en:Jack Layton Ferry Terminal"
+  }
+},
+{
+  "type": "relation",
+  "id": 2306183,
+  "center": {
+    "lat": 43.6430028,
+    "lon": -79.3766670
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "height": "13",
+    "name": "Pinnacle Centre",
+    "type": "multipolygon",
+    "wikidata": "Q2095908",
+    "wikipedia": "en:Pinnacle Centre"
+  }
+},
+{
+  "type": "relation",
+  "id": 12756428,
+  "center": {
+    "lat": 43.6526188,
+    "lon": -79.3683296
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Studio City",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19740410,
+  "center": {
+    "lat": 43.6507459,
+    "lon": -79.3675546
+  },
+  "tags": {
+    "building": "residential",
+    "building:levels": "2",
+    "landuse": "residential",
+    "name": "The Whitfield",
+    "residential": "apartments",
+    "source": "Bing",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
