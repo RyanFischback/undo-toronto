@@ -1,0 +1,33 @@
+/* The ghost hand (GhostHand.tsx): attract-mode taps and the idle hint. Only transform and opacity animate. */
+.ghost-hand { pointer-events: none; transition: transform 520ms cubic-bezier(0.45, 0, 0.2, 1); animation: gh-in 260ms ease-out both; }
+@keyframes gh-in { from { opacity: 0; } }
+
+/* Opacity on the group, so the overlapping finger and palm read as one soft shape. */
+.gh-hand { opacity: 0.88; }
+.gh-hand path { fill: #f8fafc; stroke: #0f172a; stroke-opacity: 0.45; stroke-width: 0.9; stroke-linejoin: round; }
+.gh-hand path.gh-crease { fill: none; stroke-opacity: 0.3; stroke-linecap: round; }
+
+/* A press: the fingertip (the group's origin) comes down onto the roof and squashes slightly. */
+.gh-press { transform-origin: 0 0; animation: gh-press 300ms cubic-bezier(0.3, 0.7, 0.4, 1); }
+@keyframes gh-press { 35% { transform: translate(0, 7px) scale(0.9); } }
+
+.gh-ring {
+  fill: none; stroke: #f8fafc; stroke-width: 1.6; opacity: 0;
+  transform-box: fill-box; transform-origin: center; animation: gh-ring 520ms ease-out;
+}
+@keyframes gh-ring { 0% { opacity: 0.95; transform: scale(0.3); } 100% { opacity: 0; transform: scale(1.7); } }
+
+/* Idle hint: a slow tap, tap, pause. */
+.ghost-hand.loop .gh-press { animation: gh-press-loop 1600ms cubic-bezier(0.3, 0.7, 0.4, 1) infinite; }
+@keyframes gh-press-loop { 0%, 55%, 100% { transform: none; } 62% { transform: translate(0, 7px) scale(0.9); } 75% { transform: none; } }
+.ghost-hand.loop .gh-ring { animation: gh-ring-loop 1600ms ease-out infinite; }
+@keyframes gh-ring-loop { 0%, 60% { opacity: 0; transform: scale(0.3); } 62% { opacity: 0.95; transform: scale(0.3); } 95%, 100% { opacity: 0; transform: scale(1.7); } }
+
+@media (prefers-reduced-motion: reduce) {
+  /* No hand and no movement: just the ring at the touch point, fading in place. */
+  .ghost-hand { transition: none; animation: none; }
+  .gh-hand { display: none; }
+  .gh-ring { transform: none; animation: gh-ring-still 700ms ease-out; }
+  @keyframes gh-ring-still { 0% { opacity: 1; } 100% { opacity: 0; } }
+  .ghost-hand.loop .gh-ring { animation: none; opacity: 0.8; }
+}

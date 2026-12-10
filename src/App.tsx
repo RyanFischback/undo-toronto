@@ -18,6 +18,8 @@ import { TurfBar } from './Turf'
 import { FirstWinToast, StarterGlow, useStarterBlock } from './FirstWin'
 import { RewindCrane, RewindToast, pickCraneBlock } from './RewindEnd'
 import { copy } from './copy'
+import { useAttract, useIdleHint } from './attract'
+import { GhostHand } from './GhostHand'
 import { configError } from './supabase'
 import { CLIENT_ID, HP, nameOf, useCity, type Cooldown as CooldownState } from './useCity'
 import { NameChip, NamePrompt, useName, useNameChosen } from './Names'
@@ -26,41 +28,6 @@ import { LastHit } from './LastHit'
 import { Leaderboard } from './Leaderboard'
 import type { CityEvent } from './supabase'
 import './index.css'
-
-// Attract mode: a local-only demo on first load. It never writes to the database.
-const DEMO = [...BLOCKS]
-  .filter((b) => b.style !== 'lake')
-  .sort((a, b) => b.height - a.height)
-  .slice(0, 4)
-  .map((b) => b.id)
-
-type Caption = 'tap' | 'rewind' | null
-
-function useAttract() {
-  const [on, setOn] = useState(true)
-  const [down, setDown] = useState<Set<number>>(new Set())
-  const [pulse, setPulse] = useState<number | null>(null)
-  const [caption, setCaption] = useState<Caption>('tap')
-
-  useEffect(() => {
-    if (!on) return
-    const t: number[] = []
-    const at = (ms: number, fn: () => void) => t.push(window.setTimeout(fn, ms))
-    DEMO.forEach((id, i) => {
-      at(500 + i * 550, () => setPulse(id))
-      at(750 + i * 550, () => setDown((s) => new Set(s).add(id)))
-    })
-    const rewindAt = 750 + DEMO.length * 550 + 500
-    at(rewindAt - 300, () => { setPulse(null); setCaption('rewind') })
-    ;[...DEMO].reverse().forEach((id, i) =>
-      at(rewindAt + i * 320, () => setDown((s) => { const n = new Set(s); n.delete(id); return n })),
-    )
-    at(rewindAt + DEMO.length * 320 + 900, () => setOn(false))
-    return () => t.forEach(clearTimeout)
-  }, [on])
-
-  return { on, down, pulse, caption, stop: () => setOn(false) }
-}
 
 /** Empty when idle, so the dock's single message slot falls back to the caption. */
 function Cooldown({ state }: { state: CooldownState | null }) {
@@ -192,11 +159,15 @@ export default function App() {
 
   // First visit: a glowing starter building that falls in a couple of taps.
   const [myTaps, setMyTaps] = useState(0)
+  // Nobody tapping for a while: the ghost hand points at an easy building again.
+  const [lastTapAt, setLastTapAt] = useState(() => Date.now())
+  const idleHint = useIdleHint(!demo.on && city.ready && !city.rewinding, lastTapAt, city.shown)
   const starter = useStarterBlock(city.hits, myTaps)
   const [firstWin, setFirstWin] = useState(false)
   const tap = (id: number) => {
     const r = city.demolish(id)
     if (!r.sent) return
+    setLastTapAt(Date.now())
     setMyTaps((t) => t + 1)
     if (r.fells && id === starter) setFirstWin(true)
     const n = combo.register()
@@ -211,10 +182,9 @@ export default function App() {
   const [sawStanding, setSawStanding] = useState(false)
   useEffect(() => { if (city.ready && !demo.on && downCount < BUILDINGS) setSawStanding(true) }, [city.ready, demo.on, downCount])
 
+  const DEMO_CAPTION = { tap: 'Tap a building until it falls', crew: 'Big ones take a crew', rewind: 'Rewind rebuilds it for everyone' } as const
   const caption = demo.on
-    ? demo.caption === 'rewind'
-      ? 'Hit Rewind and Toronto rebuilds itself, live for everyone'
-      : 'Tap any block to demolish it'
+    ? DEMO_CAPTION[demo.caption ?? 'tap']
     : city.rewinding
       ? 'Rewinding Toronto…'
       : 'Tap a building until it falls. Big ones take a crew.'
@@ -253,15 +223,16 @@ export default function App() {
         <City
           demolished={demo.on ? demo.down : city.shown}
           onTap={demo.on ? undefined : (b) => tap(b.id)}
-          pulse={demo.on ? demo.pulse : null}
+          pulse={null}
           ping={demo.on ? null : city.othersHit}
-          damage={demo.on ? undefined : city.damage}
-          overlay={demo.on ? undefined : (
+          damage={demo.on ? demo.damage : city.damage}
+          overlay={demo.on ? (demo.hand && <GhostHand block={demo.hand.block} pressKey={demo.hand.pressKey} />) : (
             <>
               <TurfTint owner={turfScore(city.events).owner} />
               <GoldenLayer golden={golden.block} wonBlock={golden.won?.block ?? null} />
               <StarterGlow block={starter} hitsOnIt={city.hits.get(starter ?? -1) ?? 0} />
               <CityLife rubble={city.shown} rewinding={city.rewinding} />
+              {idleHint !== null && <GhostHand block={idleHint} pressKey={0} loop />}
               <RewindCrane rewinding={city.rewinding} craneBlock={pickCraneBlock(city.rewindRun?.at ?? 0)} />
             </>
           )}
@@ -282,7 +253,7 @@ export default function App() {
           </div>
           <div className="dock-controls">
             <button
-              className={`rewind ${demo.on && demo.caption === 'rewind' ? 'hint' : ''}`}
+              className={`rewind ${demo.on && demo.hand?.rewind ? 'hint' : ''}`}
               onClick={city.rewind}
               disabled={demo.on || city.rewinding || city.sendingRewind || (city.shown.size === 0 && city.damage.size === 0)}
             >
